@@ -29,22 +29,40 @@ def schedule_session(
     if not isinstance(program_id, str) or not program_id.strip():
         raise ValueError("A nonempty program ID is required.")
 
-    history = session_manager.get_academic_history(session_id)
+    # Keep history retrieval, generation, and storage atomic.
+    with session_manager.transaction():
+        history = session_manager.get_academic_history(session_id)
 
-    if history is None:
-        raise ValueError(
-            "The advising session has no stored academic history."
+        if history is None:
+            raise ValueError(
+                "The advising session has no stored academic history."
+            )
+
+        # A new valid scheduling request supersedes the previous plan.
+        session_manager.clear_schedule(session_id)
+
+        result = run_scheduler(
+            raw_history=history,
+            argv=[
+                "--academic-level",
+                academic_level,
+                "--enrollment-status",
+                enrollment_status,
+                "--program-id",
+                program_id,
+            ],
+            return_result=True,
         )
 
-    return run_scheduler(
-        raw_history=history,
-        argv=[
-            "--academic-level",
-            academic_level,
-            "--enrollment-status",
-            enrollment_status,
-            "--program-id",
-            program_id,
-        ],
-        return_result=True,
-    )
+        if not isinstance(result, dict):
+            raise TypeError(
+                "Scheduler must return a result dictionary."
+            )
+
+        if result.get("status") == "success":
+            session_manager.store_schedule(
+                session_id,
+                result,
+            )
+
+        return result

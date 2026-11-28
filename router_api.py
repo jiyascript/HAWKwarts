@@ -4,7 +4,7 @@ import tempfile
 import sys
 from pathlib import Path
 
-from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi import FastAPI, File, Header, HTTPException, Request, Response, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
@@ -18,8 +18,23 @@ from courses_rag.transcript_lookup import load_student_transcript
 
 from backend.transcript.transcript_parser import parse_transcript
 from backend.scheduler.scheduler_poc import run_scheduler
+from backend.session.scheduler_bridge import schedule_session
+
+from backend.session.export_service import (
+    SUPPORTED_EXPORT_FORMATS,
+    export_schedule_snapshot,
+)
+from backend.session.session_manager import (
+    SessionManager,
+    SESSION_TIMEOUT,
+)
 
 app = FastAPI()
+
+# Temporary, isolated academic advising sessions.
+# Academic planning and exports share this manager.
+session_manager = SessionManager()
+
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:8443", "http://127.0.0.1:8443"], allow_methods=["*"], allow_headers=["*"])
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -33,6 +48,68 @@ _SEASON_ORDER = {"Winter": 0, "Spring": 1, "Summer": 2, "Fall": 3}
  "--academic-level", "undergraduate",
  "--enrollment-status", "full_time",
  "--history", str(UPLOADED_HISTORY_PATH)]
+
+@app.middleware("http")
+async def protect_academic_responses(
+    request: Request,
+    call_next,
+):
+    """Prevent caching of academic planning responses."""
+
+    response = await call_next(request)
+
+    path = request.url.path
+
+    if (
+        path == "/transcript"
+        or path == "/schedule"
+        or path.startswith("/schedule/")
+    ):
+        response.headers["Cache-Control"] = "no-store"
+
+    return response
+
+
+def require_advising_session(
+    session_id: str | None,
+) -> str:
+    """Validate an advising session credential."""
+
+    if not isinstance(session_id, str) or not session_id.strip():
+        raise HTTPException(
+            status_code=401,
+            detail="An advising session is required.",
+        )
+
+    try:
+        session_manager.get_academic_history(session_id)
+
+    except KeyError:
+        raise HTTPException(
+            status_code=404,
+            detail="Advising session not found or expired.",
+        ) from None
+
+    return session_id
+
+
+@app.post("/schedule/session", status_code=201)
+def create_advising_session(response: Response):
+    """Create a temporary academic advising session."""
+
+    session_manager.cleanup_expired_sessions()
+
+    session_id = session_manager.create_session()
+
+    response.headers["Cache-Control"] = "no-store"
+
+    return {
+        "session_id": session_id,
+        "expires_after_seconds": int(
+            SESSION_TIMEOUT.total_seconds()
+        ),
+    }
+
 
 class ChatRequest(BaseModel): 
     question: str
@@ -73,7 +150,21 @@ def _page_semester(semester_id, label, courses):
     }
 
 @app.post("/transcript")
-def upload_transcript(file: UploadFile = File(...)):
+def upload_transcript(
+    response: Response,
+    file: UploadFile = File(...),
+    session_id: str | None = Header(
+        default=None,
+        alias="X-Session-ID",
+    ),
+):
+    response.headers["Cache-Control"] = "no-store"
+
+    # Temporarily retain compatibility with the existing frontend.
+    # Session-aware requests must never use shared student history.
+    if session_id is not None:
+        session_id = require_advising_session(session_id)
+
     if not (file.filename or "").lower().endswith(".pdf"):
         raise HTTPException(status_code=400, detail="Please upload a PDF file.")
 
@@ -87,23 +178,74 @@ def upload_transcript(file: UploadFile = File(...)):
 
     try:
         history = parse_transcript(tmp_path)
+
     except (FileNotFoundError, ValueError) as exc:
-        os.remove(tmp_path)
-        raise HTTPException(status_code=400, detail=str(exc))
+        raise HTTPException(
+            status_code=400,
+            detail=str(exc),
+        ) from None
 
-    agent_loaded = True
-    try:
-        courses_agent.student_history = history
-    except Exception as exc:
-        agent_loaded = False
-        print(f"[TRANSCRIPT] the advisor could not load the history: {exc!r}")
+    except Exception:
+        raise HTTPException(
+            status_code=500,
+            detail="The transcript could not be processed.",
+        ) from None
+
     finally:
-        os.remove(tmp_path)
+        Path(tmp_path).unlink(missing_ok=True)
 
-    UPLOADED_HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
-    UPLOADED_HISTORY_PATH.write_text(
-        json.dumps(history, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
+    agent_loaded = False
+    session_loaded = False
+
+    if session_id is not None:
+
+        try:
+            session_manager.store_academic_history(
+                session_id,
+                history,
+            )
+
+        except KeyError:
+            raise HTTPException(
+                status_code=404,
+                detail="Advising session not found or expired.",
+            ) from None
+
+        except ValueError:
+            raise HTTPException(
+                status_code=422,
+                detail=(
+                    "Academic history failed validation. "
+                    "Review the transcript before scheduling."
+                ),
+            ) from None
+
+        session_loaded = True
+
+    else:
+        # Legacy compatibility only. Remove after frontend migration.
+        agent_loaded = True
+
+        try:
+            courses_agent.student_history = history
+
+        except Exception:
+            agent_loaded = False
+            print("[TRANSCRIPT] The advisor could not load the history.")
+
+        UPLOADED_HISTORY_PATH.parent.mkdir(
+            parents=True,
+            exist_ok=True,
+        )
+
+        UPLOADED_HISTORY_PATH.write_text(
+            json.dumps(
+                history,
+                indent=2,
+                ensure_ascii=False,
+            ),
+            encoding="utf-8",
+        )
 
     # Group completed courses by semester for the page
     by_term = {}
@@ -130,6 +272,7 @@ def upload_transcript(file: UploadFile = File(...)):
         "warnings": history.get("warnings", []),
         "validation_errors": history.get("validation_errors", []),
         "agent_loaded": agent_loaded,
+        "session_loaded": session_loaded,
     }
 
 class ScheduleRequest(BaseModel):
@@ -138,7 +281,64 @@ class ScheduleRequest(BaseModel):
     enrollment_status: str = "full_time"
 
 @app.post("/schedule")
-def generate_schedule(request: ScheduleRequest):
+def generate_schedule(
+    request: ScheduleRequest,
+    response: Response,
+    session_id: str | None = Header(
+        default=None,
+        alias="X-Session-ID",
+    ),
+):
+    response.headers["Cache-Control"] = "no-store"
+
+    if session_id is not None:
+
+        session_id = require_advising_session(session_id)
+
+        try:
+            history = session_manager.get_academic_history(
+                session_id
+            )
+
+            if history is None:
+                raise HTTPException(
+                    status_code=400,
+                    detail="Upload a transcript first.",
+                )
+
+            return schedule_session(
+                session_manager,
+                session_id,
+                academic_level=request.academic_level,
+                enrollment_status=request.enrollment_status,
+                program_id=request.program_id,
+            )
+
+        except HTTPException:
+            raise
+
+        except KeyError:
+            raise HTTPException(
+                status_code=404,
+                detail="Advising session not found or expired.",
+            ) from None
+
+        except ValueError as exc:
+            raise HTTPException(
+                status_code=422,
+                detail=str(exc),
+            ) from None
+
+        except Exception:
+            print("[SCHEDULE] Session scheduling failed.")
+
+            raise HTTPException(
+                status_code=500,
+                detail="The academic plan could not be generated.",
+            ) from None
+
+    # Legacy compatibility only.
+    # Remove after frontend session migration.
     history = courses_agent.student_history
     if history is None:
         raise HTTPException(status_code=400, detail="Upload a transcript first.")
@@ -161,6 +361,90 @@ def generate_schedule(request: ScheduleRequest):
         raise HTTPException(status_code=500, detail=str(exc))
 
     return result
+
+@app.get("/schedule/export/{export_format}")
+def download_schedule(
+    export_format: str,
+    session_id: str | None = Header(
+        default=None,
+        alias="X-Session-ID",
+    ),
+):
+    """Download a previously generated academic plan."""
+
+    error_headers = {
+        "Cache-Control": "no-store",
+    }
+
+    try:
+        session_id = require_advising_session(session_id)
+
+        export_format = export_format.strip().lower()
+
+        if export_format not in SUPPORTED_EXPORT_FORMATS:
+            raise HTTPException(
+                status_code=400,
+                detail=(
+                    "Unsupported export format. "
+                    "Supported formats are JSON, CSV, and PDF."
+                ),
+            )
+
+        try:
+            schedule = session_manager.get_schedule(session_id)
+        except KeyError:
+            raise HTTPException(
+                status_code=404,
+                detail="Advising session not found or expired.",
+            ) from None
+
+        if schedule is None or schedule.get("status") != "success":
+            raise HTTPException(
+                status_code=409,
+                detail=(
+                    "No generated schedule is available. "
+                    "Generate a new academic plan before exporting."
+                ),
+            )
+
+        exported = export_schedule_snapshot(
+            schedule,
+            export_format,
+        )
+
+        filename = exported["filename"]
+
+        return Response(
+            content=exported["content"],
+            media_type=exported["media_type"],
+            headers={
+                "Content-Disposition": (
+                    f'attachment; filename="{filename}"'
+                ),
+                "Cache-Control": "no-store",
+                "X-Content-Type-Options": "nosniff",
+            },
+        )
+
+    except HTTPException as exc:
+        raise HTTPException(
+            status_code=exc.status_code,
+            detail=exc.detail,
+            headers={
+                **(exc.headers or {}),
+                **error_headers,
+            },
+        ) from None
+
+    except Exception:
+        print("[EXPORT] Academic plan export failed.")
+
+        raise HTTPException(
+            status_code=500,
+            detail="The academic plan could not be exported.",
+            headers=error_headers,
+        ) from None
+
 
 class BuildWeeklyRequest(BaseModel):
     term: str
