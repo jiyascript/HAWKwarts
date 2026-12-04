@@ -389,19 +389,18 @@ function Disclaimer() {
 
 // ── Schedule Builder ────────────────────────────────────────────
 
-function ScheduleBuilder({ personalSchedule, onWeeklyScheduleBuilt, context, }: {
+function ScheduleBuilder({ personalSchedule, onWeeklyScheduleBuilt, context, completedSems, onCompletedSemsChange }: {
   personalSchedule: SemesterSchedule | null
   onWeeklyScheduleBuilt: (schedule: SemesterSchedule) => void
   context: StudentContext | null
+  completedSems: PlanSemester[]
+  onCompletedSemsChange: (sems: PlanSemester[]) => void
 }) {
   const blockRefs = useRef<Map<string, HTMLDivElement>>(new Map())
   const contentRef = useRef<HTMLDivElement>(null)
   const pdfInputRef = useRef<HTMLInputElement>(null)
   const [arrows, setArrows] = useState<ArrowDatum[]>([])
   const [isEditing, setIsEditing] = useState(false)
-  const [completedSems, setCompletedSems] = useState<PlanSemester[]>(() =>
-    PLAN_SEMESTERS.filter((semester) => !semester.upcoming),
-  )
   const [pdfStatus, setPdfStatus] = useState<{
     state: "idle" | "reading" | "success" | "error"
     message: string
@@ -472,7 +471,7 @@ function ScheduleBuilder({ personalSchedule, onWeeklyScheduleBuilt, context, }: 
         })),
       }))
       const count = result.counts.completed + result.counts.transfer
-      setCompletedSems(semesters)
+      onCompletedSemsChange(semesters)
 
       let message = `${count} completed ${count === 1 ? "course" : "courses"} imported from ${file.name}.` // CHANGED
       if (result.counts.in_progress > 0) {
@@ -949,6 +948,9 @@ export default function App() {
   const hasStudentMessage = messages.some(
     (message) => message.from === "student",
   )
+  const [completedSems, setCompletedSems] = useState<PlanSemester[]>(() =>
+  PLAN_SEMESTERS.filter((semester) => !semester.upcoming),
+  )
 
   useEffect(() => {
     Object.values(MASCOT_SRCS).forEach((src) => {
@@ -1375,6 +1377,15 @@ export default function App() {
           setAnswers={setAnswers}
           onFinish={finishOnboarding}
           onExit={exitOnboarding}
+          onTranscriptParsed={(result) => {
+            const semesters: PlanSemester[] = result.semesters.map((semester) => ({
+              id: semester.id,
+              label: semester.label,
+              sublabel: "Completed",
+              courses: semester.courses.map((course) => ({ ...course, status: "completed" })),
+            }))
+            setCompletedSems(semesters)
+          }}
         />
       </div>
 
@@ -1465,6 +1476,8 @@ export default function App() {
                   personalSchedule={personalSchedule}
                   onWeeklyScheduleBuilt={setPersonalSchedule}
                   context={context}
+                  completedSems={completedSems}
+                  onCompletedSemsChange={setCompletedSems}
                 />
               }
               onAsk={pickSuggestion}

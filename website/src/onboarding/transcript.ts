@@ -48,65 +48,82 @@ function hasSupportedSignature(bytes: Uint8Array): boolean {
   return isPdf || isPng || isJpeg
 }
 
+// mirrors TranscriptResult from website/src/custom/api.ts (workspace's "Import Transcript" button)
+export interface OnboardingTranscriptResult {
+  semesters: {
+    id: string
+    label: string
+    courses: { code: string; name: string; credits: number }[]
+  }[]
+  counts: { completed: number; transfer: number; in_progress: number }
+  warnings: string[]
+  validation_errors: string[]
+  agent_loaded: boolean
+}
+
 export interface TranscriptUpload {
-  promise: Promise<void>
+  promise: Promise<OnboardingTranscriptResult> 
   cancel: () => void
 }
 
 /**
- * No transcript service is connected yet, so "uploading" reads the file into
- * memory for this visit and verifies it is a real PDF or image. Nothing is sent
- * to a server, and the contents are not analyzed.
+ * Uploads the transcript to the backend parser (POST /transcript), which extracts
+ * the student's academic history and loads it for the advising agent and scheduler.
  */
 export function uploadTranscript(
   file: File,
   onProgress: (fraction: number) => void,
 ): TranscriptUpload {
-  const reader = new FileReader()
-  const startedAt = performance.now()
+  const xhr = new XMLHttpRequest()
   let cancelled = false
 
-  const read = new Promise<void>((resolve, reject) => {
-    reader.onprogress = (event) => {
-      if (event.lengthComputable)
-        onProgress(Math.min(0.95, event.loaded / event.total))
-    }
-    reader.onerror = () =>
-      reject(
-        new Error(
-          "We couldn’t read that file. Please try again or choose another one.",
-        ),
-      )
-    reader.onabort = () => reject(new UploadCancelled())
-    reader.onload = () => {
-      const header = new Uint8Array(
-        reader.result as ArrayBuffer,
-        0,
-        Math.min(8, file.size),
-      )
-      if (hasSupportedSignature(header)) resolve()
-      else
-        reject(
-          new Error(
-            "That file doesn’t look like a valid PDF or image. Please choose another one.",
-          ),
-        )
-    }
-    reader.readAsArrayBuffer(file)
-  })
+  const promise = new Promise<OnboardingTranscriptResult>((resolve, reject) => {
+    const form = new FormData()
+    form.append("file", file)
 
-  const promise = read.then(async () => {
-    const remaining = MIN_FEEDBACK_MS - (performance.now() - startedAt)
-    if (remaining > 0) await new Promise((r) => setTimeout(r, remaining))
-    if (cancelled) throw new UploadCancelled()
-    onProgress(1)
+    xhr.open("POST", "http://localhost:8000/transcript")
+
+    xhr.upload.onprogress = (event) => {
+      if (event.lengthComputable) {
+        onProgress(Math.min(0.95, event.loaded / event.total))
+      }
+    }
+
+    xhr.onload = () => {
+      if (cancelled) return  // onabort already rejected
+      if (xhr.status >= 200 && xhr.status < 300) {
+        try {
+          const data = JSON.parse(xhr.responseText) as OnboardingTranscriptResult
+          onProgress(1)
+          resolve(data)
+        } catch {
+          reject(new Error("The server's response couldn't be read. Please try again."))
+        }
+      } else {
+        let message = "That file could not be processed. Please try again."
+        try {
+          const data = JSON.parse(xhr.responseText)
+          if (data?.detail) message = data.detail
+        } catch {
+          // keep the generic message
+        }
+        reject(new Error(message))
+      }
+    }
+
+    xhr.onerror = () =>
+      reject(new Error("We couldn't reach the server. Please check your connection and try again."))
+
+    xhr.onabort = () => reject(new UploadCancelled())
+
+    xhr.send(form)
   })
 
   return {
     promise,
     cancel: () => {
       cancelled = true
-      if (reader.readyState === FileReader.LOADING) reader.abort()
+      xhr.abort()
     },
   }
 }

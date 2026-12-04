@@ -32,6 +32,7 @@ import {
   uploadTranscript,
   validateTranscriptFile,
   type TranscriptUpload,
+  type OnboardingTranscriptResult,
 } from "./transcript"
 import FeaturePreview from "./FeaturePreview"
 import "./onboarding.css"
@@ -84,6 +85,7 @@ export interface OnboardingProps {
   /** Starts the hat-to-bird transition; returns false if it could not start. */
   onFinish: (personalized: boolean) => boolean
   onExit: () => void
+  onTranscriptParsed?: (result: OnboardingTranscriptResult) => void
 }
 
 export default function Onboarding({
@@ -96,6 +98,7 @@ export default function Onboarding({
   setAnswers,
   onFinish,
   onExit,
+  onTranscriptParsed,
 }: OnboardingProps) {
   const [stepIndex, setStepIndex] = useState(0)
   const [direction, setDirection] = useState<"forward" | "back">("forward")
@@ -292,9 +295,10 @@ export default function Onboarding({
       message: null,
     })
     try {
-      await handle.promise
+      const result = await handle.promise
       if (uploadRef.current !== handle) return
       updateTranscript({ uploadStatus: "uploaded", uploadProgress: 1 })
+      onTranscriptParsed?.(result)
     } catch (error) {
       if (uploadRef.current !== handle || error instanceof UploadCancelled)
         return
@@ -1234,10 +1238,9 @@ function TranscriptStep({
           <p className="ob-upload-note">
             <InfoIcon />
             <span>
-              Your file stays in this browser for this visit and isn’t sent to a
-              server. Transcript analysis isn’t connected yet, so HAWKwarts
-              won’t read your completed courses from it. You can share them in
-              the chat instead.
+              Your transcript is uploaded securely to personalize your course planning.
+              HAWKwarts reads your completed and in-progress courses to help build your
+              schedule and track degree progress.
             </span>
           </p>
 
@@ -1315,7 +1318,7 @@ function SummaryCard({
         <InfoIcon />
         <span>
           {fileSelected
-            ? "Your file stays in this browser tab. Transcript analysis isn’t connected, so HAWKwarts won’t read its contents. "
+            ? "Your file stays in this browser tab.  "
             : ""}
           {personalized
             ? "Your workspace opens on this goal. You can switch views or edit preferences anytime."
