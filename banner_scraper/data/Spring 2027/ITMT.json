@@ -44,8 +44,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 16,
+            "remaining": 24,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -78,8 +78,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -130,8 +130,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 36,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -164,8 +164,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -198,8 +198,8 @@
           ],
           "availability": {
             "capacity": 250,
-            "actual": 0,
-            "remaining": 250,
+            "actual": 5,
+            "remaining": 245,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -232,8 +232,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 25,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -266,8 +266,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -300,8 +300,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 11,
+            "remaining": 14,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -898,47 +898,19 @@
               "days": "",
               "location": "TBA",
               "schedule_type": "Independent Study/Research",
-              "instructors": []
-            }
-          ],
-          "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        },
-        {
-          "section": "152",
-          "section_name": "",
-          "crn": "51028",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=51028",
-          "credits": 12.0,
-          "schedule_type": "Independent Study/Research",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "TBA",
-              "days": "",
-              "location": "TBA",
-              "schedule_type": "Independent Study/Research",
               "instructors": [
                 {
-                  "name": "Daniel Tomal",
-                  "email": "tomal@illinoistech.edu",
+                  "name": "Rahul Patel",
+                  "email": "rpatel37@illinoistech.edu",
                   "primary": true
                 }
               ]
             }
           ],
           "availability": {
-            "capacity": 5,
+            "capacity": 10,
             "actual": 0,
-            "remaining": 5,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1013,6 +985,40 @@
           }
         },
         {
+          "section": "181",
+          "section_name": "",
+          "crn": "54841",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54841",
+          "credits": 12.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Cynthia S. Hood",
+                  "email": "hood@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 3,
+            "actual": 1,
+            "remaining": 2,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
           "section": "190",
           "section_name": "",
           "crn": "27301",
@@ -1081,6 +1087,40 @@
           }
         },
         {
+          "section": "204",
+          "section_name": "",
+          "crn": "54804",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54804",
+          "credits": 12.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Yousef M. Elmehdwi",
+                  "email": "yelmehdwi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 1,
+            "actual": 1,
+            "remaining": 0,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
           "section": "220",
           "section_name": "",
           "crn": "52539",
@@ -1141,8 +1181,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 1,
+            "remaining": 4,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1255,13 +1295,48 @@
       "course_description": "This course is for graduate students interested in getting academic credit for approved experiential learning. Students will have to get approval from their academic advisor and faculty supervising the course. 50 <= hours of experiential learning <100 is equivalent to 1 credit hour, 100 <=hours of experiential learning<150 is granted 2 credit hours, and hours of experiential learning >=150 will be granted 3 credit hours. The department will have policies to ensure the integrity in assessment. Students are required to keep time logs approved on a weekly basis by their supervisor.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54850",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54850",
+          "credits": 3.0,
+          "schedule_type": "Internship",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Internship",
+              "instructors": [
+                {
+                  "name": "Jeremy Robert Hajek",
+                  "email": "hajek@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 5,
+            "actual": 1,
+            "remaining": 4,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     }
   ]
 }

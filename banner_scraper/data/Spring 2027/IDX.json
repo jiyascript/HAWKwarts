@@ -94,9 +94,9 @@
             }
           ],
           "availability": {
-            "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "capacity": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 30,
             "waitlist_actual": 0,
             "waitlist_remaining": 30
@@ -183,8 +183,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 PM - 3:05 PM",
-              "days": "TR",
+              "time": "1:50 PM - 4:30 PM",
+              "days": "R",
               "location": "TBA",
               "schedule_type": "Studio",
               "instructors": [
@@ -197,9 +197,9 @@
             }
           ],
           "availability": {
-            "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "capacity": 20,
+            "actual": 6,
+            "remaining": 14,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -708,9 +708,9 @@
             }
           ],
           "availability": {
-            "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "capacity": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -742,9 +742,77 @@
             }
           ],
           "availability": {
-            "capacity": 12,
+            "capacity": 20,
+            "actual": 5,
+            "remaining": 15,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "03",
+          "section_name": "Augmented and Virtual Reality",
+          "crn": "54262",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54262",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Mark Roman Miller",
+                  "email": "mmiller30@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
             "actual": 0,
-            "remaining": 12,
+            "remaining": 10,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "04",
+          "section_name": "Methods of Community Dev",
+          "crn": "54263",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54263",
+          "credits": 3.0,
+          "schedule_type": "Studio",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 12:40 PM",
+              "days": "R",
+              "location": "TBA",
+              "schedule_type": "Studio",
+              "instructors": [
+                {
+                  "name": "Maura Aileen Shea",
+                  "email": "mshea@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -761,13 +829,48 @@
       "course_description": "Student-driven course to explore contemporary issues in the field of design. Students may take this class multiple times, non-concurrently, for a maximum of 12 credits towards their degree.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "ID Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "53029",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=53029",
+          "credits": 3.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Carlos Teixeira",
+                  "email": "carlos@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 5,
+            "actual": 0,
+            "remaining": 5,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     }
   ]
 }

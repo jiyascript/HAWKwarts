@@ -61,8 +61,8 @@
           ],
           "availability": {
             "capacity": 70,
-            "actual": 0,
-            "remaining": 70,
+            "actual": 22,
+            "remaining": 48,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -113,11 +113,11 @@
           ],
           "availability": {
             "capacity": 44,
-            "actual": 0,
-            "remaining": 44,
+            "actual": 44,
+            "remaining": 0,
             "waitlist_capacity": 2,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 2
+            "waitlist_actual": 2,
+            "waitlist_remaining": 0
           }
         },
         {
@@ -147,11 +147,11 @@
           ],
           "availability": {
             "capacity": 22,
-            "actual": 0,
-            "remaining": 22,
+            "actual": 22,
+            "remaining": 0,
             "waitlist_capacity": 2,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 2
+            "waitlist_actual": 2,
+            "waitlist_remaining": 0
           }
         },
         {
@@ -181,11 +181,11 @@
           ],
           "availability": {
             "capacity": 22,
-            "actual": 0,
-            "remaining": 22,
+            "actual": 22,
+            "remaining": 0,
             "waitlist_capacity": 2,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 2
+            "waitlist_actual": 2,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -199,48 +199,13 @@
       "course_description": "Sinusoidal excitation and phasors. AC steady-state circuit analysis using phasors. Complex frequency, network functions, pole-zero analysis, frequency response, and resonance. Two-port networks, transformers, mutual inductance, AC steady-state power, RMS values, introduction to three-phase systems and Fourier series. Note: ECE 216 is for non-ECE majors.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Undergraduate",
-      "attributes": "Standard Tuition Rate",
-      "restrictions": "May not be enrolled in one of the following Majors: Computer Engineering Electrical and Computer Engrg Electrical Engineering",
-      "prerequisites": "Prerequisite required",
-      "general_requirements": "Course or Test: ECE 211 Minimum Grade of C May not be taken concurrently.",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "21730",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=21730",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "11:25 AM - 12:40 PM",
-              "days": "TR",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Mohammad Hassan Modir Shanechi",
-                  "email": "shanechi@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 1,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 1
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "ECE",
@@ -285,8 +250,8 @@
           ],
           "availability": {
             "capacity": 44,
-            "actual": 0,
-            "remaining": 44,
+            "actual": 13,
+            "remaining": 31,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -319,8 +284,8 @@
           ],
           "availability": {
             "capacity": 22,
-            "actual": 0,
-            "remaining": 22,
+            "actual": 1,
+            "remaining": 21,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -353,8 +318,8 @@
           ],
           "availability": {
             "capacity": 22,
-            "actual": 0,
-            "remaining": 22,
+            "actual": 12,
+            "remaining": 10,
             "waitlist_capacity": 3,
             "waitlist_actual": 0,
             "waitlist_remaining": 3
@@ -421,12 +386,12 @@
             }
           ],
           "availability": {
-            "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "capacity": 50,
+            "actual": 46,
+            "remaining": 4,
             "waitlist_capacity": 2,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 2
+            "waitlist_actual": 1,
+            "waitlist_remaining": 1
           }
         }
       ]
@@ -491,8 +456,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 33,
+            "remaining": 7,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -528,7 +493,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 11:15 AM",
+              "time": "11:25 AM - 12:40 PM",
               "days": "TR",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -543,8 +508,8 @@
           ],
           "availability": {
             "capacity": 36,
-            "actual": 0,
-            "remaining": 36,
+            "actual": 18,
+            "remaining": 18,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -577,8 +542,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 14,
+            "remaining": 4,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -611,8 +576,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 4,
+            "remaining": 14,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -663,8 +628,8 @@
           ],
           "availability": {
             "capacity": 24,
-            "actual": 0,
-            "remaining": 24,
+            "actual": 24,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -682,7 +647,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
+              "time": "8:35 AM - 11:15 AM",
               "days": "W",
               "location": "Siegel Hall 001",
               "schedule_type": "Lab",
@@ -697,11 +662,11 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 12,
+            "remaining": 0,
             "waitlist_capacity": 2,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 2
+            "waitlist_actual": 2,
+            "waitlist_remaining": 0
           }
         },
         {
@@ -716,8 +681,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
-              "days": "R",
+              "time": "8:35 AM - 11:15 AM",
+              "days": "F",
               "location": "Siegel Hall 001",
               "schedule_type": "Lab",
               "instructors": [
@@ -731,8 +696,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 12,
+            "remaining": 0,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -817,8 +782,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 4,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -851,8 +816,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 4,
+            "remaining": 8,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -903,8 +868,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 3,
+            "remaining": 27,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -937,8 +902,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 6,
+            "remaining": 4,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -1006,8 +971,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 7,
+            "remaining": 5,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -1026,7 +991,7 @@
             {
               "type": "Class",
               "time": "8:35 AM - 11:15 AM",
-              "days": "M",
+              "days": "T",
               "location": "Siegel Hall 001",
               "schedule_type": "Lab",
               "instructors": [
@@ -1040,8 +1005,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 7,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1092,13 +1057,82 @@
       "course_description": "Analytical Methods for the Economic operation of power systems with consideration of transmission losses. Analytical methods for the optimal scheduling of power generation, including real power and reactive power. Analytical methods for the estimation of power system state. Analytical methods for the modeling of smart grid cybersecurity.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "EECE Professional Elective, Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "",
-      "general_requirements": "",
+      "prerequisites": "Prerequisite required",
+      "general_requirements": "( Course or Test: ECE 319 Minimum Grade of D May not be taken concurrently. ) or ( May not be taken concurrently. )",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54805",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54805",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "5:00 PM - 7:40 PM",
+              "days": "W",
+              "location": "IIT Tower 16F4-1",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Mohammad Shahidehpour",
+                  "email": "ms@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 30,
+            "actual": 2,
+            "remaining": 28,
+            "waitlist_capacity": 5,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 5
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "",
+          "crn": "20828",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=20828",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Mohammad Shahidehpour",
+                  "email": "ms@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
+            "actual": 3,
+            "remaining": 7,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "ECE",
@@ -1160,8 +1194,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 4,
+            "remaining": 26,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1193,9 +1227,9 @@
             }
           ],
           "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "capacity": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -1214,7 +1248,7 @@
             {
               "type": "Class",
               "time": "8:35 AM - 11:15 AM",
-              "days": "T",
+              "days": "M",
               "location": "Siegel Hall 310A",
               "schedule_type": "Lab",
               "instructors": [
@@ -1228,8 +1262,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 4,
+            "remaining": 26,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -1285,8 +1319,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 6,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1324,8 +1358,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 4,
+            "remaining": 6,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1393,8 +1427,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 2,
+            "remaining": 28,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -1427,8 +1461,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 6,
+            "remaining": 4,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -1513,8 +1547,8 @@
           ],
           "availability": {
             "capacity": 24,
-            "actual": 0,
-            "remaining": 24,
+            "actual": 23,
+            "remaining": 1,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -1547,8 +1581,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 11,
+            "remaining": 1,
             "waitlist_capacity": 3,
             "waitlist_actual": 0,
             "waitlist_remaining": 3
@@ -1581,8 +1615,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 12,
+            "remaining": 0,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -1667,8 +1701,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -1701,8 +1735,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 4,
+            "remaining": 6,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1959,8 +1993,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1993,8 +2027,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2045,8 +2079,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -2352,8 +2386,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2591,13 +2625,48 @@
       "course_description": "The primary distinguishing features of 5th Generation (5G) wireless network are its operations in the mm wave region for effectively handling Machine Type Communication (MTC) for supporting secure and tactile Internet of Things (IoT) and cloud based virtualization and operations. This course covers the details of 5G Cloud based Radio Access Network (C-RAN) and the 5G Core along with how the cloud infrastructure creates a very powerful flexible, secure, and reliable network through virtualization and Network Slicing. Unique features of 5G New Radio (NR) including accessing and duplexing schemes, mm wave operation, and enhanced coverage are discussed. The capabilities of the 5G Core which provides a very flexible usage of network resources are discussed. Projects will entail application to a selected set of use cases in the domains of smart city, smart transportation, and e-Health among others.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
-      "restrictions": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "53172",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=53172",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Suresh R Borkar",
+                  "email": "borkar@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 2,
+            "actual": 2,
+            "remaining": 0,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "ECE",
@@ -2727,8 +2796,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2761,42 +2830,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 10,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 10
-          }
-        },
-        {
-          "section": "03",
-          "section_name": "",
-          "crn": "50485",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=50485",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "India International Internet Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "TBA",
-              "days": "",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Fei Shang",
-                  "email": "fshang2@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 10,
             "waitlist_actual": 0,
             "waitlist_remaining": 10
@@ -2886,8 +2921,8 @@
           ],
           "availability": {
             "capacity": 32,
-            "actual": 0,
-            "remaining": 32,
+            "actual": 2,
+            "remaining": 30,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2925,36 +2960,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        },
-        {
-          "section": "03",
-          "section_name": "",
-          "crn": "52912",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=52912",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "India International Internet Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "TBA",
-              "days": "",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": []
-            }
-          ],
-          "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3021,9 +3028,9 @@
             }
           ],
           "availability": {
-            "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "capacity": 30,
+            "actual": 4,
+            "remaining": 26,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3056,36 +3063,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        },
-        {
-          "section": "03",
-          "section_name": "",
-          "crn": "51412",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=51412",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "India International Internet Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "TBA",
-              "days": "",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": []
-            }
-          ],
-          "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 5,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3187,8 +3166,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -3221,8 +3200,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -3579,8 +3558,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 4,
+            "remaining": 36,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -3613,8 +3592,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 4,
+            "remaining": 11,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3784,8 +3763,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 7,
+            "remaining": 23,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3818,8 +3797,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 7,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3955,8 +3934,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 7,
+            "remaining": 13,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3989,8 +3968,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4075,8 +4054,8 @@
           ],
           "availability": {
             "capacity": 45,
-            "actual": 0,
-            "remaining": 45,
+            "actual": 5,
+            "remaining": 40,
             "waitlist_capacity": 2,
             "waitlist_actual": 0,
             "waitlist_remaining": 2
@@ -4109,8 +4088,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 5,
+            "remaining": 10,
             "waitlist_capacity": 1,
             "waitlist_actual": 0,
             "waitlist_remaining": 1
@@ -4757,8 +4736,8 @@
           ],
           "availability": {
             "capacity": 21,
-            "actual": 0,
-            "remaining": 21,
+            "actual": 1,
+            "remaining": 20,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5029,8 +5008,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5199,8 +5178,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5710,8 +5689,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5762,8 +5741,8 @@
           ],
           "availability": {
             "capacity": 80,
-            "actual": 0,
-            "remaining": 80,
+            "actual": 2,
+            "remaining": 78,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99

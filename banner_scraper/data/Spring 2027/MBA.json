@@ -43,12 +43,12 @@
             }
           ],
           "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "capacity": 18,
+            "actual": 18,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 4,
+            "waitlist_remaining": 95
           }
         },
         {
@@ -78,8 +78,42 @@
           ],
           "availability": {
             "capacity": 500,
+            "actual": 15,
+            "remaining": 485,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54864",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54864",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "2:00 PM - 3:15 PM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Eszter Jakopanecz",
+                  "email": "ejakopanecz@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
             "actual": 0,
-            "remaining": 500,
+            "remaining": 20,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -146,9 +180,9 @@
             }
           ],
           "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "capacity": 25,
+            "actual": 12,
+            "remaining": 13,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -207,7 +241,7 @@
       "mutual_exclusions": "",
       "sections": [
         {
-          "section": "B88",
+          "section": "A88",
           "section_name": "",
           "crn": "53415",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=53415",
@@ -233,8 +267,42 @@
           ],
           "availability": {
             "capacity": 500,
+            "actual": 15,
+            "remaining": 485,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54862",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54862",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "11:30 AM - 12:45 PM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Eszter Jakopanecz",
+                  "email": "ejakopanecz@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
             "actual": 0,
-            "remaining": 500,
+            "remaining": 20,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -302,8 +370,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 11,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -344,7 +412,7 @@
           }
         },
         {
-          "section": "A88",
+          "section": "B88",
           "section_name": "",
           "crn": "52327",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=52327",
@@ -370,8 +438,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 12,
+            "remaining": 488,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -422,11 +490,45 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 16,
+            "remaining": 484,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54863",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54863",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "11:30 AM - 12:45 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Tanushri Banerjee",
+                  "email": "tbanerjee1@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 1,
+            "remaining": 19,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -474,8 +576,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 24,
+            "remaining": 476,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -526,8 +628,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 13,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -597,7 +699,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Business Graduate Tuition Rate",
-      "restrictions": "",
+      "restrictions": "Must be assigned one of the following Student Attributes: Mandarin Beacon Students",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -827,40 +929,6 @@
                 {
                   "name": "M Krishna Erramilli",
                   "email": "merramil@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        },
-        {
-          "section": "106",
-          "section_name": "",
-          "crn": "27942",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=27942",
-          "credits": 4.5,
-          "schedule_type": "Independent Study/Research",
-          "campus": "Downtown Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Independent Study/Research",
-              "time": "TBA",
-              "days": "",
-              "location": "TBA",
-              "schedule_type": "Independent Study/Research",
-              "instructors": [
-                {
-                  "name": "Nik Rokop",
-                  "email": "nrokop@illinoistech.edu",
                   "primary": true
                 }
               ]
@@ -1175,8 +1243,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 11,
+            "remaining": 489,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1261,8 +1329,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 6,
+            "remaining": 494,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1313,8 +1381,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 5,
+            "remaining": 495,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

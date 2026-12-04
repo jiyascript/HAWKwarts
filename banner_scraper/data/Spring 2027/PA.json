@@ -61,8 +61,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -266,8 +266,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -303,7 +303,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "MPA Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -335,8 +335,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 6,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -438,8 +438,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -541,8 +541,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99

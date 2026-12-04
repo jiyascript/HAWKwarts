@@ -27,13 +27,48 @@
       "course_description": "This course examines theoretical explanations for the relationship between governments, society, and the global economy. It considers structural industrial shifts and the impact of technology on production, economic competitiveness and social welfare. Themes include labor value, bureaucratic theory, class conflicts and in the internationalization of capital.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Undergraduate",
+      "attributes": "Communications Requirement, Social Sciences Requirement, Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54853",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54853",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Yuri S. Mansury",
+                  "email": "ymansury@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 51,
+            "actual": 0,
+            "remaining": 51,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        }
+      ]
     },
     {
       "course_code": "SSCI",
@@ -78,13 +113,48 @@
       "course_description": "Investigates a topic of current interest at the introductory level. Course may be taken multiple times provided the topic is different each time.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Undergraduate",
+      "attributes": "Communications Requirement, Social Sciences Requirement, Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "M1",
+          "section_name": "Introduction to Computational",
+          "crn": "54854",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54854",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Yuri S. Mansury",
+                  "email": "ymansury@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 51,
+            "actual": 0,
+            "remaining": 51,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        }
+      ]
     },
     {
       "course_code": "SSCI",
@@ -131,8 +201,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "3:15 PM - 4:30 PM",
-              "days": "TR",
+              "time": "1:50 PM - 3:05 PM",
+              "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -146,8 +216,8 @@
           ],
           "availability": {
             "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
+            "actual": 16,
+            "remaining": 11,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -521,11 +591,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         },
         {
@@ -555,11 +625,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
+            "actual": 16,
+            "remaining": 9,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         },
         {
@@ -589,8 +659,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 23,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

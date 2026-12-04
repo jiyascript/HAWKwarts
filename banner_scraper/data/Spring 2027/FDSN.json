@@ -65,9 +65,48 @@
             }
           ],
           "availability": {
-            "capacity": 110,
+            "capacity": 105,
+            "actual": 57,
+            "remaining": 48,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "05",
+          "section_name": "",
+          "crn": "54802",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54802",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India International Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Internet",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Kelly A. Roehl",
+                  "email": "kroehl@illinoistech.edu",
+                  "primary": true
+                },
+                {
+                  "name": "Britt Burton-Freeman",
+                  "email": "bburton@illinoistech.edu",
+                  "primary": false
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
             "actual": 0,
-            "remaining": 110,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -135,8 +174,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 4,
+            "remaining": 31,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -169,11 +208,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 25,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 5,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -221,8 +260,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 1,
+            "remaining": 34,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -255,8 +294,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 7,
+            "remaining": 18,
             "waitlist_capacity": 10,
             "waitlist_actual": 0,
             "waitlist_remaining": 10
@@ -443,8 +482,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 2,
+            "remaining": 33,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -477,8 +516,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 4,
+            "remaining": 21,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -671,8 +710,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1013,8 +1052,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1103,9 +1142,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1224,8 +1263,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1344,8 +1383,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 4,
+            "remaining": 6,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1600,8 +1639,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1634,8 +1673,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 1,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5

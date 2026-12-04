@@ -1,0 +1,301 @@
+{
+  "term": "Spring 2027",
+  "courses": [
+    {
+      "course_code": "COOP",
+      "course_num": "010",
+      "course_combined": "COOP 010",
+      "title": "PT Co-Op Education UG",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=010",
+      "course_description": "This course provides administrative credits to students participating in a part-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54870",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54870",
+          "credits": 4.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "COOP",
+      "course_num": "011",
+      "course_combined": "COOP 011",
+      "title": "PT Co-Op Education UG",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=011",
+      "course_description": "This course provides a 0-credit course code for undergraduate students participating in a part-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54871",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54871",
+          "credits": 0.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "COOP",
+      "course_num": "012",
+      "course_combined": "COOP 012",
+      "title": "FT Co-Op Education UG",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=012",
+      "course_description": "This course provides administrative credits to students participating in a full-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Graduate Business, Graduate, Non Credit",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54872",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54872",
+          "credits": 8.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "COOP",
+      "course_num": "013",
+      "course_combined": "COOP 013",
+      "title": "FT Co-Op Education UG",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=013",
+      "course_description": "This course provides a 0-credit course code for undergraduate students participating in a full-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Graduate Business, Graduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54873",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54873",
+          "credits": 0.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "COOP",
+      "course_num": "020",
+      "course_combined": "COOP 020",
+      "title": "PT Co-Op Education GR",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=020",
+      "course_description": "This course provides administrative credits to graduate-level students participating in a part-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54874",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54874",
+          "credits": 3.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "COOP",
+      "course_num": "021",
+      "course_combined": "COOP 021",
+      "title": "PT Co-Op Education GR",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=021",
+      "course_description": "This course provides a 0-credit course code for graduate-level students participating in a part-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54875",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54875",
+          "credits": 0.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "COOP",
+      "course_num": "022",
+      "course_combined": "COOP 022",
+      "title": "FT Co-Op Education GR",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=022",
+      "course_description": "This course provides administrative credits to graduate-level students participating in a full-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Graduate Business, Graduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54876",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54876",
+          "credits": 6.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "COOP",
+      "course_num": "023",
+      "course_combined": "COOP 023",
+      "title": "FT Co-Op Education GR",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=COOP&crse_numb_in=023",
+      "course_description": "This course provides a 0-credit course code for graduate-level students participating in a full-time co-op experience. To receive a satisfactory grade, students must complete a mid-term and final self-assessment survey and have their employer complete a final evaluation.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Graduate Business, Graduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54877",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54877",
+          "credits": 0.0,
+          "schedule_type": "Cooperative Education COOP",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -60,11 +60,20 @@
           "schedule_type": "Practicum",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Practicum",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 1,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -546,8 +555,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 11:25 AM",
-              "days": "TR",
+              "time": "TBA",
+              "days": "",
               "location": "TBA",
               "schedule_type": "Law Legal Writing 4",
               "instructors": [
@@ -561,8 +570,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -580,8 +589,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "6:00 PM - 7:25 PM",
-              "days": "MW",
+              "time": "TBA",
+              "days": "",
               "location": "TBA",
               "schedule_type": "Law Legal Writing 4",
               "instructors": [
@@ -620,8 +629,8 @@
               "schedule_type": "Law Legal Writing 4",
               "instructors": [
                 {
-                  "name": "Law Faculty TBA",
-                  "email": "",
+                  "name": "Keith L Southam",
+                  "email": "ksoutham@illinoistech.edu",
                   "primary": true
                 }
               ]
@@ -629,8 +638,8 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "actual": 11,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -681,8 +690,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 14,
+            "remaining": 46,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -832,8 +841,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 10,
+            "remaining": 20,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1071,8 +1080,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 5,
+            "remaining": 15,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1174,8 +1183,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 44,
+            "remaining": 46,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1537,8 +1546,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 24,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2099,8 +2108,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 43,
+            "remaining": 17,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2337,12 +2346,12 @@
             }
           ],
           "availability": {
-            "capacity": 100,
-            "actual": 0,
-            "remaining": 100,
-            "waitlist_capacity": 10,
+            "capacity": 104,
+            "actual": 104,
+            "remaining": 0,
+            "waitlist_capacity": 0,
             "waitlist_actual": 0,
-            "waitlist_remaining": 10
+            "waitlist_remaining": 0
           }
         },
         {
@@ -2371,11 +2380,11 @@
             }
           ],
           "availability": {
-            "capacity": 100,
-            "actual": 0,
-            "remaining": 100,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
+            "capacity": 101,
+            "actual": 101,
+            "remaining": 0,
+            "waitlist_capacity": 1,
+            "waitlist_actual": 1,
             "waitlist_remaining": 0
           }
         }
@@ -2537,8 +2546,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 13,
+            "remaining": 17,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2606,8 +2615,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 33,
+            "remaining": 57,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2913,8 +2922,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 28,
+            "remaining": 62,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3016,8 +3025,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 23,
+            "remaining": 67,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3283,8 +3292,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 38,
+            "remaining": 961,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3335,8 +3344,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 48,
+            "remaining": 42,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3486,8 +3495,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 79,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3520,8 +3529,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 72,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3568,8 +3577,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 74,
+            "remaining": 925,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3587,17 +3596,23 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "8:25 AM - 9:50 AM",
-              "days": "TR",
+              "time": "9:00 AM - 10:25 AM",
+              "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Mary T Nagel",
+                  "email": "mnagel1@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 52,
+            "remaining": 38,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3664,8 +3679,8 @@
             },
             {
               "type": "Class",
-              "time": "10:00 AM - 10:55 AM",
-              "days": "F",
+              "time": "11:15 AM - 12:10 PM",
+              "days": "W",
               "location": "TBA",
               "schedule_type": "Law Legal Writing 2",
               "instructors": [
@@ -3679,8 +3694,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 32,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3727,8 +3742,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 27,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3775,8 +3790,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 27,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3808,8 +3823,8 @@
             },
             {
               "type": "Class",
-              "time": "10:00 AM - 10:55 AM",
-              "days": "F",
+              "time": "11:15 AM - 12:10 PM",
+              "days": "W",
               "location": "TBA",
               "schedule_type": "Law Legal Writing 2",
               "instructors": [
@@ -3823,8 +3838,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 32,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3871,8 +3886,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 31,
+            "remaining": 4,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3919,15 +3934,15 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 28,
+            "remaining": 971,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
           }
         },
         {
-          "section": "51",
+          "section": "07",
           "section_name": "",
           "crn": "51708",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=51708",
@@ -3967,15 +3982,15 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 25,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
           }
         },
         {
-          "section": "52",
+          "section": "08",
           "section_name": "",
           "crn": "52410",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=52410",
@@ -4000,8 +4015,8 @@
             },
             {
               "type": "Class",
-              "time": "4:00 PM - 4:55 PM",
-              "days": "F",
+              "time": "5:00 PM - 5:55 PM",
+              "days": "W",
               "location": "TBA",
               "schedule_type": "Law Legal Writing 2",
               "instructors": [
@@ -4015,8 +4030,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 25,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4034,23 +4049,37 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "8:00 PM - 8:55 PM",
-              "days": "TR",
+              "time": "8:00 PM - 9:25 PM",
+              "days": "T",
               "location": "TBA",
               "schedule_type": "Law Legal Writing 2",
               "instructors": [
                 {
-                  "name": "Kathryn M Bjorklund",
-                  "email": "kbjorklund@illinoistech.edu",
+                  "name": "Cherish M. Keller",
+                  "email": "ckeller@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Class",
+              "time": "8:00 PM - 8:55 PM",
+              "days": "R",
+              "location": "TBA",
+              "schedule_type": "Law Legal Writing 2",
+              "instructors": [
+                {
+                  "name": "Cherish M. Keller",
+                  "email": "ckeller@illinoistech.edu",
                   "primary": true
                 }
               ]
             }
           ],
           "availability": {
-            "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "capacity": 50,
+            "actual": 38,
+            "remaining": 12,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4115,8 +4144,42 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 49,
+            "remaining": 41,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "",
+          "crn": "51667",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=51667",
+          "credits": 4.0,
+          "schedule_type": "Lecture",
+          "campus": "Downtown Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 11:50 AM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Lucien M Ferguson",
+                  "email": "lferguson3@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 90,
+            "actual": 45,
+            "remaining": 45,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4149,8 +4212,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 76,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4183,8 +4246,8 @@
           ],
           "availability": {
             "capacity": 140,
-            "actual": 0,
-            "remaining": 140,
+            "actual": 40,
+            "remaining": 100,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4303,8 +4366,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 5,
+            "remaining": 25,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4392,7 +4455,7 @@
             {
               "type": "Class",
               "time": "10:00 AM - 11:25 AM",
-              "days": "MW",
+              "days": "TR",
               "location": "TBA",
               "schedule_type": "Law Doctrinal Course",
               "instructors": [
@@ -4406,11 +4469,11 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
-            "waitlist_capacity": 0,
+            "actual": 86,
+            "remaining": 4,
+            "waitlist_capacity": 10,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 10
           }
         }
       ]
@@ -4477,7 +4540,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:40 AM - 11:35 AM",
+              "time": "10:55 AM - 11:50 AM",
               "days": "MTR",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -4492,8 +4555,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 41,
+            "remaining": 49,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4526,8 +4589,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 20,
+            "remaining": 70,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4595,8 +4658,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 32,
+            "remaining": 58,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4613,13 +4676,48 @@
       "course_description": "A study of the federal income tax laws as they affect individuals. Major topics include: identification of income, deductions, exclusions, and credits; assignment of income; timing principles; capital gains and losses; and deferral and nonrecognition provisions.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
-      "restrictions": "",
+      "levels": "Graduate Business, Master of Laws, Law",
+      "attributes": "CK Law Tuition Rate",
+      "restrictions": "May not be enrolled as the following Classifications: First Year Day Law First Year Evening Law First Year Part Time Day Law",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54796",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54796",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Downtown Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "6:00 PM - 7:25 PM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Ajay Gupta",
+                  "email": "agupta99@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 90,
+            "actual": 56,
+            "remaining": 34,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "LAW",
@@ -4715,8 +4813,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 69,
+            "remaining": 21,
             "waitlist_capacity": 15,
             "waitlist_actual": 0,
             "waitlist_remaining": 15
@@ -5163,8 +5261,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 30,
+            "remaining": 60,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5271,8 +5369,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 28,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5340,8 +5438,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 35,
+            "remaining": 55,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5374,8 +5472,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 21,
+            "remaining": 39,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5613,8 +5711,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 39,
+            "remaining": 51,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5857,8 +5955,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 10,
+            "remaining": 80,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5928,45 +6026,11 @@
       "catalog_syllabus_url": "",
       "levels": "Master of Laws, Non Credit",
       "attributes": "CK Law Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Degrees: Master of Laws",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
       "sections": [
-        {
-          "section": "51",
-          "section_name": "",
-          "crn": "51817",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=51817",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Downtown Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "6:00 PM - 9:00 PM",
-              "days": "T",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Jennifer Dillman",
-                  "email": "jdillman@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        },
         {
           "section": "52",
           "section_name": "",
@@ -6046,8 +6110,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 37,
+            "remaining": 53,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -6132,8 +6196,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 10,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -6184,8 +6248,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 24,
+            "remaining": 66,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -6366,8 +6430,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 11,
+            "remaining": 49,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -6386,45 +6450,11 @@
       "catalog_syllabus_url": "",
       "levels": "Master of Laws, Non Credit",
       "attributes": "CK Law Tuition Rate",
-      "restrictions": "May not be enrolled in one of the following Programs: Master of Laws",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
       "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "52970",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=52970",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Downtown Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "6:00 PM - 9:00 PM",
-              "days": "R",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Geetu R Naik",
-                  "email": "naikgee@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 22,
-            "actual": 0,
-            "remaining": 22,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        },
         {
           "section": "02",
           "section_name": "",
@@ -6543,8 +6573,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 187,
+            "remaining": 812,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -6615,7 +6645,7 @@
       "levels": "Graduate Business, Master of Laws, Law",
       "attributes": "CK Law Tuition Rate",
       "restrictions": "May not be enrolled as the following Classifications: First Year Day Law First Year Evening Law First Year Part Time Day Law",
-      "prerequisites": "LAW 409",
+      "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
       "sections": [
@@ -6646,8 +6676,8 @@
           ],
           "availability": {
             "capacity": 80,
-            "actual": 0,
-            "remaining": 80,
+            "actual": 29,
+            "remaining": 51,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -6740,17 +6770,17 @@
               "schedule_type": "Lecture",
               "instructors": [
                 {
-                  "name": "Jason Robert Bent",
-                  "email": "jbent@illinoistech.edu",
+                  "name": "Jamie S. Franklin",
+                  "email": "jfranklin5@illinoistech.edu",
                   "primary": true
                 }
               ]
             }
           ],
           "availability": {
-            "capacity": 45,
-            "actual": 0,
-            "remaining": 45,
+            "capacity": 50,
+            "actual": 7,
+            "remaining": 43,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -6886,8 +6916,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 35,
+            "remaining": 55,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -6938,8 +6968,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 60,
+            "remaining": 30,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7077,7 +7107,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Master of Laws, Law, Non Credit",
       "attributes": "CK Law Tuition Rate",
-      "restrictions": "May not be enrolled as the following Classifications: First Year Day Law First Year Evening Law First Year Part Time Day Law",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -7098,13 +7128,19 @@
               "days": "TR",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Jason Robert Bent",
+                  "email": "jbent@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
-            "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "capacity": 81,
+            "actual": 81,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7172,13 +7208,42 @@
       "course_description": "This course involves a comprehensive study of the international trading system, with attention to the role of the General Agreement on Tariffs and Trade, the IMF, and regional and bilateral trading arrangement (e.g. the European Union and the U.S.-Canada Free Trade Agreement). The U.S. legal system with respect to international trade will be considered in detail, including discussion of constitutional issues, treaty-making, and Congressional and Executive authorities. Attention will be given to specific legislation and regulations involving export and import controls, as well as remedies against unfair trade practices. Current issues such as the implications of the EU's 1992 plan, the treatment of nonmarket economies, trade-related aspects of intellectual property, trade in services, and controls on the use of economic sanctions will be analyzed.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate Business, Graduate, Master of Laws, Law, Undergraduate",
+      "attributes": "CK Law Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "52990",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=52990",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Downtown Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "4:00 PM - 5:25 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": []
+            }
+          ],
+          "availability": {
+            "capacity": 30,
+            "actual": 0,
+            "remaining": 30,
+            "waitlist_capacity": 5,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 5
+          }
+        }
+      ]
     },
     {
       "course_code": "LAW",
@@ -7234,8 +7299,8 @@
           ],
           "availability": {
             "capacity": 150,
-            "actual": 0,
-            "remaining": 150,
+            "actual": 136,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7286,8 +7351,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 58,
+            "remaining": 32,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7355,8 +7420,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 24,
+            "remaining": 66,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7475,8 +7540,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 48,
+            "remaining": 42,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7629,11 +7694,11 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 90,
+            "remaining": 0,
             "waitlist_capacity": 15,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 15
+            "waitlist_actual": 15,
+            "waitlist_remaining": 0
           }
         },
         {
@@ -7663,8 +7728,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 58,
+            "remaining": 32,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7799,12 +7864,46 @@
             }
           ],
           "availability": {
-            "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
-            "waitlist_capacity": 10,
+            "capacity": 103,
+            "actual": 102,
+            "remaining": 1,
+            "waitlist_capacity": 0,
             "waitlist_actual": 0,
-            "waitlist_remaining": 10
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "",
+          "crn": "54797",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54797",
+          "credits": 2.0,
+          "schedule_type": "Lecture",
+          "campus": "Downtown Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "4:00 PM - 5:50 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Law Doctrinal Course",
+              "instructors": [
+                {
+                  "name": "Kathryn Harvey",
+                  "email": "kharvey2@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 90,
+            "actual": 80,
+            "remaining": 10,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -7852,8 +7951,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 5,
+            "remaining": 85,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -7960,11 +8059,11 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 5,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -8012,8 +8111,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 5,
+            "remaining": 25,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8101,7 +8200,7 @@
             {
               "type": "Class",
               "time": "9:00 AM - 12:00 PM",
-              "days": "MTWRF",
+              "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -8115,7 +8214,7 @@
             {
               "type": "Class",
               "time": "2:00 PM - 5:00 PM",
-              "days": "MTWRF",
+              "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -8129,11 +8228,11 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
-            "waitlist_capacity": 4,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 4
+            "actual": 16,
+            "remaining": 0,
+            "waitlist_capacity": 15,
+            "waitlist_actual": 4,
+            "waitlist_remaining": 11
           }
         }
       ]
@@ -8197,12 +8296,12 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 5,
+            "capacity": 42,
+            "actual": 42,
+            "remaining": 0,
+            "waitlist_capacity": 0,
             "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -8250,8 +8349,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 29,
+            "remaining": 61,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8301,11 +8400,11 @@
             }
           ],
           "availability": {
-            "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
+            "capacity": 20,
+            "actual": 20,
+            "remaining": 0,
+            "waitlist_capacity": 4,
+            "waitlist_actual": 4,
             "waitlist_remaining": 0
           }
         },
@@ -8336,8 +8435,8 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "actual": 8,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8370,8 +8469,8 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "actual": 6,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8404,8 +8503,8 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "actual": 16,
+            "remaining": 0,
             "waitlist_capacity": 4,
             "waitlist_actual": 0,
             "waitlist_remaining": 4
@@ -8438,8 +8537,8 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "actual": 9,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8489,12 +8588,12 @@
             }
           ],
           "availability": {
-            "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "capacity": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 2,
+            "waitlist_remaining": 3
           }
         },
         {
@@ -8529,8 +8628,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8557,8 +8656,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8591,8 +8690,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 10,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8625,8 +8724,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8664,8 +8763,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 4,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8698,8 +8797,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 6,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8732,8 +8831,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 10,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8766,11 +8865,11 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 2,
+            "waitlist_remaining": 3
           }
         },
         {
@@ -8800,8 +8899,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 8,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8834,8 +8933,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9022,8 +9121,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 15,
+            "remaining": 75,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9091,7 +9190,7 @@
       "course_description": "This class is about cybersecurity law. A technical background is not required for this class.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Law, Non Credit",
+      "levels": "Graduate Business, Graduate, Master of Laws, Law, Non Credit",
       "attributes": "CK Law Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
@@ -9118,9 +9217,9 @@
             }
           ],
           "availability": {
-            "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "capacity": 40,
+            "actual": 31,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9291,8 +9390,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 22,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9428,11 +9527,11 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
-            "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "actual": 10,
+            "remaining": 0,
+            "waitlist_capacity": 15,
+            "waitlist_actual": 13,
+            "waitlist_remaining": 2
           }
         }
       ]
@@ -9551,7 +9650,7 @@
             {
               "type": "Class",
               "time": "4:00 PM - 5:25 PM",
-              "days": "TR",
+              "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -9565,8 +9664,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 22,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9673,8 +9772,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 18,
+            "remaining": 72,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10048,8 +10147,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 44,
+            "remaining": 46,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10105,8 +10204,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 14,
+            "remaining": 36,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10220,15 +10319,30 @@
           "section_name": "",
           "crn": "51833",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=51833",
-          "credits": 1.0,
+          "credits": 2.0,
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Zachary Sommers",
+                  "email": "zsommers@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
           "availability": {
             "capacity": 1,
-            "actual": 0,
-            "remaining": 1,
+            "actual": 1,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10243,7 +10357,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -10262,7 +10385,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -10281,7 +10413,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -10300,7 +10441,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 2,
             "actual": 0,
@@ -10319,7 +10469,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -10338,7 +10497,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -10357,7 +10525,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -10376,7 +10553,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -10395,7 +10581,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 0,
             "actual": 0,
@@ -10414,7 +10609,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 0,
             "actual": 0,
@@ -10486,8 +10690,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 8,
+            "remaining": 52,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10778,8 +10982,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 4,
+            "remaining": 995,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10812,8 +11016,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 2,
+            "remaining": 997,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10898,8 +11102,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 5,
+            "remaining": 994,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -10932,8 +11136,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 2,
+            "remaining": 997,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11069,8 +11273,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11103,8 +11307,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11137,8 +11341,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11206,8 +11410,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 8,
+            "remaining": 991,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11309,8 +11513,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 1,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11343,8 +11547,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 1,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11446,8 +11650,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 3,
+            "remaining": 996,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11480,8 +11684,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 3,
+            "remaining": 996,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11566,8 +11770,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11618,8 +11822,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11652,8 +11856,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11738,8 +11942,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11824,8 +12028,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 6,
+            "remaining": 993,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11858,8 +12062,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -11910,8 +12114,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 4,
+            "remaining": 995,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12082,8 +12286,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 2,
+            "remaining": 4,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12116,8 +12320,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 1,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12171,7 +12375,7 @@
             {
               "type": "Class",
               "time": "9:00 AM - 12:00 PM",
-              "days": "MTWRF",
+              "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -12210,7 +12414,7 @@
             {
               "type": "Class",
               "time": "2:00 PM - 5:00 PM",
-              "days": "MTWRF",
+              "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -12249,8 +12453,8 @@
           ],
           "availability": {
             "capacity": 24,
-            "actual": 0,
-            "remaining": 24,
+            "actual": 24,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12335,8 +12539,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12472,8 +12676,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 1,
+            "remaining": 29,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12532,8 +12736,8 @@
               "schedule_type": "Lecture",
               "instructors": [
                 {
-                  "name": "Law Faculty TBA",
-                  "email": "",
+                  "name": "Mark D. Rosen",
+                  "email": "mrosen1@illinoistech.edu",
                   "primary": true
                 }
               ]
@@ -12541,8 +12745,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 17,
+            "remaining": 982,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12593,8 +12797,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 37,
+            "remaining": 53,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12731,8 +12935,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 5,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12834,9 +13038,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 12,
+            "actual": 8,
+            "remaining": 4,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12868,9 +13072,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 12,
+            "actual": 11,
+            "remaining": 1,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12902,9 +13106,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 12,
+            "actual": 9,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12941,9 +13145,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 12,
+            "actual": 7,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -12980,9 +13184,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 12,
+            "actual": 10,
+            "remaining": 2,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13049,9 +13253,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 10,
+            "actual": 8,
+            "remaining": 2,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13083,9 +13287,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13122,9 +13326,9 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13175,8 +13379,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 13,
+            "remaining": 77,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13253,6 +13457,40 @@
       "mutual_exclusions": "",
       "sections": [
         {
+          "section": "02",
+          "section_name": "",
+          "crn": "51834",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=51834",
+          "credits": 2.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Downtown Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Zachary Sommers",
+                  "email": "zsommers@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 1,
+            "actual": 0,
+            "remaining": 1,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
           "section": "04",
           "section_name": "",
           "crn": "51846",
@@ -13261,11 +13499,20 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
-            "actual": 0,
-            "remaining": 1,
+            "actual": 1,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13280,7 +13527,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 6,
             "actual": 0,
@@ -13299,11 +13555,20 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
-            "actual": 0,
-            "remaining": 1,
+            "actual": 1,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13318,7 +13583,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 2,
             "actual": 0,
@@ -13337,7 +13611,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13356,7 +13639,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 3,
             "actual": 0,
@@ -13375,7 +13667,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13394,7 +13695,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13413,7 +13723,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13432,7 +13751,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13451,7 +13779,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13470,7 +13807,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13489,11 +13835,20 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
-            "actual": 0,
-            "remaining": 1,
+            "actual": 1,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13508,7 +13863,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 2,
             "actual": 0,
@@ -13527,7 +13891,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13546,7 +13919,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 0,
             "actual": 0,
@@ -13565,7 +13947,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13584,7 +13975,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13603,7 +14003,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -13692,8 +14101,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 4,
+            "remaining": 995,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13744,8 +14153,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 3,
+            "remaining": 996,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13848,8 +14257,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -13882,8 +14291,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -14124,8 +14533,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 5,
+            "remaining": 85,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -14176,8 +14585,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 1,
+            "remaining": 89,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -14228,8 +14637,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 6,
+            "remaining": 84,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -14402,6 +14811,40 @@
             "capacity": 90,
             "actual": 0,
             "remaining": 90,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "",
+          "crn": "54827",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54827",
+          "credits": 1.0,
+          "schedule_type": "Lecture",
+          "campus": "Downtown Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Jason Robert Bent",
+                  "email": "jbent@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 2,
+            "actual": 0,
+            "remaining": 2,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -14779,8 +15222,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -15092,8 +15535,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -15347,7 +15790,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -15366,7 +15818,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
             "actual": 0,
@@ -15385,7 +15846,16 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 999,
             "actual": 0,
@@ -15404,11 +15874,20 @@
           "schedule_type": "Independent Study/Research",
           "campus": "Downtown Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": []
+            }
+          ],
           "availability": {
             "capacity": 1,
-            "actual": 0,
-            "remaining": 1,
+            "actual": 1,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -15731,8 +16210,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 35,
+            "remaining": 25,
             "waitlist_capacity": 10,
             "waitlist_actual": 0,
             "waitlist_remaining": 10
@@ -15936,8 +16415,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 5,
+            "remaining": 994,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -16600,8 +17079,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 49,
+            "remaining": 41,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -17196,7 +17675,7 @@
       "course_description": "This course introduces students to the federal trademark registration process before the U.S. Patent and Trademark Office (USPTO). Using the Trademark Manual of Examining Procedure (TMEP) as a primary guide, students will gain practical experience with clearance searches, application drafting, Office Action responses, publication and opposition procedures, and post-registration filings. Substantive principles of trademark law will be addressed only as they arise in USPTO practice, ensuring that students focus on applied procedure and practice. This course prepares students for internships, externships, participation in the Intellectual Property, Entertainment & Entrepreneurship Law Clinic, and trademark law practice.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate, Law",
+      "levels": "Graduate Business, Graduate, Master of Laws, Law",
       "attributes": "CK Law Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
@@ -17230,8 +17709,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 15,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -17656,62 +18135,13 @@
       "course_description": "To practically teach the workings of a Financial Industry Regulatory Authority (“FINRA”) Securities Arbitration. The students will learn how to conduct factual and legal analysis, analyze securities account documents, conduct legal research, develop case theory, draft pleadings and represent clients in securities arbitration proceedings before FINRA. The class grading will consist of a mock negotiation, mediation and arbitration for a final grade.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate, Master of Laws, Law, Non Credit",
-      "attributes": "CK Law Tuition Rate",
+      "levels": "",
+      "attributes": "",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54405",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54405",
-          "credits": 2.0,
-          "schedule_type": "Lecture",
-          "campus": "Downtown Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "9:00 AM - 12:00 PM",
-              "days": "MTWRF",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Adam Gana",
-                  "email": "agana1@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            },
-            {
-              "type": "Class",
-              "time": "1:00 PM - 4:00 PM",
-              "days": "MTWRF",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Adam Gana",
-                  "email": "agana1@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
-            "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "LAW",
@@ -18147,8 +18577,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -18233,8 +18663,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -18267,8 +18697,8 @@
           ],
           "availability": {
             "capacity": 999,
-            "actual": 0,
-            "remaining": 999,
+            "actual": 1,
+            "remaining": 998,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -18741,8 +19171,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 12,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -18997,8 +19427,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 9,
+            "remaining": 1,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -19508,11 +19938,11 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 15,
+            "remaining": 0,
+            "waitlist_capacity": 15,
+            "waitlist_actual": 3,
+            "waitlist_remaining": 12
           }
         }
       ]
@@ -19695,9 +20125,9 @@
             }
           ],
           "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "capacity": 26,
+            "actual": 26,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -19751,19 +20181,25 @@
             {
               "type": "Class",
               "time": "10:00 AM - 11:50 AM",
-              "days": "M",
+              "days": "T",
               "location": "TBA",
               "schedule_type": "Seminar",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Christopher W Schmidt",
+                  "email": "cschmidt@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
-            "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
-            "waitlist_capacity": 0,
+            "capacity": 20,
+            "actual": 11,
+            "remaining": 9,
+            "waitlist_capacity": 5,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 5
           }
         }
       ]
@@ -19828,48 +20264,13 @@
       "course_description": "This seminar covers readings in labor and employment law.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate, Law, Undergraduate",
-      "attributes": "CK Law Tuition Rate",
+      "levels": "",
+      "attributes": "",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54287",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54287",
-          "credits": 2.0,
-          "schedule_type": "Seminar",
-          "campus": "Downtown Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "4:00 PM - 5:50 PM",
-              "days": "T",
-              "location": "TBA",
-              "schedule_type": "Seminar",
-              "instructors": [
-                {
-                  "name": "Jason Robert Bent",
-                  "email": "jbent@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "LAW",

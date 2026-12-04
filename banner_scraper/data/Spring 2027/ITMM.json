@@ -50,19 +50,13 @@
               "days": "R",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Adan K Pope",
-                  "email": "apope4@illinoistech.edu",
-                  "primary": true
-                }
-              ]
+              "instructors": []
             }
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -84,19 +78,13 @@
               "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Adan K Pope",
-                  "email": "apope4@illinoistech.edu",
-                  "primary": true
-                }
-              ]
+              "instructors": []
             }
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -147,8 +135,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 7,
+            "remaining": 13,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -181,11 +169,11 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 6,
+            "waitlist_remaining": 93
           }
         }
       ]
@@ -267,8 +255,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 16,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -300,12 +288,12 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 13,
+            "remaining": 2,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         }
       ]
@@ -376,19 +364,13 @@
               "days": "R",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Adan K Pope",
-                  "email": "apope4@illinoistech.edu",
-                  "primary": true
-                }
-              ]
+              "instructors": []
             }
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -410,19 +392,13 @@
               "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Adan K Pope",
-                  "email": "apope4@illinoistech.edu",
-                  "primary": true
-                }
-              ]
+              "instructors": []
             }
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 6,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -473,8 +449,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -593,8 +569,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 4,
+            "remaining": 36,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -849,8 +825,8 @@
           ],
           "availability": {
             "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
+            "actual": 6,
+            "remaining": 21,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -883,8 +859,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99

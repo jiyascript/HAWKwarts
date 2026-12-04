@@ -224,8 +224,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -360,8 +360,8 @@
           ],
           "availability": {
             "capacity": 90,
-            "actual": 0,
-            "remaining": 90,
+            "actual": 2,
+            "remaining": 88,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99

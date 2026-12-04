@@ -61,8 +61,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 35,
+            "remaining": 5,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -95,11 +95,45 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 11,
+            "remaining": 29,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54856",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54856",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "3:30 PM - 4:45 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Tanushri Banerjee",
+                  "email": "tbanerjee1@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 0,
+            "remaining": 20,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -147,8 +181,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 21,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -216,8 +250,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 22,
+            "remaining": 13,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -250,8 +284,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 4,
+            "remaining": 11,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -284,8 +318,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 8,
+            "remaining": 27,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -336,8 +370,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 22,
+            "remaining": 18,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -370,8 +404,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 8,
+            "remaining": 32,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -422,8 +456,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 18,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -456,8 +490,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 12,
+            "remaining": 18,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -508,8 +542,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 30,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -588,8 +622,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 23,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -640,8 +674,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 12,
+            "remaining": 23,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -674,8 +708,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -760,11 +794,11 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 49,
+            "remaining": 1,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         }
       ]
@@ -795,13 +829,42 @@
       "course_description": "This course is designed as an introduction to the evolving area of AI, with an emphasis on potential business applications and related managerial insights. Artificial Intelligence (AI) is the science behind systems that can program themselves to classify, predict, and offer solutions based on structured and unstructured data. For millennia, humans have pondered the idea of building intelligent machines. Ever since, AI has had highs and lows, demonstrated successes and unfulfilled potential. Today, AI is empowering people and changing our world. Netflix recommends movies, Amazon recommends popular products, self-driving cars learn to navigate safely around other vehicles without human assistance, and programmed robots distinguish trash from dishes that are to be washed. This courses focuses on how AI systems understand, reason, learn and interact; learn from industry’s experience on several AI cases; develop a develop a deeper understanding of machine learning (ML) techniques and the algorithms that power those systems, and propose solutions to real world scenarios leveraging AI methodologies.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54829",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54829",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "1:50 PM - 3:05 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": []
+            }
+          ],
+          "availability": {
+            "capacity": 30,
+            "actual": 0,
+            "remaining": 30,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        }
+      ]
     },
     {
       "course_code": "BUS",
@@ -880,8 +943,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 6,
+            "remaining": 24,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -932,8 +995,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 5,
+            "remaining": 25,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1001,8 +1064,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 8,
+            "remaining": 22,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1070,8 +1133,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 5,
+            "remaining": 25,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1156,8 +1219,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 34,
+            "remaining": 6,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1216,6 +1279,102 @@
       "mutual_exclusions": "",
       "sections": [
         {
+          "section": "01",
+          "section_name": "Marketing Insights",
+          "crn": "54879",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54879",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "6:25 PM - 7:40 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": []
+            }
+          ],
+          "availability": {
+            "capacity": 30,
+            "actual": 3,
+            "remaining": 27,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "Global Career Accelerator",
+          "crn": "53932",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=53932",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "1:00 PM - 2:30 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Helen N. Ezenwa",
+                  "email": "hezenwa@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 14,
+            "remaining": 6,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "03",
+          "section_name": "Global Career Accelerator",
+          "crn": "53924",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=53924",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "6:00 PM - 7:30 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Helen N. Ezenwa",
+                  "email": "hezenwa@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 10,
+            "remaining": 10,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
           "section": "04",
           "section_name": "Global Career Accelerator",
           "crn": "53925",
@@ -1227,17 +1386,23 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "TBA",
-              "days": "",
+              "time": "4:00 PM - 5:30 PM",
+              "days": "W",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Helen N. Ezenwa",
+                  "email": "hezenwa@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 5,
+            "remaining": 15,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1255,17 +1420,23 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "TBA",
-              "days": "",
+              "time": "8:00 PM - 9:30 PM",
+              "days": "W",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Helen N. Ezenwa",
+                  "email": "hezenwa@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 6,
+            "remaining": 14,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1355,6 +1526,58 @@
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "BUS",
+      "course_num": "498",
+      "course_combined": "BUS 498",
+      "title": "Virtual Internships",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=BUS&crse_numb_in=498",
+      "course_description": "This six-week virtual internship course provides students with real-world experience through a minimum of 90 verified internship hours with a global host company. Students strengthen career readiness, professional communication, remote work, and employability skills through hands-on projects, structured professional development, supervisor feedback, and career assessments.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54838",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54838",
+          "credits": 3.0,
+          "schedule_type": "Seminar",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Seminar",
+              "instructors": [
+                {
+                  "name": "Helen N. Ezenwa",
+                  "email": "hezenwa@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 40,
+            "actual": 6,
+            "remaining": 34,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
           }
         }
       ]
@@ -1487,8 +1710,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 21,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1607,8 +1830,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 15,
+            "remaining": 5,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1668,7 +1891,7 @@
       "sections": [
         {
           "section": "01",
-          "section_name": "Business Statistics",
+          "section_name": "",
           "crn": "29750",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=29750",
           "credits": 3.0,
@@ -1692,9 +1915,9 @@
             }
           ],
           "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "capacity": 10,
+            "actual": 5,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1727,8 +1950,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 11,
+            "remaining": 489,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

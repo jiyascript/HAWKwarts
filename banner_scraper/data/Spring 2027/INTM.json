@@ -95,8 +95,8 @@
           ],
           "availability": {
             "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "actual": 2,
+            "remaining": 6,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -129,8 +129,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 6,
+            "remaining": 9,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -181,8 +181,8 @@
           ],
           "availability": {
             "capacity": 23,
-            "actual": 0,
-            "remaining": 23,
+            "actual": 6,
+            "remaining": 17,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -386,8 +386,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -438,8 +438,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 4,
+            "remaining": 2,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -471,12 +471,12 @@
             }
           ],
           "availability": {
-            "capacity": 3,
-            "actual": 0,
-            "remaining": 3,
+            "capacity": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 20,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 20
+            "waitlist_actual": 3,
+            "waitlist_remaining": 17
           }
         }
       ]
@@ -597,8 +597,8 @@
           ],
           "availability": {
             "capacity": 4,
-            "actual": 0,
-            "remaining": 4,
+            "actual": 1,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -683,8 +683,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 2,
+            "remaining": 4,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -769,8 +769,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 8,
+            "remaining": 2,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -855,8 +855,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 1,
+            "remaining": 11,
             "waitlist_capacity": 25,
             "waitlist_actual": 0,
             "waitlist_remaining": 25
@@ -889,11 +889,11 @@
           ],
           "availability": {
             "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "actual": 8,
+            "remaining": 0,
             "waitlist_capacity": 25,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 25
+            "waitlist_actual": 1,
+            "waitlist_remaining": 24
           }
         }
       ]
@@ -1026,8 +1026,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -1132,8 +1132,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 2,
+            "remaining": 4,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -1440,8 +1440,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 1,
+            "remaining": 5,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -1850,8 +1850,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 4,
+            "remaining": 2,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -1969,12 +1969,12 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 14,
+            "actual": 14,
+            "remaining": 0,
             "waitlist_capacity": 20,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 20
+            "waitlist_actual": 3,
+            "waitlist_remaining": 17
           }
         },
         {
@@ -2004,8 +2004,8 @@
           ],
           "availability": {
             "capacity": 4,
-            "actual": 0,
-            "remaining": 4,
+            "actual": 3,
+            "remaining": 1,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -2065,12 +2065,12 @@
             }
           ],
           "availability": {
-            "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "capacity": 11,
+            "actual": 11,
+            "remaining": 0,
             "waitlist_capacity": 20,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 20
+            "waitlist_actual": 2,
+            "waitlist_remaining": 18
           }
         },
         {
@@ -2110,8 +2110,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 2,
+            "remaining": 4,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -2246,12 +2246,12 @@
             }
           ],
           "availability": {
-            "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "capacity": 11,
+            "actual": 11,
+            "remaining": 0,
             "waitlist_capacity": 20,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 20
+            "waitlist_actual": 2,
+            "waitlist_remaining": 18
           }
         },
         {
@@ -2281,8 +2281,8 @@
           ],
           "availability": {
             "capacity": 4,
-            "actual": 0,
-            "remaining": 4,
+            "actual": 3,
+            "remaining": 1,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -2401,8 +2401,8 @@
           ],
           "availability": {
             "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "actual": 1,
+            "remaining": 7,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -2435,8 +2435,8 @@
           ],
           "availability": {
             "capacity": 4,
-            "actual": 0,
-            "remaining": 4,
+            "actual": 2,
+            "remaining": 2,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -2571,9 +2571,9 @@
             }
           ],
           "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "capacity": 16,
+            "actual": 16,
+            "remaining": 0,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -2658,8 +2658,8 @@
           ],
           "availability": {
             "capacity": 11,
-            "actual": 0,
-            "remaining": 11,
+            "actual": 1,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2692,8 +2692,8 @@
           ],
           "availability": {
             "capacity": 11,
-            "actual": 0,
-            "remaining": 11,
+            "actual": 2,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

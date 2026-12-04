@@ -468,13 +468,48 @@
       "course_description": "This course offers a zero-credit course for an internship experience delivered by Virtual Internships. Learners complete a minimum of 120 verified internship hours with a global host company. Through weekly feedback loops, self-assessments, structured reflections, and coaching touchpoints, learners actively apply and document their growth. The course culminates in a Reflective Essay designed to connect internship outcomes with future academic and professional goals. This holistic program bridges academic learning with real-world experience, equipping students for long-term career success.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "",
-      "general_requirements": "",
+      "prerequisites": "Must be registered",
+      "general_requirements": "( Course or Test: AAH May be taken concurrently. ) or ( Course or Test: ARCH May be taken concurrently. ) or ( Course or Test: AS May be taken concurrently. ) or ( Course or Test: ATR May be taken concurrently. ) or ( Course or Test: AURB May be taken concurrently. ) or ( Course or Test: BIOL May be taken concurrently. ) or ( Course or Test: BME May be taken concurrently. ) or ( Course or Test: BUS May be taken concurrently. ) or ( Course or Test: CAE May be taken concurrently. ) or ( Course or Test: CHE May be taken concurrently. ) or ( Course or Test: CHEM May be taken concurrently. ) or ( Course or Test: COM May be taken concurrently. ) or ( Course or Test: CS May be taken concurrently. ) or ( Course or Test: CSP May be taken concurrently. ) or ( Course or Test: ECE May be taken concurrently. ) or ( Course or Test: ECON May be taken concurrently. ) or ( Course or Test: EG May be taken concurrently. ) or ( Course or Test: EMGT May be taken concurrently. ) or ( Course or Test: EMS May be taken concurrently. ) or ( Course or Test: ENGR May be taken concurrently. ) or ( Course or Test: ENVE May be taken concurrently. ) or ( Course or Test: FDSN May be taken concurrently. ) or ( Course or Test: FMC May be taken concurrently. ) or ( Course or Test: GLS May be taken concurrently. ) or ( Course or Test: HIST May be taken concurrently. ) or ( Course or Test: HUM May be taken concurrently. ) or ( Course or Test: ID May be taken concurrently. ) or ( Course or Test: IDN May be taken concurrently. ) or ( Course or Test: IDX May be taken concurrently. ) or ( Course or Test: INTM May be taken concurrently. ) or ( Course or Test: IPMM May be taken concurrently. ) or ( Course or Test: IPRO May be taken concurrently. ) or ( Course or Test: ITM May be taken concurrently. ) or ( Course or Test: ITMD May be taken concurrently. ) or ( Course or Test: ITMM May be taken concurrently. ) or ( Course or Test: ITMO May be taken concurrently. ) or ( Course or Test: ITMS May be taken concurrently. ) or ( Course or Test: ITMT May be taken concurrently. ) or ( Course or Test: LA May be taken concurrently. ) or ( Course or Test: LAW May be taken concurrently. ) or ( Course or Test: LCHS May be taken concurrently. ) or ( Course or Test: LIT May be taken concurrently. ) or ( Course or Test: MATH May be taken concurrently. ) or ( Course or Test: MAX May be taken concurrently. ) or ( Course or Test: MBA May be taken concurrently. ) or ( Course or Test: MILS May be taken concurrently. ) or ( Course or Test: MMAE May be taken concurrently. ) or ( Course or Test: MS May be taken concurrently. ) or ( Course or Test: MSC May be taken concurrently. ) or ( Course or Test: MSED May be taken concurrently. ) or ( Course or Test: MSF May be taken concurrently. ) or ( Course or Test: NS May be taken concurrently. ) or ( Course or Test: PA May be taken concurrently. ) or ( Course or Test: PCA May be taken concurrently. ) or ( Course or Test: PESL May be taken concurrently. ) or ( Course or Test: PHIL May be taken concurrently. ) or ( Course or Test: PHYS May be taken concurrently. ) or ( Course or Test: PS May be taken concurrently. ) or ( Course or Test: PSYC May be taken concurrently. ) or ( Course or Test: SCI May be taken concurrently. ) or ( Course or Test: SMGT May be taken concurrently. ) or ( Course or Test: SOC May be taken concurrently. ) or ( Course or Test: SSB May be taken concurrently. ) or ( Course or Test: SSCI May be taken concurrently. ) or ( Course or Test: TECH May be taken concurrently. )",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54830",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54830",
+          "credits": 0.0,
+          "schedule_type": "Internship",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Internship",
+              "instructors": [
+                {
+                  "name": "Emily Ginger",
+                  "email": "eginger@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "INTR",
@@ -502,13 +537,48 @@
       "course_description": "This course offers a zero-credit course for an internship experience delivered by Virtual Internships. Learners complete a minimum of 120 verified internship hours with a global host company. Through weekly feedback loops, self-assessments, structured reflections, and coaching touchpoints, learners actively apply and document their growth. The course culminates in a Reflective Essay designed to connect internship outcomes with future academic and professional goals. This holistic program bridges academic learning with real-world experience, equipping students for long-term career success.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "",
-      "general_requirements": "",
+      "prerequisites": "Must be registered",
+      "general_requirements": "( Course or Test: AAH May be taken concurrently. ) or ( Course or Test: ARCH May be taken concurrently. ) or ( Course or Test: AS May be taken concurrently. ) or ( Course or Test: ATR May be taken concurrently. ) or ( Course or Test: AURB May be taken concurrently. ) or ( Course or Test: BIOL May be taken concurrently. ) or ( Course or Test: BME May be taken concurrently. ) or ( Course or Test: BUS May be taken concurrently. ) or ( Course or Test: CAE May be taken concurrently. ) or ( Course or Test: CHE May be taken concurrently. ) or ( Course or Test: CHEM May be taken concurrently. ) or ( Course or Test: COM May be taken concurrently. ) or ( Course or Test: CS May be taken concurrently. ) or ( Course or Test: CSP May be taken concurrently. ) or ( Course or Test: ECE May be taken concurrently. ) or ( Course or Test: ECON May be taken concurrently. ) or ( Course or Test: EG May be taken concurrently. ) or ( Course or Test: EMGT May be taken concurrently. ) or ( Course or Test: EMS May be taken concurrently. ) or ( Course or Test: ENGR May be taken concurrently. ) or ( Course or Test: ENVE May be taken concurrently. ) or ( Course or Test: FDSN May be taken concurrently. ) or ( Course or Test: FMC May be taken concurrently. ) or ( Course or Test: GLS May be taken concurrently. ) or ( Course or Test: HIST May be taken concurrently. ) or ( Course or Test: HUM May be taken concurrently. ) or ( Course or Test: ID May be taken concurrently. ) or ( Course or Test: IDN May be taken concurrently. ) or ( Course or Test: IDX May be taken concurrently. ) or ( Course or Test: INTM May be taken concurrently. ) or ( Course or Test: IPMM May be taken concurrently. ) or ( Course or Test: IPRO May be taken concurrently. ) or ( Course or Test: ITM May be taken concurrently. ) or ( Course or Test: ITMD May be taken concurrently. ) or ( Course or Test: ITMM May be taken concurrently. ) or ( Course or Test: ITMO May be taken concurrently. ) or ( Course or Test: ITMS May be taken concurrently. ) or ( Course or Test: ITMT May be taken concurrently. ) or ( Course or Test: LA May be taken concurrently. ) or ( Course or Test: LAW May be taken concurrently. ) or ( Course or Test: LCHS May be taken concurrently. ) or ( Course or Test: LIT May be taken concurrently. ) or ( Course or Test: MATH May be taken concurrently. ) or ( Course or Test: MAX May be taken concurrently. ) or ( Course or Test: MBA May be taken concurrently. ) or ( Course or Test: MILS May be taken concurrently. ) or ( Course or Test: MMAE May be taken concurrently. ) or ( Course or Test: MS May be taken concurrently. ) or ( Course or Test: MSC May be taken concurrently. ) or ( Course or Test: MSED May be taken concurrently. ) or ( Course or Test: MSF May be taken concurrently. ) or ( Course or Test: NS May be taken concurrently. ) or ( Course or Test: PA May be taken concurrently. ) or ( Course or Test: PCA May be taken concurrently. ) or ( Course or Test: PESL May be taken concurrently. ) or ( Course or Test: PHIL May be taken concurrently. ) or ( Course or Test: PHYS May be taken concurrently. ) or ( Course or Test: PS May be taken concurrently. ) or ( Course or Test: PSYC May be taken concurrently. ) or ( Course or Test: SCI May be taken concurrently. ) or ( Course or Test: SMGT May be taken concurrently. ) or ( Course or Test: SOC May be taken concurrently. ) or ( Course or Test: SSB May be taken concurrently. ) or ( Course or Test: SSCI May be taken concurrently. ) or ( Course or Test: TECH May be taken concurrently. )",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54831",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54831",
+          "credits": 0.0,
+          "schedule_type": "Internship",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Internship",
+              "instructors": [
+                {
+                  "name": "Emily Ginger",
+                  "email": "eginger@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 300,
+            "actual": 0,
+            "remaining": 300,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "INTR",

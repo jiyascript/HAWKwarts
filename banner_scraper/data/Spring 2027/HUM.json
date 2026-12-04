@@ -114,14 +114,14 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Communications Requirement, Humanities Requirement, Standard Tuition Rate",
-      "restrictions": "",
+      "restrictions": "Must be enrolled in one of the following Classifications: First Year Undergraduate Second Year Undergraduate",
       "prerequisites": "Prerequisite or test required",
-      "general_requirements": "A0W 8 to 12 May not be taken concurrently. and S08 9 to 12 May not be taken concurrently. and S11 600 to 800 May not be taken concurrently. and S14 32 to 40 May not be taken concurrently. and SWR 7 to 12 May not be taken concurrently. and S07 599 to 800 May not be taken concurrently. and ICOM 102 to 106 May not be taken concurrently. and AWR 7 to 12 May not be taken concurrently. and Course or Test: HUM 100 May not be taken concurrently. or Course or Test: HUM 102 May not be taken concurrently. or Course or Test: HUM 104 May not be taken concurrently. or Course or Test: HUM 106 May not be taken concurrently. or Course or Test: HUM 108 May not be taken concurrently. or Course or Test: HUM 180 May not be taken concurrently. or Course or Test: HUM 200 to 299 May not be taken concurrently. or Course or Test: COM 101 May not be taken concurrently. or Course or Test: COM 111 May not be taken concurrently.",
+      "general_requirements": "( A0W 8 to 12 May not be taken concurrently. ) or ( S08 9 to 12 May not be taken concurrently. ) or ( S11 600 to 800 May not be taken concurrently. ) or ( S14 32 to 40 May not be taken concurrently. ) or ( SWR 7 to 12 May not be taken concurrently. ) or ( S07 599 to 800 May not be taken concurrently. ) or ( ICOM 102 to 106 May not be taken concurrently. ) or ( AWR 7 to 12 May not be taken concurrently. ) or ( Course or Test: HUM 100 May not be taken concurrently. ) or ( Course or Test: HUM 102 May not be taken concurrently. ) or ( Course or Test: HUM 104 May not be taken concurrently. ) or ( Course or Test: HUM 106 May not be taken concurrently. ) or ( Course or Test: HUM 108 May not be taken concurrently. ) or ( Course or Test: HUM 180 May not be taken concurrently. ) or ( Course or Test: HUM 200 to 299 May not be taken concurrently. ) or ( Course or Test: COM 101 May not be taken concurrently. ) or ( Course or Test: COM 111 May not be taken concurrently. )",
       "mutual_exclusions": "",
       "sections": [
         {
           "section": "01",
-          "section_name": "Global Issues through Lit",
+          "section_name": "Representation in Mass Media",
           "crn": "54627",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54627",
           "credits": 3.0,
@@ -145,12 +145,12 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "capacity": 20,
+            "actual": 20,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         },
         {
@@ -179,9 +179,9 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "capacity": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -189,7 +189,7 @@
         },
         {
           "section": "03",
-          "section_name": "",
+          "section_name": "From Play to Pixels",
           "crn": "54629",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54629",
           "credits": 3.0,
@@ -213,17 +213,17 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "capacity": 20,
+            "actual": 19,
+            "remaining": 1,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 4,
+            "waitlist_remaining": 95
           }
         },
         {
           "section": "04",
-          "section_name": "Environmental Ethics",
+          "section_name": "Urban Environmental Humanities",
           "crn": "54630",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54630",
           "credits": 3.0,
@@ -247,12 +247,12 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "capacity": 20,
+            "actual": 20,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 4,
+            "waitlist_remaining": 95
           }
         },
         {
@@ -281,12 +281,12 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "capacity": 20,
+            "actual": 12,
+            "remaining": 8,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 4,
+            "waitlist_remaining": 95
           }
         },
         {
@@ -315,17 +315,17 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
+            "capacity": 20,
+            "actual": 13,
+            "remaining": 7,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         },
         {
           "section": "07",
-          "section_name": "AI, Data, Comm",
+          "section_name": "Creativity + AI Studio",
           "crn": "54685",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54685",
           "credits": 3.0,
@@ -349,12 +349,12 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "capacity": 20,
+            "actual": 4,
+            "remaining": 16,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 6,
+            "waitlist_remaining": 93
           }
         },
         {
@@ -384,11 +384,45 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 0,
+            "actual": 8,
+            "remaining": 12,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "09",
+          "section_name": "AI, Data, Comm",
+          "crn": "54845",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54845",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Mary Jorgenson Sullivan",
+                  "email": "mjorgens@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 12,
+            "remaining": 8,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         },
         {
@@ -417,9 +451,9 @@
             }
           ],
           "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "capacity": 20,
+            "actual": 6,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -451,9 +485,9 @@
             }
           ],
           "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "capacity": 20,
+            "actual": 10,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -525,7 +559,7 @@
       "attributes": "Communications Requirement, Humanities Requirement, Eligible Pass/Fail Course, Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "Prerequisite or test required",
-      "general_requirements": "A0W 8 to 12 May not be taken concurrently. and S08 9 to 12 May not be taken concurrently. and S11 600 to 800 May not be taken concurrently. and S14 32 to 40 May not be taken concurrently. and SWR 7 to 12 May not be taken concurrently. and S07 599 to 800 May not be taken concurrently. and ICOM 102 to 106 May not be taken concurrently. and AWR 7 to 12 May not be taken concurrently. and Course or Test: HUM 100 May not be taken concurrently. or Course or Test: HUM 102 May not be taken concurrently. or Course or Test: HUM 104 May not be taken concurrently. or Course or Test: HUM 106 May not be taken concurrently. or Course or Test: HUM 108 May not be taken concurrently. or Course or Test: HUM 180 May not be taken concurrently. or Course or Test: HUM 200 to 299 May not be taken concurrently. or Course or Test: COM 101 May not be taken concurrently. or Course or Test: COM 111 May not be taken concurrently.",
+      "general_requirements": "( A0W 8 to 12 May not be taken concurrently. ) or ( S08 9 to 12 May not be taken concurrently. ) or ( S11 600 to 800 May not be taken concurrently. ) or ( S14 32 to 40 May not be taken concurrently. ) or ( SWR 7 to 12 May not be taken concurrently. ) or ( S07 599 to 800 May not be taken concurrently. ) or ( ICOM 102 to 106 May not be taken concurrently. ) or ( AWR 7 to 12 May not be taken concurrently. ) or ( Course or Test: HUM 100 May not be taken concurrently. ) or ( Course or Test: HUM 102 May not be taken concurrently. ) or ( Course or Test: HUM 104 May not be taken concurrently. ) or ( Course or Test: HUM 106 May not be taken concurrently. ) or ( Course or Test: HUM 108 May not be taken concurrently. ) or ( Course or Test: HUM 180 May not be taken concurrently. ) or ( Course or Test: HUM 200 to 299 May not be taken concurrently. ) or ( Course or Test: COM 101 May not be taken concurrently. ) or ( Course or Test: COM 111 May not be taken concurrently. )",
       "mutual_exclusions": "",
       "sections": [
         {
@@ -554,12 +588,12 @@
             }
           ],
           "availability": {
-            "capacity": 22,
-            "actual": 0,
-            "remaining": 22,
+            "capacity": 23,
+            "actual": 22,
+            "remaining": 1,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 13,
+            "waitlist_remaining": 86
           }
         }
       ]
@@ -624,8 +658,8 @@
           ],
           "availability": {
             "capacity": 1,
-            "actual": 0,
-            "remaining": 1,
+            "actual": 1,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -693,8 +727,8 @@
           ],
           "availability": {
             "capacity": 80,
-            "actual": 0,
-            "remaining": 80,
+            "actual": 1,
+            "remaining": 79,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

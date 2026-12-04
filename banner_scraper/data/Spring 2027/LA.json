@@ -63,11 +63,17 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "TBA",
-              "days": "",
+              "time": "6:25 PM - 9:05 PM",
+              "days": "M",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Elaine Lynne Zmuda",
+                  "email": "ezmuda@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
@@ -124,8 +130,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 3,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -198,8 +204,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -284,8 +290,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -321,7 +327,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Programs: Master of Lndscpe Architecture Master of Lndscpe Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Programs: Master of Landscape Arch Master of Lndscpe Architecture Master of Lndscpe Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -407,7 +413,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Programs: Master of Lndscpe Architecture Master of Lndscpe Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Programs: Master of Landscape Arch Master of Lndscpe Architecture Master of Lndscpe Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "( Course or Test: LA 543 Minimum Grade of C May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -433,8 +439,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 2,
+            "remaining": 13,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -470,7 +476,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -507,8 +513,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -544,7 +550,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Programs: Master of Lndscpe Architecture Master of Lndscpe Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Programs: Master of Landscape Arch Master of Lndscpe Architecture Master of Lndscpe Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -576,8 +582,8 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "actual": 2,
+            "remaining": 14,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99

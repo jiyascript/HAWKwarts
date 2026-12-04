@@ -46,8 +46,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 PM - 3:05 PM",
-              "days": "TR",
+              "time": "11:25 AM - 12:40 PM",
+              "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture/Lab",
               "instructors": [
@@ -61,11 +61,11 @@
           ],
           "availability": {
             "capacity": 28,
-            "actual": 0,
-            "remaining": 28,
+            "actual": 28,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         },
         {
@@ -80,8 +80,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "3:15 PM - 4:30 PM",
-              "days": "TR",
+              "time": "1:50 PM - 3:05 PM",
+              "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture/Lab",
               "instructors": [
@@ -95,8 +95,8 @@
           ],
           "availability": {
             "capacity": 28,
-            "actual": 0,
-            "remaining": 28,
+            "actual": 16,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -132,8 +132,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "11:25 AM - 12:15 PM",
-              "days": "M",
+              "time": "10:00 AM - 10:50 AM",
+              "days": "F",
               "location": "TBA",
               "schedule_type": "Lecture/Lab",
               "instructors": [
@@ -146,9 +146,9 @@
             }
           ],
           "availability": {
-            "capacity": 54,
-            "actual": 0,
-            "remaining": 54,
+            "capacity": 56,
+            "actual": 55,
+            "remaining": 1,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -159,15 +159,15 @@
           "section_name": "",
           "crn": "54559",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54559",
-          "credits": 2.0,
+          "credits": 0.0,
           "schedule_type": "Lab",
           "campus": "Mies Campus",
           "notes": "",
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
-              "days": "T",
+              "time": "11:00 AM - 12:40 PM",
+              "days": "F",
               "location": "TBA",
               "schedule_type": "Lecture/Lab",
               "instructors": [
@@ -180,12 +180,12 @@
             }
           ],
           "availability": {
-            "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
-            "waitlist_capacity": 3,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 3
+            "capacity": 28,
+            "actual": 28,
+            "remaining": 0,
+            "waitlist_capacity": 5,
+            "waitlist_actual": 5,
+            "waitlist_remaining": 0
           }
         },
         {
@@ -193,15 +193,15 @@
           "section_name": "",
           "crn": "54560",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54560",
-          "credits": 2.0,
+          "credits": 0.0,
           "schedule_type": "Lab",
           "campus": "Mies Campus",
           "notes": "",
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
-              "days": "R",
+              "time": "1:50 PM - 3:30 PM",
+              "days": "F",
               "location": "TBA",
               "schedule_type": "Lecture/Lab",
               "instructors": [
@@ -214,9 +214,9 @@
             }
           ],
           "availability": {
-            "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
+            "capacity": 28,
+            "actual": 27,
+            "remaining": 1,
             "waitlist_capacity": 3,
             "waitlist_actual": 0,
             "waitlist_remaining": 3
@@ -269,8 +269,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 PM - 3:05 PM",
-              "days": "W",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "R",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -284,8 +284,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 30,
+            "remaining": 20,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -336,11 +336,11 @@
           ],
           "availability": {
             "capacity": 7,
-            "actual": 0,
-            "remaining": 7,
-            "waitlist_capacity": 0,
+            "actual": 7,
+            "remaining": 0,
+            "waitlist_capacity": 2,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 2
           }
         }
       ]
@@ -439,8 +439,8 @@
           ],
           "availability": {
             "capacity": 48,
-            "actual": 0,
-            "remaining": 48,
+            "actual": 27,
+            "remaining": 21,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -491,8 +491,8 @@
           ],
           "availability": {
             "capacity": 55,
-            "actual": 0,
-            "remaining": 55,
+            "actual": 40,
+            "remaining": 15,
             "waitlist_capacity": 80,
             "waitlist_actual": 0,
             "waitlist_remaining": 80
@@ -560,8 +560,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 47,
+            "remaining": 13,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -612,8 +612,8 @@
           ],
           "availability": {
             "capacity": 56,
-            "actual": 0,
-            "remaining": 56,
+            "actual": 39,
+            "remaining": 17,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -645,9 +645,9 @@
             }
           ],
           "availability": {
-            "capacity": 28,
-            "actual": 0,
-            "remaining": 28,
+            "capacity": 29,
+            "actual": 29,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -680,8 +680,8 @@
           ],
           "availability": {
             "capacity": 28,
-            "actual": 0,
-            "remaining": 28,
+            "actual": 10,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -732,8 +732,8 @@
           ],
           "availability": {
             "capacity": 48,
-            "actual": 0,
-            "remaining": 48,
+            "actual": 34,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -771,8 +771,8 @@
           ],
           "availability": {
             "capacity": 24,
-            "actual": 0,
-            "remaining": 24,
+            "actual": 18,
+            "remaining": 6,
             "waitlist_capacity": 3,
             "waitlist_actual": 0,
             "waitlist_remaining": 3
@@ -793,7 +793,7 @@
               "time": "1:50 PM - 4:30 PM",
               "days": "W",
               "location": "TBA",
-              "schedule_type": "Lecture/Lab",
+              "schedule_type": "Lab",
               "instructors": [
                 {
                   "name": "Pedro Manuel Dulanto Gutierrez",
@@ -810,8 +810,8 @@
           ],
           "availability": {
             "capacity": 24,
-            "actual": 0,
-            "remaining": 24,
+            "actual": 16,
+            "remaining": 8,
             "waitlist_capacity": 3,
             "waitlist_actual": 0,
             "waitlist_remaining": 3
@@ -913,8 +913,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 11,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1067,8 +1067,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 7,
+            "remaining": 18,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1101,8 +1101,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 5,
+            "remaining": 10,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1408,8 +1408,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 18,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1545,8 +1545,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 8,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1579,8 +1579,8 @@
           ],
           "availability": {
             "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "actual": 4,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1631,8 +1631,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 13,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1734,8 +1734,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 11,
+            "remaining": 9,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1820,8 +1820,8 @@
           ],
           "availability": {
             "capacity": 65,
-            "actual": 0,
-            "remaining": 65,
+            "actual": 23,
+            "remaining": 42,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1854,8 +1854,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 8,
+            "remaining": 22,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1906,8 +1906,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 6,
+            "remaining": 34,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1940,8 +1940,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 21,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1992,8 +1992,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 4,
+            "remaining": 36,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2026,11 +2026,11 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 40,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         }
       ]
@@ -2078,8 +2078,8 @@
           ],
           "availability": {
             "capacity": 45,
-            "actual": 0,
-            "remaining": 45,
+            "actual": 14,
+            "remaining": 31,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2112,8 +2112,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 14,
+            "remaining": 16,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2217,8 +2217,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 11:40 AM",
-              "days": "T",
+              "time": "1:50 PM - 3:05 PM",
+              "days": "M",
               "location": "TBA",
               "schedule_type": "Lecture/Lab",
               "instructors": [
@@ -2242,8 +2242,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 41,
+            "remaining": 19,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2261,7 +2261,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
+              "time": "1:50 PM - 4:50 PM",
               "days": "R",
               "location": "TBA",
               "schedule_type": "Lab",
@@ -2286,8 +2286,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 25,
+            "remaining": 15,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2305,10 +2305,10 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
+              "time": "1:50 PM - 4:50 PM",
               "days": "R",
               "location": "TBA",
-              "schedule_type": "Lecture/Lab",
+              "schedule_type": "Lab",
               "instructors": [
                 {
                   "name": "Edoarda Maria Corradi Dell' Acqua",
@@ -2330,8 +2330,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 16,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2382,8 +2382,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 35,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2536,8 +2536,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2740,8 +2740,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3047,8 +3047,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3133,8 +3133,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 9,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3167,8 +3167,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3270,8 +3270,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3356,8 +3356,8 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 4,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3390,8 +3390,8 @@
           ],
           "availability": {
             "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "actual": 4,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3442,8 +3442,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 10,
+            "remaining": 10,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3476,8 +3476,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3521,6 +3521,40 @@
         {
           "section": "01",
           "section_name": "",
+          "crn": "54837",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54837",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "5:00 PM - 7:40 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Mehdi Modares",
+                  "email": "mmodares@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 15,
+            "actual": 2,
+            "remaining": 13,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "",
           "crn": "27735",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=27735",
           "credits": 3.0,
@@ -3530,8 +3564,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "5:00 PM - 6:15 PM",
-              "days": "TR",
+              "time": "TBA",
+              "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -3545,8 +3579,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 8,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3597,8 +3631,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 9,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3631,8 +3665,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3785,8 +3819,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 2,
+            "remaining": 23,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4114,8 +4148,8 @@
           ],
           "availability": {
             "capacity": 22,
-            "actual": 0,
-            "remaining": 22,
+            "actual": 7,
+            "remaining": 15,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4336,8 +4370,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 4,
+            "remaining": 36,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4370,8 +4404,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4456,8 +4490,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 4,
+            "remaining": 36,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4490,8 +4524,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 11,
+            "remaining": 9,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4576,8 +4610,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 4,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4645,8 +4679,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 11,
+            "remaining": 39,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4679,8 +4713,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 8,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -5633,8 +5667,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 6,
+            "remaining": 4,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5889,8 +5923,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5991,8 +6025,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

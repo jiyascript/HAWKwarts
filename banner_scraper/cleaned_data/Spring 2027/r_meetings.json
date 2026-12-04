@@ -44,6 +44,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54784:1",
+    "section_id": "Spring 2027:54784",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "M",
+    "time": "6:25 PM - 9:05 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54184:1",
     "section_id": "Spring 2027:54184",
     "type": "Class",
@@ -125,7 +136,7 @@
     "section_id": "Spring 2027:50394",
     "type": "Class",
     "schedule_type": "Lab",
-    "days": "W",
+    "days": "F",
     "time": "10:00 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
@@ -319,6 +330,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54811:1",
+    "section_id": "Spring 2027:54811",
+    "type": "Class",
+    "schedule_type": "Lecture/Lab",
+    "days": "T",
+    "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54572:1",
     "section_id": "Spring 2027:54572",
     "type": "Class",
@@ -367,8 +389,8 @@
     "section_id": "Spring 2027:27745",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
+    "days": "M",
+    "time": "6:25 PM - 9:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -473,11 +495,44 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54869:1",
+    "section_id": "Spring 2027:54869",
+    "type": "Class",
+    "schedule_type": "Seminar",
+    "days": "M",
+    "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54734:1",
     "section_id": "Spring 2027:54734",
     "type": "Class",
     "schedule_type": "Seminar",
     "days": "R",
+    "time": "1:50 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54798:1",
+    "section_id": "Spring 2027:54798",
+    "type": "Class",
+    "schedule_type": "Seminar",
+    "days": "M",
+    "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54807:1",
+    "section_id": "Spring 2027:54807",
+    "type": "Class",
+    "schedule_type": "Seminar",
+    "days": "T",
     "time": "1:50 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
@@ -499,7 +554,7 @@
     "section_id": "Spring 2027:53136",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "R",
+    "days": "T",
     "time": "1:50 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
@@ -512,6 +567,17 @@
     "schedule_type": "Lecture",
     "days": "T",
     "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54799:1",
+    "section_id": "Spring 2027:54799",
+    "type": "Class",
+    "schedule_type": "Seminar",
+    "days": "T",
+    "time": "5:00 PM - 7:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -544,7 +610,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "R",
-    "time": "1:50 PM - 5:50 PM",
+    "time": "1:50 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -576,7 +642,7 @@
     "section_id": "Spring 2027:28497",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "R",
+    "days": "T",
     "time": "1:50 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
@@ -1254,6 +1320,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:20624:1",
+    "section_id": "Spring 2027:20624",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:20626:1",
     "section_id": "Spring 2027:20626",
     "type": "Independent Study/Research",
@@ -1313,6 +1390,17 @@
     "section_id": "Spring 2027:28313",
     "type": "Internet",
     "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:20644:1",
+    "section_id": "Spring 2027:20644",
+    "type": "Class",
+    "schedule_type": "Lab",
     "days": "",
     "time": "TBA",
     "location": "TBA",
@@ -1456,6 +1544,17 @@
     "section_id": "Spring 2027:23411",
     "type": "Internet",
     "schedule_type": "Seminar",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:23078:1",
+    "section_id": "Spring 2027:23078",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
     "days": "",
     "time": "TBA",
     "location": "TBA",
@@ -2068,6 +2167,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54856:1",
+    "section_id": "Spring 2027:54856",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "3:30 PM - 4:45 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:20572:1",
     "section_id": "Spring 2027:20572",
     "type": "Class",
@@ -2211,6 +2321,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54829:1",
+    "section_id": "Spring 2027:54829",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "1:50 PM - 3:05 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:53281:1",
     "section_id": "Spring 2027:53281",
     "type": "Class",
@@ -2266,12 +2387,45 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54879:1",
+    "section_id": "Spring 2027:54879",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "6:25 PM - 7:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:53932:1",
+    "section_id": "Spring 2027:53932",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "T",
+    "time": "1:00 PM - 2:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:53924:1",
+    "section_id": "Spring 2027:53924",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "T",
+    "time": "6:00 PM - 7:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:53925:1",
     "section_id": "Spring 2027:53925",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
+    "days": "W",
+    "time": "4:00 PM - 5:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2281,8 +2435,8 @@
     "section_id": "Spring 2027:54329",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
+    "days": "W",
+    "time": "8:00 PM - 9:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2303,6 +2457,17 @@
     "section_id": "Spring 2027:21225",
     "type": "Independent Study/Research",
     "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54838:1",
+    "section_id": "Spring 2027:54838",
+    "type": "Class",
+    "schedule_type": "Seminar",
     "days": "",
     "time": "TBA",
     "location": "TBA",
@@ -2358,8 +2523,8 @@
     "section_id": "Spring 2027:21415",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "TR",
-    "time": "1:50 PM - 3:05 PM",
+    "days": "MW",
+    "time": "11:25 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2369,8 +2534,8 @@
     "section_id": "Spring 2027:54123",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "TR",
-    "time": "3:15 PM - 4:30 PM",
+    "days": "MW",
+    "time": "1:50 PM - 3:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2380,8 +2545,8 @@
     "section_id": "Spring 2027:54558",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "M",
-    "time": "11:25 AM - 12:15 PM",
+    "days": "F",
+    "time": "10:00 AM - 10:50 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2391,8 +2556,8 @@
     "section_id": "Spring 2027:54559",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "T",
-    "time": "10:00 AM - 12:40 PM",
+    "days": "F",
+    "time": "11:00 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2402,8 +2567,8 @@
     "section_id": "Spring 2027:54560",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "R",
-    "time": "10:00 AM - 12:40 PM",
+    "days": "F",
+    "time": "1:50 PM - 3:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2413,8 +2578,8 @@
     "section_id": "Spring 2027:51320",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "W",
-    "time": "1:50 PM - 3:05 PM",
+    "days": "R",
+    "time": "10:00 AM - 11:15 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2522,7 +2687,7 @@
     "meeting_id": "Spring 2027:53108:1",
     "section_id": "Spring 2027:53108",
     "type": "Class",
-    "schedule_type": "Lecture/Lab",
+    "schedule_type": "Lab",
     "days": "W",
     "time": "1:50 PM - 4:30 PM",
     "location": "TBA",
@@ -2721,8 +2886,8 @@
     "section_id": "Spring 2027:25870",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "T",
-    "time": "10:00 AM - 11:40 AM",
+    "days": "M",
+    "time": "1:50 PM - 3:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2733,7 +2898,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "R",
-    "time": "10:00 AM - 12:40 PM",
+    "time": "1:50 PM - 4:50 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -2742,9 +2907,9 @@
     "meeting_id": "Spring 2027:53111:1",
     "section_id": "Spring 2027:53111",
     "type": "Class",
-    "schedule_type": "Lecture/Lab",
+    "schedule_type": "Lab",
     "days": "R",
-    "time": "10:00 AM - 12:40 PM",
+    "time": "1:50 PM - 4:50 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -3003,12 +3168,23 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54837:1",
+    "section_id": "Spring 2027:54837",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "T",
+    "time": "5:00 PM - 7:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:27735:1",
     "section_id": "Spring 2027:27735",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "5:00 PM - 6:15 PM",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -4339,7 +4515,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "M",
-    "time": "3:05 PM - 5:55 PM",
+    "time": "3:10 PM - 5:55 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -4350,7 +4526,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "W",
-    "time": "3:05 PM - 5:55 PM",
+    "time": "3:10 PM - 5:55 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -5060,6 +5236,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54844:1",
+    "section_id": "Spring 2027:54844",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "10:00 AM - 11:15 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54624:1",
     "section_id": "Spring 2027:54624",
     "type": "Class",
@@ -5076,7 +5263,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "TR",
-    "time": "10:00 AM - 11:25 AM",
+    "time": "10:00 AM - 11:15 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -5099,6 +5286,28 @@
     "schedule_type": "Lecture",
     "days": "TR",
     "time": "3:15 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:50965:1",
+    "section_id": "Spring 2027:50965",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54826:1",
+    "section_id": "Spring 2027:54826",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -5352,6 +5561,50 @@
     "schedule_type": "Lab",
     "days": "F",
     "time": "3:15 PM - 4:05 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54858:1",
+    "section_id": "Spring 2027:54858",
+    "type": "Class",
+    "schedule_type": "Lab",
+    "days": "M",
+    "time": "3:30 PM - 4:20 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54860:1",
+    "section_id": "Spring 2027:54860",
+    "type": "Class",
+    "schedule_type": "Lab",
+    "days": "M",
+    "time": "10:00 AM - 10:50 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54857:1",
+    "section_id": "Spring 2027:54857",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "11:30 AM - 12:20 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54859:1",
+    "section_id": "Spring 2027:54859",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "3:30 PM - 4:20 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -6105,6 +6358,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54321:1",
+    "section_id": "Spring 2027:54321",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "5:00 PM - 6:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:24791:1",
     "section_id": "Spring 2027:24791",
     "type": "Independent Study/Research",
@@ -6283,6 +6547,17 @@
   {
     "meeting_id": "Spring 2027:53547:1",
     "section_id": "Spring 2027:53547",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54825:1",
+    "section_id": "Spring 2027:54825",
     "type": "Class",
     "schedule_type": "Independent Study/Research",
     "days": "",
@@ -6523,6 +6798,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54867:1",
+    "section_id": "Spring 2027:54867",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "11:30 AM - 12:45 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54585:1",
     "section_id": "Spring 2027:54585",
     "type": "Class",
@@ -6661,6 +6947,28 @@
     "schedule_type": "Lecture",
     "days": "",
     "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54865:1",
+    "section_id": "Spring 2027:54865",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "2:00 PM - 3:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54868:1",
+    "section_id": "Spring 2027:54868",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "11:30 AM - 12:45 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -7843,6 +8151,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54866:1",
+    "section_id": "Spring 2027:54866",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "2:00 PM - 3:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:50969:1",
     "section_id": "Spring 2027:50969",
     "type": "Class",
@@ -7896,17 +8215,6 @@
     "location": "Siegel Hall 311",
     "building": "Siegel Hall",
     "room": "311"
-  },
-  {
-    "meeting_id": "Spring 2027:21730:1",
-    "section_id": "Spring 2027:21730",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "11:25 AM - 12:40 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
   },
   {
     "meeting_id": "Spring 2027:52023:1",
@@ -7969,7 +8277,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "TR",
-    "time": "10:00 AM - 11:15 AM",
+    "time": "11:25 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -8013,7 +8321,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "W",
-    "time": "10:00 AM - 12:40 PM",
+    "time": "8:35 AM - 11:15 AM",
     "location": "Siegel Hall 001",
     "building": "Siegel Hall",
     "room": "001"
@@ -8023,8 +8331,8 @@
     "section_id": "Spring 2027:28396",
     "type": "Class",
     "schedule_type": "Lab",
-    "days": "R",
-    "time": "10:00 AM - 12:40 PM",
+    "days": "F",
+    "time": "8:35 AM - 11:15 AM",
     "location": "Siegel Hall 001",
     "building": "Siegel Hall",
     "room": "001"
@@ -8089,11 +8397,33 @@
     "section_id": "Spring 2027:27682",
     "type": "Class",
     "schedule_type": "Lab",
-    "days": "M",
+    "days": "T",
     "time": "8:35 AM - 11:15 AM",
     "location": "Siegel Hall 001",
     "building": "Siegel Hall",
     "room": "001"
+  },
+  {
+    "meeting_id": "Spring 2027:54805:1",
+    "section_id": "Spring 2027:54805",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "W",
+    "time": "5:00 PM - 7:40 PM",
+    "location": "IIT Tower 16F4-1",
+    "building": "IIT Tower",
+    "room": "16F4-1"
+  },
+  {
+    "meeting_id": "Spring 2027:20828:1",
+    "section_id": "Spring 2027:20828",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
   },
   {
     "meeting_id": "Spring 2027:25005:1",
@@ -8122,7 +8452,7 @@
     "section_id": "Spring 2027:20838",
     "type": "Class",
     "schedule_type": "Lab",
-    "days": "T",
+    "days": "M",
     "time": "8:35 AM - 11:15 AM",
     "location": "Siegel Hall 310A",
     "building": "Siegel Hall",
@@ -8459,6 +8789,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:53172:1",
+    "section_id": "Spring 2027:53172",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:50471:1",
     "section_id": "Spring 2027:50471",
     "type": "Class",
@@ -8472,17 +8813,6 @@
   {
     "meeting_id": "Spring 2027:50477:1",
     "section_id": "Spring 2027:50477",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:50485:1",
-    "section_id": "Spring 2027:50485",
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "",
@@ -8514,17 +8844,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:52912:1",
-    "section_id": "Spring 2027:52912",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:51408:1",
     "section_id": "Spring 2027:51408",
     "type": "Class",
@@ -8538,17 +8857,6 @@
   {
     "meeting_id": "Spring 2027:51410:1",
     "section_id": "Spring 2027:51410",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:51412:1",
-    "section_id": "Spring 2027:51412",
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "",
@@ -9207,6 +9515,28 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54851:1",
+    "section_id": "Spring 2027:54851",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "11:30 AM - 12:45 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54852:1",
+    "section_id": "Spring 2027:54852",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "2:00 PM - 3:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:20593:1",
     "section_id": "Spring 2027:20593",
     "type": "Class",
@@ -9310,8 +9640,8 @@
     "section_id": "Spring 2027:52913",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
+    "days": "M",
+    "time": "6:25 PM - 9:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -9365,8 +9695,8 @@
     "section_id": "Spring 2027:54567",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "3:15 PM - 4:30 PM",
+    "days": "T",
+    "time": "5:00 PM - 7:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -9528,6 +9858,17 @@
   {
     "meeting_id": "Spring 2027:29146:1",
     "section_id": "Spring 2027:29146",
+    "type": "Internet",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54802:1",
+    "section_id": "Spring 2027:54802",
     "type": "Internet",
     "schedule_type": "Lecture",
     "days": "",
@@ -9999,8 +10340,19 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54626:1",
-    "section_id": "Spring 2027:54626",
+    "meeting_id": "Spring 2027:54881:1",
+    "section_id": "Spring 2027:54881",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "3:15 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54803:1",
+    "section_id": "Spring 2027:54803",
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "",
@@ -10131,6 +10483,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:52926:1",
+    "section_id": "Spring 2027:52926",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54627:1",
     "section_id": "Spring 2027:54627",
     "type": "Class",
@@ -10212,6 +10575,17 @@
     "section_id": "Spring 2027:54680",
     "type": "Class",
     "schedule_type": "Lab",
+    "days": "TR",
+    "time": "10:00 AM - 11:15 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54845:1",
+    "section_id": "Spring 2027:54845",
+    "type": "Class",
+    "schedule_type": "Lecture",
     "days": "TR",
     "time": "10:00 AM - 11:15 AM",
     "location": "TBA",
@@ -10340,17 +10714,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54711:1",
-    "section_id": "Spring 2027:54711",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "3:15 PM - 4:30 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:54714:1",
     "section_id": "Spring 2027:54714",
     "type": "Class",
@@ -10373,17 +10736,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:29773:1",
-    "section_id": "Spring 2027:29773",
-    "type": "Class",
-    "schedule_type": "Studio",
-    "days": "W",
-    "time": "1:50 PM - 4:30 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:54712:1",
     "section_id": "Spring 2027:54712",
     "type": "Class",
@@ -10395,23 +10747,12 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:26445:1",
-    "section_id": "Spring 2027:26445",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "W",
-    "time": "10:00 AM - 12:40 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:28446:1",
     "section_id": "Spring 2027:28446",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "M",
-    "time": "10:00 AM - 12:40 PM",
+    "days": "MW",
+    "time": "10:00 AM - 11:15 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -10476,8 +10817,8 @@
     "section_id": "Spring 2027:54257",
     "type": "Class",
     "schedule_type": "Studio",
-    "days": "TR",
-    "time": "1:50 PM - 3:05 PM",
+    "days": "R",
+    "time": "1:50 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -10500,6 +10841,39 @@
     "schedule_type": "Studio",
     "days": "MW",
     "time": "11:25 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54262:1",
+    "section_id": "Spring 2027:54262",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "10:00 AM - 11:15 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54263:1",
+    "section_id": "Spring 2027:54263",
+    "type": "Class",
+    "schedule_type": "Studio",
+    "days": "R",
+    "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:53029:1",
+    "section_id": "Spring 2027:53029",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -11000,12 +11374,23 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54367:1",
-    "section_id": "Spring 2027:54367",
+    "meeting_id": "Spring 2027:54830:1",
+    "section_id": "Spring 2027:54830",
     "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "F",
-    "time": "10:00 AM - 12:40 PM",
+    "schedule_type": "Internship",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54831:1",
+    "section_id": "Spring 2027:54831",
+    "type": "Class",
+    "schedule_type": "Internship",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -11066,17 +11451,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:50211:1",
-    "section_id": "Spring 2027:50211",
-    "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:26240:1",
     "section_id": "Spring 2027:26240",
     "type": "Class",
@@ -11099,61 +11473,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:52191:1",
-    "section_id": "Spring 2027:52191",
-    "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:53239:1",
-    "section_id": "Spring 2027:53239",
-    "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:53240:1",
-    "section_id": "Spring 2027:53240",
-    "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:53238:1",
-    "section_id": "Spring 2027:53238",
-    "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:54190:1",
-    "section_id": "Spring 2027:54190",
-    "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:54400:1",
     "section_id": "Spring 2027:54400",
     "type": "Class",
@@ -11165,19 +11484,52 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:53919:1",
-    "section_id": "Spring 2027:53919",
+    "meeting_id": "Spring 2027:54813:1",
+    "section_id": "Spring 2027:54813",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
+    "days": "R",
+    "time": "10:00 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54191:1",
-    "section_id": "Spring 2027:54191",
+    "meeting_id": "Spring 2027:54814:1",
+    "section_id": "Spring 2027:54814",
+    "type": "Class",
+    "schedule_type": "Lecture/Lab",
+    "days": "R",
+    "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54840:1",
+    "section_id": "Spring 2027:54840",
+    "type": "Class",
+    "schedule_type": "Lecture/Lab",
+    "days": "T",
+    "time": "1:50 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54806:1",
+    "section_id": "Spring 2027:54806",
+    "type": "Class",
+    "schedule_type": "Lecture/Lab",
+    "days": "T",
+    "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54808:1",
+    "section_id": "Spring 2027:54808",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
     "days": "F",
@@ -11187,23 +11539,34 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54308:1",
-    "section_id": "Spring 2027:54308",
+    "meeting_id": "Spring 2027:54812:1",
+    "section_id": "Spring 2027:54812",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
+    "days": "M",
+    "time": "10:00 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54357:1",
-    "section_id": "Spring 2027:54357",
+    "meeting_id": "Spring 2027:54815:1",
+    "section_id": "Spring 2027:54815",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "",
-    "time": "TBA",
+    "days": "T",
+    "time": "8:35 AM - 11:00 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54824:1",
+    "section_id": "Spring 2027:54824",
+    "type": "Class",
+    "schedule_type": "Lecture/Lab",
+    "days": "M",
+    "time": "10:00 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -11365,6 +11728,17 @@
   {
     "meeting_id": "Spring 2027:54461:1",
     "section_id": "Spring 2027:54461",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54842:1",
+    "section_id": "Spring 2027:54842",
     "type": "Class",
     "schedule_type": "Independent Study/Research",
     "days": "",
@@ -11836,6 +12210,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54839:1",
+    "section_id": "Spring 2027:54839",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:53207:1",
     "section_id": "Spring 2027:53207",
     "type": "Class",
@@ -12067,8 +12452,8 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:52943:1",
-    "section_id": "Spring 2027:52943",
+    "meeting_id": "Spring 2027:54809:1",
+    "section_id": "Spring 2027:54809",
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "",
@@ -13101,17 +13486,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:51028:1",
-    "section_id": "Spring 2027:51028",
-    "type": "Class",
-    "schedule_type": "Independent Study/Research",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:26329:1",
     "section_id": "Spring 2027:26329",
     "type": "Independent Study/Research",
@@ -13134,6 +13508,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54841:1",
+    "section_id": "Spring 2027:54841",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:27301:1",
     "section_id": "Spring 2027:27301",
     "type": "Independent Study/Research",
@@ -13147,6 +13532,17 @@
   {
     "meeting_id": "Spring 2027:52289:1",
     "section_id": "Spring 2027:52289",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54804:1",
+    "section_id": "Spring 2027:54804",
     "type": "Class",
     "schedule_type": "Independent Study/Research",
     "days": "",
@@ -13211,12 +13607,23 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54850:1",
+    "section_id": "Spring 2027:54850",
+    "type": "Class",
+    "schedule_type": "Internship",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:21947:1",
     "section_id": "Spring 2027:21947",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
+    "days": "M",
+    "time": "6:25 PM - 9:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13321,6 +13728,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:53520:1",
+    "section_id": "Spring 2027:53520",
+    "type": "Class",
+    "schedule_type": "Practicum",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54481:1",
     "section_id": "Spring 2027:54481",
     "type": "Class",
@@ -13380,8 +13798,8 @@
     "section_id": "Spring 2027:51727",
     "type": "Class",
     "schedule_type": "Law Legal Writing 4",
-    "days": "TR",
-    "time": "10:00 AM - 11:25 AM",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13391,8 +13809,8 @@
     "section_id": "Spring 2027:53009",
     "type": "Class",
     "schedule_type": "Law Legal Writing 4",
-    "days": "MW",
-    "time": "6:00 PM - 7:25 PM",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13633,8 +14051,8 @@
     "section_id": "Spring 2027:54762",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "8:25 AM - 9:50 AM",
+    "days": "MW",
+    "time": "9:00 AM - 10:25 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13655,8 +14073,8 @@
     "section_id": "Spring 2027:51670",
     "type": "Class",
     "schedule_type": "Law Legal Writing 2",
-    "days": "F",
-    "time": "10:00 AM - 10:55 AM",
+    "days": "W",
+    "time": "11:15 AM - 12:10 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13721,8 +14139,8 @@
     "section_id": "Spring 2027:51673",
     "type": "Class",
     "schedule_type": "Law Legal Writing 2",
-    "days": "F",
-    "time": "10:00 AM - 10:55 AM",
+    "days": "W",
+    "time": "11:15 AM - 12:10 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13809,8 +14227,8 @@
     "section_id": "Spring 2027:52410",
     "type": "Class",
     "schedule_type": "Law Legal Writing 2",
-    "days": "F",
-    "time": "4:00 PM - 4:55 PM",
+    "days": "W",
+    "time": "5:00 PM - 5:55 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13820,7 +14238,18 @@
     "section_id": "Spring 2027:51676",
     "type": "Class",
     "schedule_type": "Law Legal Writing 2",
-    "days": "TR",
+    "days": "T",
+    "time": "8:00 PM - 9:25 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51676:2",
+    "section_id": "Spring 2027:51676",
+    "type": "Class",
+    "schedule_type": "Law Legal Writing 2",
+    "days": "R",
     "time": "8:00 PM - 8:55 PM",
     "location": "TBA",
     "building": "TBA",
@@ -13832,6 +14261,17 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "TRF",
+    "time": "10:00 AM - 11:50 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51667:1",
+    "section_id": "Spring 2027:51667",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
     "time": "10:00 AM - 11:50 AM",
     "location": "TBA",
     "building": "TBA",
@@ -13875,7 +14315,7 @@
     "section_id": "Spring 2027:54763",
     "type": "Class",
     "schedule_type": "Law Doctrinal Course",
-    "days": "MW",
+    "days": "TR",
     "time": "10:00 AM - 11:25 AM",
     "location": "TBA",
     "building": "TBA",
@@ -13887,7 +14327,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "MTR",
-    "time": "10:40 AM - 11:35 AM",
+    "time": "10:55 AM - 11:50 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13910,6 +14350,17 @@
     "schedule_type": "Lecture",
     "days": "TR",
     "time": "6:00 PM - 7:50 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54796:1",
+    "section_id": "Spring 2027:54796",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "6:00 PM - 7:25 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -13992,17 +14443,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:51817:1",
-    "section_id": "Spring 2027:51817",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "T",
-    "time": "6:00 PM - 9:00 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:53507:1",
     "section_id": "Spring 2027:53507",
     "type": "Class",
@@ -14053,17 +14493,6 @@
     "schedule_type": "Lecture",
     "days": "MW",
     "time": "4:00 PM - 5:25 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:52970:1",
-    "section_id": "Spring 2027:52970",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "R",
-    "time": "6:00 PM - 9:00 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -14146,6 +14575,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:52990:1",
+    "section_id": "Spring 2027:52990",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "4:00 PM - 5:25 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:53997:1",
     "section_id": "Spring 2027:53997",
     "type": "Class",
@@ -14223,6 +14663,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54797:1",
+    "section_id": "Spring 2027:54797",
+    "type": "Class",
+    "schedule_type": "Law Doctrinal Course",
+    "days": "T",
+    "time": "4:00 PM - 5:50 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:53502:1",
     "section_id": "Spring 2027:53502",
     "type": "Class",
@@ -14260,7 +14711,7 @@
     "section_id": "Spring 2027:52407",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "MTWRF",
+    "days": "",
     "time": "9:00 AM - 12:00 PM",
     "location": "TBA",
     "building": "TBA",
@@ -14271,7 +14722,7 @@
     "section_id": "Spring 2027:52407",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "MTWRF",
+    "days": "",
     "time": "2:00 PM - 5:00 PM",
     "location": "TBA",
     "building": "TBA",
@@ -14546,7 +14997,7 @@
     "section_id": "Spring 2027:51781",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "TR",
+    "days": "MW",
     "time": "4:00 PM - 5:25 PM",
     "location": "TBA",
     "building": "TBA",
@@ -14581,6 +15032,127 @@
     "schedule_type": "Lecture",
     "days": "W",
     "time": "7:30 PM - 9:20 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51833:1",
+    "section_id": "Spring 2027:51833",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51847:1",
+    "section_id": "Spring 2027:51847",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51924:1",
+    "section_id": "Spring 2027:51924",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51934:1",
+    "section_id": "Spring 2027:51934",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51937:1",
+    "section_id": "Spring 2027:51937",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51940:1",
+    "section_id": "Spring 2027:51940",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51941:1",
+    "section_id": "Spring 2027:51941",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:52555:1",
+    "section_id": "Spring 2027:52555",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:52556:1",
+    "section_id": "Spring 2027:52556",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:53619:1",
+    "section_id": "Spring 2027:53619",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:52569:1",
+    "section_id": "Spring 2027:52569",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -14931,7 +15503,7 @@
     "section_id": "Spring 2027:51716",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "MTWRF",
+    "days": "",
     "time": "9:00 AM - 12:00 PM",
     "location": "TBA",
     "building": "TBA",
@@ -14942,7 +15514,7 @@
     "section_id": "Spring 2027:51716",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "MTWRF",
+    "days": "",
     "time": "2:00 PM - 5:00 PM",
     "location": "TBA",
     "building": "TBA",
@@ -15158,6 +15730,226 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:51834:1",
+    "section_id": "Spring 2027:51834",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51846:1",
+    "section_id": "Spring 2027:51846",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51916:1",
+    "section_id": "Spring 2027:51916",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51917:1",
+    "section_id": "Spring 2027:51917",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51918:1",
+    "section_id": "Spring 2027:51918",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51923:1",
+    "section_id": "Spring 2027:51923",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51929:1",
+    "section_id": "Spring 2027:51929",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51932:1",
+    "section_id": "Spring 2027:51932",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51936:1",
+    "section_id": "Spring 2027:51936",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:53605:1",
+    "section_id": "Spring 2027:53605",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:53606:1",
+    "section_id": "Spring 2027:53606",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:53607:1",
+    "section_id": "Spring 2027:53607",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54468:1",
+    "section_id": "Spring 2027:54468",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54470:1",
+    "section_id": "Spring 2027:54470",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54478:1",
+    "section_id": "Spring 2027:54478",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54485:1",
+    "section_id": "Spring 2027:54485",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54494:1",
+    "section_id": "Spring 2027:54494",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54495:1",
+    "section_id": "Spring 2027:54495",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54500:1",
+    "section_id": "Spring 2027:54500",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54502:1",
+    "section_id": "Spring 2027:54502",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:51647:1",
     "section_id": "Spring 2027:51647",
     "type": "Class",
@@ -15323,6 +16115,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54827:1",
+    "section_id": "Spring 2027:54827",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:51631:1",
     "section_id": "Spring 2027:51631",
     "type": "Class",
@@ -15433,6 +16236,50 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:51649:1",
+    "section_id": "Spring 2027:51649",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51650:1",
+    "section_id": "Spring 2027:51650",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:51651:1",
+    "section_id": "Spring 2027:51651",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54082:1",
+    "section_id": "Spring 2027:54082",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54198:1",
     "section_id": "Spring 2027:54198",
     "type": "Class",
@@ -15472,28 +16319,6 @@
     "schedule_type": "Lecture",
     "days": "W",
     "time": "4:00 PM - 5:50 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:54405:1",
-    "section_id": "Spring 2027:54405",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "MTWRF",
-    "time": "9:00 AM - 12:00 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:54405:2",
-    "section_id": "Spring 2027:54405",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "MTWRF",
-    "time": "1:00 PM - 4:00 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -15624,19 +16449,8 @@
     "section_id": "Spring 2027:54777",
     "type": "Class",
     "schedule_type": "Seminar",
-    "days": "M",
-    "time": "10:00 AM - 11:50 AM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:54287:1",
-    "section_id": "Spring 2027:54287",
-    "type": "Class",
-    "schedule_type": "Seminar",
     "days": "T",
-    "time": "4:00 PM - 5:50 PM",
+    "time": "10:00 AM - 11:50 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -15692,6 +16506,17 @@
     "schedule_type": "Lecture",
     "days": "TR",
     "time": "3:15 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54847:1",
+    "section_id": "Spring 2027:54847",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -15939,6 +16764,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54800:1",
+    "section_id": "Spring 2027:54800",
+    "type": "Class",
+    "schedule_type": "Recitation/Discussion",
+    "days": "F",
+    "time": "1:50 PM - 2:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:20159:1",
     "section_id": "Spring 2027:20159",
     "type": "Class",
@@ -16093,6 +16929,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54843:1",
+    "section_id": "Spring 2027:54843",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:20597:1",
     "section_id": "Spring 2027:20597",
     "type": "Class",
@@ -16159,17 +17006,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54519:1",
-    "section_id": "Spring 2027:54519",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:51318:1",
     "section_id": "Spring 2027:51318",
     "type": "Class",
@@ -16198,6 +17034,17 @@
     "schedule_type": "Lecture",
     "days": "MW",
     "time": "1:50 PM - 3:05 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54835:1",
+    "section_id": "Spring 2027:54835",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -16357,17 +17204,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54524:1",
-    "section_id": "Spring 2027:54524",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:54732:1",
     "section_id": "Spring 2027:54732",
     "type": "Class",
@@ -16429,6 +17265,17 @@
     "schedule_type": "Lecture",
     "days": "MW",
     "time": "11:25 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54836:1",
+    "section_id": "Spring 2027:54836",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -16830,6 +17677,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54828:1",
+    "section_id": "Spring 2027:54828",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54326:1",
     "section_id": "Spring 2027:54326",
     "type": "Class",
@@ -16889,7 +17747,7 @@
     "section_id": "Spring 2027:53549",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "F",
+    "days": "T",
     "time": "9:00 AM - 1:00 PM",
     "location": "TBA",
     "building": "TBA",
@@ -16900,8 +17758,8 @@
     "section_id": "Spring 2027:52323",
     "type": "Class",
     "schedule_type": "Lab",
-    "days": "MW",
-    "time": "6:00 PM - 8:00 PM",
+    "days": "R",
+    "time": "12:30 PM - 2:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -16911,7 +17769,7 @@
     "section_id": "Spring 2027:54389",
     "type": "Class",
     "schedule_type": "Lab",
-    "days": "F",
+    "days": "R",
     "time": "9:00 AM - 1:00 PM",
     "location": "TBA",
     "building": "TBA",
@@ -16924,6 +17782,17 @@
     "schedule_type": "Lab",
     "days": "",
     "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54861:1",
+    "section_id": "Spring 2027:54861",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "2:00 PM - 3:15 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -16973,6 +17842,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54864:1",
+    "section_id": "Spring 2027:54864",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "2:00 PM - 3:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:52603:1",
     "section_id": "Spring 2027:52603",
     "type": "Class",
@@ -17001,6 +17881,17 @@
     "schedule_type": "Lecture",
     "days": "",
     "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54862:1",
+    "section_id": "Spring 2027:54862",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "11:30 AM - 12:45 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17050,6 +17941,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54863:1",
+    "section_id": "Spring 2027:54863",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "11:30 AM - 12:45 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:53906:1",
     "section_id": "Spring 2027:53906",
     "type": "Class",
@@ -17086,17 +17988,6 @@
     "meeting_id": "Spring 2027:54452:1",
     "section_id": "Spring 2027:54452",
     "type": "Class",
-    "schedule_type": "Independent Study/Research",
-    "days": "",
-    "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:27942:1",
-    "section_id": "Spring 2027:27942",
-    "type": "Independent Study/Research",
     "schedule_type": "Independent Study/Research",
     "days": "",
     "time": "TBA",
@@ -17219,7 +18110,7 @@
     "section_id": "Spring 2027:50699",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "W",
+    "days": "TW",
     "time": "9:00 AM - 9:50 AM",
     "location": "TBA",
     "building": "TBA",
@@ -17231,7 +18122,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "TWF",
-    "time": "6:15 AM - 7:15 AM",
+    "time": "6:45 AM - 7:45 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17241,8 +18132,8 @@
     "section_id": "Spring 2027:50863",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "12:50 PM - 1:40 PM",
+    "days": "T",
+    "time": "8:30 AM - 10:00 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17253,7 +18144,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "TWF",
-    "time": "6:15 AM - 7:15 AM",
+    "time": "6:45 AM - 7:45 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17264,7 +18155,7 @@
     "type": "Class",
     "schedule_type": "Lecture/Lab",
     "days": "T",
-    "time": "7:50 AM - 10:45 AM",
+    "time": "9:00 AM - 9:50 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17275,7 +18166,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "TWF",
-    "time": "6:15 AM - 7:15 AM",
+    "time": "6:45 AM - 7:45 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17285,8 +18176,8 @@
     "section_id": "Spring 2027:50695",
     "type": "Class",
     "schedule_type": "Lecture/Lab",
-    "days": "F",
-    "time": "7:50 AM - 10:45 AM",
+    "days": "T",
+    "time": "9:00 AM - 9:50 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17297,7 +18188,7 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "TWF",
-    "time": "6:15 AM - 7:15 AM",
+    "time": "6:45 AM - 7:45 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17341,7 +18232,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "MW",
-    "time": "1:50 PM - 3:15 PM",
+    "time": "1:50 PM - 3:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -17628,6 +18519,17 @@
     "schedule_type": "Lab",
     "days": "F",
     "time": "10:00 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54848:1",
+    "section_id": "Spring 2027:54848",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "10:00 AM - 11:15 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -18293,6 +19195,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54832:1",
+    "section_id": "Spring 2027:54832",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:21759:1",
     "section_id": "Spring 2027:21759",
     "type": "Class",
@@ -18310,6 +19223,17 @@
     "schedule_type": "Lecture",
     "days": "",
     "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54849:1",
+    "section_id": "Spring 2027:54849",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "10:00 AM - 11:15 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -19629,7 +20553,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "TR",
-    "time": "1:50 AM - 3:05 AM",
+    "time": "1:50 PM - 3:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -19641,6 +20565,28 @@
     "schedule_type": "Lecture",
     "days": "TR",
     "time": "11:25 AM - 12:40 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54878:1",
+    "section_id": "Spring 2027:54878",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54855:1",
+    "section_id": "Spring 2027:54855",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "10:00 AM - 11:15 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -19716,7 +20662,7 @@
     "section_id": "Spring 2027:20200",
     "type": "Lab",
     "schedule_type": "Recitation/Discussion",
-    "days": "TR",
+    "days": "T",
     "time": "5:00 PM - 6:15 PM",
     "location": "TBA",
     "building": "TBA",
@@ -19727,8 +20673,74 @@
     "section_id": "Spring 2027:20200",
     "type": "Class",
     "schedule_type": "Lab",
-    "days": "TR",
+    "days": "T",
     "time": "6:25 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265B",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265B"
+  },
+  {
+    "meeting_id": "Spring 2027:54816:1",
+    "section_id": "Spring 2027:54816",
+    "type": "Lab",
+    "schedule_type": "Recitation/Discussion",
+    "days": "T",
+    "time": "3:15 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54816:2",
+    "section_id": "Spring 2027:54816",
+    "type": "Lab",
+    "schedule_type": "Lab",
+    "days": "T",
+    "time": "5:00 PM - 6:15 PM",
+    "location": "Robert A. Pritzker Science Ctr 265B",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265B"
+  },
+  {
+    "meeting_id": "Spring 2027:54780:1",
+    "section_id": "Spring 2027:54780",
+    "type": "Lab",
+    "schedule_type": "Recitation/Discussion",
+    "days": "R",
+    "time": "5:00 PM - 6:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54780:2",
+    "section_id": "Spring 2027:54780",
+    "type": "Lab",
+    "schedule_type": "Lecture/Lab",
+    "days": "R",
+    "time": "6:25 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265B",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265B"
+  },
+  {
+    "meeting_id": "Spring 2027:20193:1",
+    "section_id": "Spring 2027:20193",
+    "type": "Class",
+    "schedule_type": "Recitation/Discussion",
+    "days": "M",
+    "time": "3:15 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:20193:2",
+    "section_id": "Spring 2027:20193",
+    "type": "Class",
+    "schedule_type": "Lab",
+    "days": "M",
+    "time": "5:00 PM - 6:15 PM",
     "location": "Robert A. Pritzker Science Ctr 265B",
     "building": "Robert A. Pritzker Science Ctr",
     "room": "265B"
@@ -19756,59 +20768,70 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54780:1",
-    "section_id": "Spring 2027:54780",
+    "meeting_id": "Spring 2027:54817:1",
+    "section_id": "Spring 2027:54817",
     "type": "Lab",
     "schedule_type": "Recitation/Discussion",
-    "days": "MW",
-    "time": "5:00 PM - 6:15 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:54780:2",
-    "section_id": "Spring 2027:54780",
-    "type": "Lab",
-    "schedule_type": "Lecture/Lab",
-    "days": "MW",
-    "time": "6:25 PM - 7:40 PM",
-    "location": "Robert A. Pritzker Science Ctr 265B",
-    "building": "Robert A. Pritzker Science Ctr",
-    "room": "265B"
-  },
-  {
-    "meeting_id": "Spring 2027:20193:1",
-    "section_id": "Spring 2027:20193",
-    "type": "Class",
-    "schedule_type": "Recitation/Discussion",
-    "days": "MW",
+    "days": "W",
     "time": "3:15 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:20193:2",
-    "section_id": "Spring 2027:20193",
-    "type": "Class",
+    "meeting_id": "Spring 2027:54817:2",
+    "section_id": "Spring 2027:54817",
+    "type": "Lab",
     "schedule_type": "Lab",
-    "days": "MW",
+    "days": "W",
     "time": "5:00 PM - 6:15 PM",
     "location": "Robert A. Pritzker Science Ctr 265B",
     "building": "Robert A. Pritzker Science Ctr",
     "room": "265B"
   },
   {
-    "meeting_id": "Spring 2027:54778:1",
-    "section_id": "Spring 2027:54778",
-    "type": "Class",
+    "meeting_id": "Spring 2027:54818:1",
+    "section_id": "Spring 2027:54818",
+    "type": "Lab",
     "schedule_type": "Recitation/Discussion",
-    "days": "TR",
+    "days": "M",
     "time": "5:00 PM - 6:15 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54818:2",
+    "section_id": "Spring 2027:54818",
+    "type": "Lab",
+    "schedule_type": "Lab",
+    "days": "M",
+    "time": "6:25 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265B",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265B"
+  },
+  {
+    "meeting_id": "Spring 2027:54819:1",
+    "section_id": "Spring 2027:54819",
+    "type": "Lab",
+    "schedule_type": "Recitation/Discussion",
+    "days": "F",
+    "time": "10:00 AM - 11:15 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54819:2",
+    "section_id": "Spring 2027:54819",
+    "type": "Lab",
+    "schedule_type": "Lab",
+    "days": "F",
+    "time": "11:25 AM - 12:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265B",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265B"
   },
   {
     "meeting_id": "Spring 2027:54789:1",
@@ -19833,6 +20856,28 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54820:1",
+    "section_id": "Spring 2027:54820",
+    "type": "Recitation",
+    "schedule_type": "Lab",
+    "days": "M",
+    "time": "5:00 PM - 6:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54820:2",
+    "section_id": "Spring 2027:54820",
+    "type": "Lab",
+    "schedule_type": "Lab",
+    "days": "M",
+    "time": "6:25 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265A",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265A"
+  },
+  {
     "meeting_id": "Spring 2027:51069:1",
     "section_id": "Spring 2027:51069",
     "type": "Class",
@@ -19849,7 +20894,7 @@
     "type": "Class",
     "schedule_type": "Recitation/Discussion",
     "days": "T",
-    "time": "8:35 AM - 9:50 AM",
+    "time": "5:00 PM - 6:15 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -19860,18 +20905,18 @@
     "type": "Class",
     "schedule_type": "Lab",
     "days": "T",
-    "time": "10:00 AM - 11:15 AM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
+    "time": "6:25 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265A-B",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265A-B"
   },
   {
     "meeting_id": "Spring 2027:51073:1",
     "section_id": "Spring 2027:51073",
     "type": "Class",
     "schedule_type": "Recitation/Discussion",
-    "days": "R",
-    "time": "8:35 AM - 9:50 AM",
+    "days": "W",
+    "time": "5:00 PM - 6:15 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -19881,11 +20926,77 @@
     "section_id": "Spring 2027:51073",
     "type": "Class",
     "schedule_type": "Lab",
+    "days": "W",
+    "time": "6:25 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265A",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265A"
+  },
+  {
+    "meeting_id": "Spring 2027:54821:1",
+    "section_id": "Spring 2027:54821",
+    "type": "Lab",
+    "schedule_type": "Recitation/Discussion",
     "days": "R",
-    "time": "10:00 AM - 11:15 AM",
+    "time": "5:00 PM - 6:15 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54821:2",
+    "section_id": "Spring 2027:54821",
+    "type": "Lab",
+    "schedule_type": "Lab",
+    "days": "R",
+    "time": "6:25 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 265A",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265A"
+  },
+  {
+    "meeting_id": "Spring 2027:54822:1",
+    "section_id": "Spring 2027:54822",
+    "type": "Lab",
+    "schedule_type": "Recitation/Discussion",
+    "days": "T",
+    "time": "3:15 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54822:2",
+    "section_id": "Spring 2027:54822",
+    "type": "Lab",
+    "schedule_type": "Lab",
+    "days": "T",
+    "time": "5:00 PM - 6:15 PM",
+    "location": "Robert A. Pritzker Science Ctr 265A",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265A"
+  },
+  {
+    "meeting_id": "Spring 2027:54823:1",
+    "section_id": "Spring 2027:54823",
+    "type": "Lab",
+    "schedule_type": "Recitation/Discussion",
+    "days": "W",
+    "time": "3:15 PM - 4:30 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54823:2",
+    "section_id": "Spring 2027:54823",
+    "type": "Lab",
+    "schedule_type": "Lab",
+    "days": "W",
+    "time": "5:00 PM - 6:15 PM",
+    "location": "Robert A. Pritzker Science Ctr 265A",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "265A"
   },
   {
     "meeting_id": "Spring 2027:20918:1",
@@ -19935,12 +21046,45 @@
     "meeting_id": "Spring 2027:54745:1",
     "section_id": "Spring 2027:54745",
     "type": "Class",
-    "schedule_type": "Lecture/Lab",
-    "days": "MW",
+    "schedule_type": "Lecture",
+    "days": "M",
     "time": "1:50 PM - 3:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54745:2",
+    "section_id": "Spring 2027:54745",
+    "type": "Class",
+    "schedule_type": "Lab",
+    "days": "T",
+    "time": "5:00 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 120",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "120"
+  },
+  {
+    "meeting_id": "Spring 2027:54801:1",
+    "section_id": "Spring 2027:54801",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "M",
+    "time": "1:50 PM - 3:05 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54801:2",
+    "section_id": "Spring 2027:54801",
+    "type": "Class",
+    "schedule_type": "Lab",
+    "days": "T",
+    "time": "5:00 PM - 7:40 PM",
+    "location": "Robert A. Pritzker Science Ctr 120",
+    "building": "Robert A. Pritzker Science Ctr",
+    "room": "120"
   },
   {
     "meeting_id": "Spring 2027:54746:1",
@@ -20278,7 +21422,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "TR",
-    "time": "1:50 PM - 3:05 PM",
+    "time": "11:25 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -20933,6 +22077,17 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54810:1",
+    "section_id": "Spring 2027:54810",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:53298:1",
     "section_id": "Spring 2027:53298",
     "type": "Class",
@@ -20993,7 +22148,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "MW",
-    "time": "1:50 PM - 3:05 PM",
+    "time": "11:25 AM - 12:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21037,7 +22192,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "MW",
-    "time": "1:50 PM - 3:05 PM",
+    "time": "3:15 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21092,7 +22247,7 @@
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "MW",
-    "time": "3:15 PM - 4:30 PM",
+    "time": "8:35 AM - 9:50 AM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21153,28 +22308,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54214:1",
-    "section_id": "Spring 2027:54214",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "MW",
-    "time": "11:25 AM - 12:40 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:54215:1",
-    "section_id": "Spring 2027:54215",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "MW",
-    "time": "5:00 PM - 6:15 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:53886:1",
     "section_id": "Spring 2027:53886",
     "type": "Class",
@@ -21197,34 +22330,12 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54216:1",
-    "section_id": "Spring 2027:54216",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "8:35 AM - 9:50 AM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:54750:1",
     "section_id": "Spring 2027:54750",
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "TR",
     "time": "8:35 AM - 9:50 AM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
-    "meeting_id": "Spring 2027:54217:1",
-    "section_id": "Spring 2027:54217",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "T",
-    "time": "5:00 PM - 7:40 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21450,17 +22561,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54218:1",
-    "section_id": "Spring 2027:54218",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "M",
-    "time": "10:00 AM - 12:40 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:54665:1",
     "section_id": "Spring 2027:54665",
     "type": "Class",
@@ -21505,17 +22605,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:53791:1",
-    "section_id": "Spring 2027:53791",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "M",
-    "time": "6:00 PM - 6:50 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:53258:1",
     "section_id": "Spring 2027:53258",
     "type": "Class",
@@ -21527,12 +22616,12 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54251:1",
-    "section_id": "Spring 2027:54251",
+    "meeting_id": "Spring 2027:54882:1",
+    "section_id": "Spring 2027:54882",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "M",
-    "time": "3:15 PM - 5:55 PM",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21632,17 +22721,17 @@
     "schedule_type": "Practicum",
     "days": "M",
     "time": "10:00 AM - 12:40 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
+    "location": "Tech Park - Central Building 225",
+    "building": "Tech Park - Central Building",
+    "room": "225"
   },
   {
     "meeting_id": "Spring 2027:20985:1",
     "section_id": "Spring 2027:20985",
     "type": "Class",
     "schedule_type": "Internship",
-    "days": "M",
-    "time": "5:00 PM - 7:40 PM",
+    "days": "F",
+    "time": "2:00 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21652,8 +22741,8 @@
     "section_id": "Spring 2027:20986",
     "type": "Class",
     "schedule_type": "Internship",
-    "days": "M",
-    "time": "5:00 PM - 7:40 PM",
+    "days": "F",
+    "time": "2:00 PM - 4:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21665,9 +22754,9 @@
     "schedule_type": "Lecture",
     "days": "M",
     "time": "5:00 PM - 7:40 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
+    "location": "Tech Park - Central Building 225",
+    "building": "Tech Park - Central Building",
+    "room": "225"
   },
   {
     "meeting_id": "Spring 2027:20988:1",
@@ -21676,9 +22765,9 @@
     "schedule_type": "Lecture",
     "days": "W",
     "time": "1:50 PM - 4:30 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
+    "location": "Tech Park - Central Building 225",
+    "building": "Tech Park - Central Building",
+    "room": "225"
   },
   {
     "meeting_id": "Spring 2027:25796:1",
@@ -21705,6 +22794,17 @@
   {
     "meeting_id": "Spring 2027:27789:1",
     "section_id": "Spring 2027:27789",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "",
+    "time": "TBA",
+    "location": "Tech Park - Central Building 225",
+    "building": "Tech Park - Central Building",
+    "room": "225"
+  },
+  {
+    "meeting_id": "Spring 2027:54846:1",
+    "section_id": "Spring 2027:54846",
     "type": "Class",
     "schedule_type": "Lecture",
     "days": "",
@@ -21740,8 +22840,8 @@
     "section_id": "Spring 2027:54715",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "",
-    "time": "TBA",
+    "days": "R",
+    "time": "6:00 PM - 8:30 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -21764,9 +22864,9 @@
     "schedule_type": "Lecture",
     "days": "M",
     "time": "1:50 PM - 4:30 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
+    "location": "Tech Park - Central Building 225",
+    "building": "Tech Park - Central Building",
+    "room": "225"
   },
   {
     "meeting_id": "Spring 2027:54411:1",
@@ -21786,9 +22886,9 @@
     "schedule_type": "Internship",
     "days": "",
     "time": "TBA",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
+    "location": "Tech Park - Central Building 239",
+    "building": "Tech Park - Central Building",
+    "room": "239"
   },
   {
     "meeting_id": "Spring 2027:20996:1",
@@ -21838,6 +22938,17 @@
     "meeting_id": "Spring 2027:24926:1",
     "section_id": "Spring 2027:24926",
     "type": "Independent Study/Research",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54795:1",
+    "section_id": "Spring 2027:54795",
+    "type": "Class",
     "schedule_type": "Independent Study/Research",
     "days": "",
     "time": "TBA",
@@ -22121,17 +23232,6 @@
     "room": ""
   },
   {
-    "meeting_id": "Spring 2027:54222:1",
-    "section_id": "Spring 2027:54222",
-    "type": "Class",
-    "schedule_type": "Lecture",
-    "days": "W",
-    "time": "5:00 PM - 7:40 PM",
-    "location": "TBA",
-    "building": "TBA",
-    "room": ""
-  },
-  {
     "meeting_id": "Spring 2027:54223:1",
     "section_id": "Spring 2027:54223",
     "type": "Class",
@@ -22160,6 +23260,28 @@
     "schedule_type": "Lecture",
     "days": "TR",
     "time": "6:00 PM - 8:00 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54833:1",
+    "section_id": "Spring 2027:54833",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54834:1",
+    "section_id": "Spring 2027:54834",
+    "type": "Class",
+    "schedule_type": "Independent Study/Research",
+    "days": "",
+    "time": "TBA",
     "location": "TBA",
     "building": "TBA",
     "room": ""
@@ -22374,12 +23496,34 @@
     "room": ""
   },
   {
+    "meeting_id": "Spring 2027:54853:1",
+    "section_id": "Spring 2027:54853",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "MW",
+    "time": "5:00 PM - 6:15 PM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
+    "meeting_id": "Spring 2027:54854:1",
+    "section_id": "Spring 2027:54854",
+    "type": "Class",
+    "schedule_type": "Lecture",
+    "days": "TR",
+    "time": "10:00 AM - 11:15 AM",
+    "location": "TBA",
+    "building": "TBA",
+    "room": ""
+  },
+  {
     "meeting_id": "Spring 2027:54229:1",
     "section_id": "Spring 2027:54229",
     "type": "Class",
     "schedule_type": "Lecture",
-    "days": "TR",
-    "time": "3:15 PM - 4:30 PM",
+    "days": "MW",
+    "time": "1:50 PM - 3:05 PM",
     "location": "TBA",
     "building": "TBA",
     "room": ""

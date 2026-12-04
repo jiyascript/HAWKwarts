@@ -61,11 +61,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         }
       ]
@@ -218,8 +218,8 @@
       "levels": "Undergraduate",
       "attributes": "Communications Requirement, Social Sciences Requirement, Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "Prerequisite required",
-      "general_requirements": "( Course or Test: HUM 100 Minimum Grade of D May not be taken concurrently. ) or ( Course or Test: HUM 102 May not be taken concurrently. ) or ( Course or Test: HUM 104 May not be taken concurrently. ) or ( Course or Test: HUM 106 May not be taken concurrently. ) or ( Course or Test: HUM 108 May not be taken concurrently. ) or ( Course or Test: HUM 180 May not be taken concurrently. ) or ( Course or Test: HUM 200 to 299 May not be taken concurrently. )",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
       "sections": [
         {
@@ -249,11 +249,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 24,
+            "remaining": 1,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         }
       ]

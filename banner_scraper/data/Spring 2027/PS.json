@@ -146,11 +146,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
+            "actual": 20,
+            "remaining": 5,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         }
       ]
@@ -234,7 +234,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 PM - 3:05 PM",
+              "time": "11:25 AM - 12:40 PM",
               "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -249,11 +249,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         },
         {
@@ -283,8 +283,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 22,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

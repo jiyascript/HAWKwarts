@@ -74,8 +74,8 @@
                   "primary": true
                 },
                 {
-                  "name": "Jacob McCarthy",
-                  "email": "jmccarthy1@illinoistech.edu",
+                  "name": "Luke Lageson",
+                  "email": "llageson@illinoistech.edu",
                   "primary": false
                 },
                 {
@@ -89,8 +89,8 @@
                   "primary": false
                 },
                 {
-                  "name": "Alican Taylan",
-                  "email": "ataylan@illinoistech.edu",
+                  "name": "Lara Susan Maria Tekneyan",
+                  "email": "ltekneyan@illinoistech.edu",
                   "primary": false
                 }
               ]
@@ -98,8 +98,8 @@
           ],
           "availability": {
             "capacity": 130,
-            "actual": 0,
-            "remaining": 130,
+            "actual": 113,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -135,7 +135,7 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Communications Requirement, Lab Safety Instruction, Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "Course or Test: ARCH 107 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 108 Minimum Grade of D May be taken concurrently. and Course or Test: ARCH 113 Minimum Grade of D May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -172,8 +172,8 @@
           ],
           "availability": {
             "capacity": 130,
-            "actual": 0,
-            "remaining": 130,
+            "actual": 106,
+            "remaining": 24,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -206,8 +206,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 18,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -240,8 +240,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 18,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -274,8 +274,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 18,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -308,8 +308,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 18,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -328,7 +328,7 @@
             {
               "type": "Class",
               "time": "10:00 AM - 12:40 PM",
-              "days": "W",
+              "days": "F",
               "location": "TBA",
               "schedule_type": "Lab",
               "instructors": [
@@ -342,8 +342,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 11,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -376,8 +376,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 12,
+            "remaining": 6,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -410,8 +410,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 11,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -447,7 +447,7 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Lab Safety Instruction, Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "Course or Test: ARCH 113 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 114 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 201 Minimum Grade of D May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -522,8 +522,8 @@
           ],
           "availability": {
             "capacity": 125,
-            "actual": 0,
-            "remaining": 125,
+            "actual": 90,
+            "remaining": 35,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -591,8 +591,8 @@
           ],
           "availability": {
             "capacity": 125,
-            "actual": 0,
-            "remaining": 125,
+            "actual": 94,
+            "remaining": 31,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -628,7 +628,7 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Lab Safety Instruction, Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "Course or Test: ARCH 201 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 202 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 230 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 305 Minimum Grade of D May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -703,8 +703,8 @@
           ],
           "availability": {
             "capacity": 130,
-            "actual": 0,
-            "remaining": 130,
+            "actual": 84,
+            "remaining": 46,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -755,8 +755,8 @@
           ],
           "availability": {
             "capacity": 148,
-            "actual": 0,
-            "remaining": 148,
+            "actual": 97,
+            "remaining": 51,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -841,8 +841,8 @@
           ],
           "availability": {
             "capacity": 130,
-            "actual": 0,
-            "remaining": 130,
+            "actual": 92,
+            "remaining": 38,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -878,7 +878,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "( Course or Test: ARCH 403 Minimum Grade of D May not be taken concurrently. ) or ( May not be taken concurrently. ) or ( May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -910,8 +910,8 @@
           ],
           "availability": {
             "capacity": 130,
-            "actual": 0,
-            "remaining": 130,
+            "actual": 84,
+            "remaining": 46,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -967,8 +967,8 @@
           ],
           "availability": {
             "capacity": 70,
-            "actual": 0,
-            "remaining": 70,
+            "actual": 42,
+            "remaining": 28,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1004,7 +1004,7 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Lab Safety Instruction, Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "( Course or Test: ARCH 230 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 334 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 335 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 403 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 404 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 417 Minimum Grade of D May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -1064,8 +1064,8 @@
           ],
           "availability": {
             "capacity": 120,
-            "actual": 0,
-            "remaining": 120,
+            "actual": 82,
+            "remaining": 38,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1101,7 +1101,7 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "( Course or Test: ARCH 230 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 334 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 335 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 403 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 404 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 417 Minimum Grade of D May not be taken concurrently. and Course or Test: ARCH 418 Minimum Grade of D May not be taken concurrently. ) or ( May not be taken concurrently. ) or ( May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -1137,9 +1137,9 @@
             }
           ],
           "availability": {
-            "capacity": 70,
-            "actual": 0,
-            "remaining": 70,
+            "capacity": 90,
+            "actual": 70,
+            "remaining": 20,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1190,13 +1190,48 @@
       "course_description": "Aesthetic expression as experience. Exercises in the study of form: proportion and rhythm, texture and color, mass and space. Exercises in visual perception and aesthetic judgment. Isolation and analysis; interdependence and integration of sensuous qualities. Aesthetic unity under restrictive conditions.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54811",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54811",
+          "credits": 3.0,
+          "schedule_type": "Lecture/Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 12:40 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Lecture/Lab",
+              "instructors": [
+                {
+                  "name": "Kristin Jones",
+                  "email": "kjones24@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 16,
+            "actual": 16,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        }
+      ]
     },
     {
       "course_code": "ARCH",
@@ -1241,11 +1276,11 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 15,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         }
       ]
@@ -1327,11 +1362,11 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 10,
+            "waitlist_remaining": 89
           }
         }
       ]
@@ -1379,11 +1414,11 @@
           ],
           "availability": {
             "capacity": 33,
-            "actual": 0,
-            "remaining": 33,
+            "actual": 33,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 6,
+            "waitlist_remaining": 93
           }
         }
       ]
@@ -1416,7 +1451,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture Must be enrolled in one of the following Classifications: Grad Certificate Graduate Doctoral Grad Post Bac Graduate Non Doctoral Graduate Non Degree Grad Visiting Non Degree Grad Exchange Third Year Undergraduate Fourth Year Undergraduate Fifth Year Undergraduate",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures Must be enrolled in one of the following Classifications: Grad Certificate Graduate Doctoral Grad Post Bac Graduate Non Doctoral Graduate Non Degree Grad Visiting Non Degree Grad Exchange Third Year Undergraduate Fourth Year Undergraduate Fifth Year Undergraduate",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -1448,11 +1483,11 @@
           ],
           "availability": {
             "capacity": 16,
-            "actual": 0,
-            "remaining": 16,
+            "actual": 15,
+            "remaining": 1,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 3,
+            "waitlist_remaining": 96
           }
         }
       ]
@@ -1519,17 +1554,23 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "TBA",
-              "days": "",
+              "time": "6:25 PM - 9:05 PM",
+              "days": "M",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Elaine Lynne Zmuda",
+                  "email": "ezmuda@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 45,
+            "remaining": 5,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1597,11 +1638,11 @@
           ],
           "availability": {
             "capacity": 14,
-            "actual": 0,
-            "remaining": 14,
+            "actual": 14,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 8,
+            "waitlist_remaining": 91
           }
         }
       ]
@@ -1666,11 +1707,11 @@
           ],
           "availability": {
             "capacity": 11,
-            "actual": 0,
-            "remaining": 11,
+            "actual": 11,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         },
         {
@@ -1700,8 +1741,8 @@
           ],
           "availability": {
             "capacity": 11,
-            "actual": 0,
-            "remaining": 11,
+            "actual": 9,
+            "remaining": 2,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2007,8 +2048,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 28,
+            "remaining": 2,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2059,8 +2100,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 11,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2130,7 +2171,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Undergraduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Undergraduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite Required",
       "general_requirements": "( Course or Test: ARCH 108 May not be taken concurrently. ) or ( Course or Test: ARCH 508 May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -2156,19 +2197,14 @@
                   "name": "Dillon Pranger",
                   "email": "dpranger@illinoistech.edu",
                   "primary": true
-                },
-                {
-                  "name": "Devin Lyle Lohman",
-                  "email": "dlohman@illinoistech.edu",
-                  "primary": false
                 }
               ]
             }
           ],
           "availability": {
-            "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "capacity": 4,
+            "actual": 3,
+            "remaining": 1,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2187,7 +2223,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Undergraduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Undergraduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite Required",
       "general_requirements": "( Course or Test: AAH 119 May not be taken concurrently. and Course or Test: AAH 120 May not be taken concurrently. ) or ( Course or Test: ARCH 501 May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -2219,11 +2255,11 @@
           ],
           "availability": {
             "capacity": 11,
-            "actual": 0,
-            "remaining": 11,
+            "actual": 10,
+            "remaining": 1,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         }
       ]
@@ -2239,7 +2275,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -2271,11 +2307,11 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 7,
+            "waitlist_remaining": 92
           }
         },
         {
@@ -2299,19 +2335,48 @@
                   "name": "Dillon Pranger",
                   "email": "dpranger@illinoistech.edu",
                   "primary": true
-                },
-                {
-                  "name": "Devin Lyle Lohman",
-                  "email": "dlohman@illinoistech.edu",
-                  "primary": false
                 }
               ]
             }
           ],
           "availability": {
-            "capacity": 5,
+            "capacity": 4,
+            "actual": 1,
+            "remaining": 3,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "04",
+          "section_name": "How to Build_Essentials II",
+          "crn": "54869",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54869",
+          "credits": 3.0,
+          "schedule_type": "Seminar",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 12:40 PM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Seminar",
+              "instructors": [
+                {
+                  "name": "Frank C Flury",
+                  "email": "flury@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 16,
             "actual": 0,
-            "remaining": 5,
+            "remaining": 16,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2330,7 +2395,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -2361,12 +2426,80 @@
             }
           ],
           "availability": {
-            "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "capacity": 14,
+            "actual": 14,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "03",
+          "section_name": "Film,Fab,Spatial Translation",
+          "crn": "54798",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54798",
+          "credits": 3.0,
+          "schedule_type": "Seminar",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 12:40 PM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Seminar",
+              "instructors": [
+                {
+                  "name": "Ziyan Zhang",
+                  "email": "dzhang75@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 16,
+            "actual": 16,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 13,
+            "waitlist_remaining": 86
+          }
+        },
+        {
+          "section": "05",
+          "section_name": "The Temporal Gaze",
+          "crn": "54807",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54807",
+          "credits": 3.0,
+          "schedule_type": "Seminar",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "1:50 PM - 4:30 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Seminar",
+              "instructors": [
+                {
+                  "name": "Leslie Johnson",
+                  "email": "johnsonl@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 12,
+            "actual": 12,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 4,
+            "waitlist_remaining": 95
           }
         },
         {
@@ -2396,11 +2529,11 @@
           ],
           "availability": {
             "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "actual": 12,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 8,
+            "waitlist_remaining": 91
           }
         }
       ]
@@ -2416,7 +2549,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite Required",
       "general_requirements": "( Course or Test: ARCH 215 May not be taken concurrently. and Course or Test: ARCH 230 May not be taken concurrently. and Course or Test: ARCH 334 May not be taken concurrently. and Course or Test: ARCH 335 May not be taken concurrently. and Course or Test: ARCH 403 May not be taken concurrently. and Course or Test: ARCH 404 May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -2434,7 +2567,7 @@
             {
               "type": "Class",
               "time": "1:50 PM - 4:30 PM",
-              "days": "R",
+              "days": "T",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -2447,12 +2580,12 @@
             }
           ],
           "availability": {
-            "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "capacity": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         },
         {
@@ -2482,8 +2615,8 @@
           ],
           "availability": {
             "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "actual": 4,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2500,13 +2633,48 @@
       "course_description": "Investigations into topics of current interest in Architecture, Landscape Architecture or Urbanism that do not fall under the other Topics courses. The specific topics will be announced by the instructors when the courses are scheduled. Students may also propose Independent Study of projects and problems. Students proposing the Independent Study option must have an Independent Study advisor and have approval of the Department.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "03",
+          "section_name": "MCHAP:Art of Exhibit/Interview",
+          "crn": "54799",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54799",
+          "credits": 3.0,
+          "schedule_type": "Seminar",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "5:00 PM - 7:40 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Seminar",
+              "instructors": [
+                {
+                  "name": "Dirk Spencer Denison",
+                  "email": "denison@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 16,
+            "actual": 14,
+            "remaining": 2,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        }
+      ]
     },
     {
       "course_code": "ARCH",
@@ -2585,8 +2753,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 43,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2622,7 +2790,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -2653,12 +2821,12 @@
             }
           ],
           "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "capacity": 30,
+            "actual": 30,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         },
         {
@@ -2673,7 +2841,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 PM - 5:50 PM",
+              "time": "1:50 PM - 4:30 PM",
               "days": "R",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -2688,8 +2856,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 4,
+            "remaining": 26,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2740,8 +2908,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 7,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2809,8 +2977,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 9,
+            "remaining": 6,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2864,7 +3032,7 @@
             {
               "type": "Class",
               "time": "1:50 PM - 4:30 PM",
-              "days": "R",
+              "days": "T",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -2878,11 +3046,11 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 6,
+            "waitlist_remaining": 93
           }
         },
         {
@@ -2912,8 +3080,8 @@
           ],
           "availability": {
             "capacity": 8,
-            "actual": 0,
-            "remaining": 8,
+            "actual": 2,
+            "remaining": 6,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2981,8 +3149,8 @@
           ],
           "availability": {
             "capacity": 70,
-            "actual": 0,
-            "remaining": 70,
+            "actual": 36,
+            "remaining": 34,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3035,7 +3203,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Programs: Master of Architecture Master of Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Programs: Master of Architecture Master of Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "Course or Test: ARCH 541 Minimum Grade of C May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -3067,8 +3235,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 9,
+            "remaining": 6,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3104,7 +3272,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Programs: Master of Architecture Master of Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Programs: Master of Architecture Master of Architecture Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "Course or Test: ARCH 543 Minimum Grade of C May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -3136,8 +3304,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 39,
+            "remaining": 11,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3173,7 +3341,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Lab Safety Instruction, Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Programs: Master of Architecture Master of Architecture May not be enrolled in one of the following Levels: Undergraduate Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Programs: Master of Architecture Master of Architecture May not be enrolled in one of the following Levels: Undergraduate Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "Course or Test: ARCH 545 Minimum Grade of C May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -3210,8 +3378,8 @@
           ],
           "availability": {
             "capacity": 75,
-            "actual": 0,
-            "remaining": 75,
+            "actual": 48,
+            "remaining": 27,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3454,8 +3622,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 20,
+            "remaining": 10,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3508,7 +3676,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite Required",
       "general_requirements": "Course or Test: ARCH 570 May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -3545,8 +3713,8 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 17,
+            "remaining": 9,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3582,7 +3750,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture",
+      "restrictions": "Must be enrolled in one of the following Colleges: College of Architecture College of Design Futures",
       "prerequisites": "Prerequisite required",
       "general_requirements": "Course or Test: ARCH 572 Minimum Grade of C May not be taken concurrently.",
       "mutual_exclusions": "",
@@ -3619,8 +3787,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 9,
+            "remaining": 6,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3671,8 +3839,8 @@
           ],
           "availability": {
             "capacity": 7,
-            "actual": 0,
-            "remaining": 7,
+            "actual": 1,
+            "remaining": 6,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3705,8 +3873,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3791,8 +3959,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4320,8 +4488,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 2,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4388,8 +4556,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4626,8 +4794,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 2,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

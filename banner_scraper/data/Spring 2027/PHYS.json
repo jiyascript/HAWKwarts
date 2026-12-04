@@ -78,13 +78,48 @@
       "course_description": "A descriptive survey of observational astronomy, the solar system, stellar evolution, pulsars, black holes, galaxies, quasars, the origin and fate of the universe.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54855",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54855",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Bhoopesh Mishra",
+                  "email": "bmishra3@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 25,
+            "actual": 0,
+            "remaining": 25,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "PHYS",
@@ -123,8 +158,8 @@
           ],
           "availability": {
             "capacity": 125,
-            "actual": 0,
-            "remaining": 125,
+            "actual": 92,
+            "remaining": 33,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -157,8 +192,8 @@
           ],
           "availability": {
             "capacity": 125,
-            "actual": 0,
-            "remaining": 125,
+            "actual": 69,
+            "remaining": 56,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -193,8 +228,8 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 26,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -229,8 +264,8 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 26,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -249,7 +284,7 @@
             {
               "type": "Lab",
               "time": "5:00 PM - 6:15 PM",
-              "days": "TR",
+              "days": "T",
               "location": "TBA",
               "schedule_type": "Recitation/Discussion",
               "instructors": []
@@ -257,7 +292,7 @@
             {
               "type": "Class",
               "time": "6:25 PM - 7:40 PM",
-              "days": "TR",
+              "days": "T",
               "location": "Robert A. Pritzker Science Ctr 265B",
               "schedule_type": "Lab",
               "instructors": []
@@ -265,8 +300,8 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 8,
+            "remaining": 18,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -274,6 +309,126 @@
         },
         {
           "section": "L04",
+          "section_name": "",
+          "crn": "54816",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54816",
+          "credits": 4.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Lab",
+              "time": "3:15 PM - 4:30 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Recitation/Discussion",
+              "instructors": []
+            },
+            {
+              "type": "Lab",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "T",
+              "location": "Robert A. Pritzker Science Ctr 265B",
+              "schedule_type": "Lab",
+              "instructors": []
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 24,
+            "remaining": 2,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "L05",
+          "section_name": "",
+          "crn": "54780",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54780",
+          "credits": 4.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Lab",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "R",
+              "location": "TBA",
+              "schedule_type": "Recitation/Discussion",
+              "instructors": []
+            },
+            {
+              "type": "Lab",
+              "time": "6:25 PM - 7:40 PM",
+              "days": "R",
+              "location": "Robert A. Pritzker Science Ctr 265B",
+              "schedule_type": "Lecture/Lab",
+              "instructors": []
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 8,
+            "remaining": 18,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "L06",
+          "section_name": "",
+          "crn": "20193",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=20193",
+          "credits": 0.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "This course is linked to a Lecture section. You must register for the Lecture (PHYS 123-02) and one of the Laboratory sections (L03, L04). Select both CRN’s for the Lecture and Laboratory to complete registration.",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "3:15 PM - 4:30 PM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Recitation/Discussion",
+              "instructors": [
+                {
+                  "name": "Greggory Todd Springer",
+                  "email": "gspringer@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Class",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "M",
+              "location": "Robert A. Pritzker Science Ctr 265B",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Greggory Todd Springer",
+                  "email": "gspringer@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 25,
+            "remaining": 1,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "L07",
           "section_name": "",
           "crn": "20194",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=20194",
@@ -313,18 +468,18 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 6,
+            "remaining": 20,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
           }
         },
         {
-          "section": "L05",
+          "section": "L08",
           "section_name": "",
-          "crn": "54780",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54780",
+          "crn": "54817",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54817",
           "credits": 4.0,
           "schedule_type": "Lab",
           "campus": "Mies Campus",
@@ -332,44 +487,8 @@
           "meetings": [
             {
               "type": "Lab",
-              "time": "5:00 PM - 6:15 PM",
-              "days": "MW",
-              "location": "TBA",
-              "schedule_type": "Recitation/Discussion",
-              "instructors": []
-            },
-            {
-              "type": "Lab",
-              "time": "6:25 PM - 7:40 PM",
-              "days": "MW",
-              "location": "Robert A. Pritzker Science Ctr 265B",
-              "schedule_type": "Lecture/Lab",
-              "instructors": []
-            }
-          ],
-          "availability": {
-            "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        },
-        {
-          "section": "L06",
-          "section_name": "",
-          "crn": "20193",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=20193",
-          "credits": 0.0,
-          "schedule_type": "Lab",
-          "campus": "Mies Campus",
-          "notes": "This course is linked to a Lecture section. You must register for the Lecture (PHYS 123-02) and one of the Laboratory sections (L03, L04). Select both CRN’s for the Lecture and Laboratory to complete registration.",
-          "meetings": [
-            {
-              "type": "Class",
               "time": "3:15 PM - 4:30 PM",
-              "days": "MW",
+              "days": "W",
               "location": "TBA",
               "schedule_type": "Recitation/Discussion",
               "instructors": [
@@ -381,9 +500,9 @@
               ]
             },
             {
-              "type": "Class",
+              "type": "Lab",
               "time": "5:00 PM - 6:15 PM",
-              "days": "MW",
+              "days": "W",
               "location": "Robert A. Pritzker Science Ctr 265B",
               "schedule_type": "Lab",
               "instructors": [
@@ -397,42 +516,144 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
-            "waitlist_capacity": 99,
+            "actual": 17,
+            "remaining": 9,
+            "waitlist_capacity": 0,
             "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_remaining": 0
           }
         },
         {
-          "section": "R03",
+          "section": "L09",
           "section_name": "",
-          "crn": "54778",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54778",
-          "credits": 0.0,
-          "schedule_type": "Recitation/Discussion",
+          "crn": "54818",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54818",
+          "credits": 4.0,
+          "schedule_type": "Lab",
           "campus": "Mies Campus",
           "notes": "",
           "meetings": [
             {
-              "type": "Class",
+              "type": "Lab",
               "time": "5:00 PM - 6:15 PM",
-              "days": "TR",
+              "days": "M",
               "location": "TBA",
               "schedule_type": "Recitation/Discussion",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Greggory Todd Springer",
+                  "email": "gspringer@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Lab",
+              "time": "6:25 PM - 7:40 PM",
+              "days": "M",
+              "location": "Robert A. Pritzker Science Ctr 265B",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Greggory Todd Springer",
+                  "email": "gspringer@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 1,
+            "remaining": 25,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "L10",
+          "section_name": "",
+          "crn": "54819",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54819",
+          "credits": 4.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Lab",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "F",
+              "location": "TBA",
+              "schedule_type": "Recitation/Discussion",
+              "instructors": [
+                {
+                  "name": "Greggory Todd Springer",
+                  "email": "gspringer@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Lab",
+              "time": "11:25 AM - 12:40 PM",
+              "days": "F",
+              "location": "Robert A. Pritzker Science Ctr 265B",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Greggory Todd Springer",
+                  "email": "gspringer@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 20,
+            "remaining": 6,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
           }
         }
       ]
+    },
+    {
+      "course_code": "PHYS",
+      "course_num": "124",
+      "course_combined": "PHYS 124",
+      "title": "General Physics I: Mechanics (Lecture only)",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=PHYS&crse_numb_in=124",
+      "course_description": "Vectors and motion in one, two and three dimensions. Newton's Laws. Particle dynamics, work and energy. Conservation laws and collisions. Rotational kinematics and dynamics, angular momentum and equilibrium of rigid bodies. Gravitation. Oscillations.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": []
+    },
+    {
+      "course_code": "PHYS",
+      "course_num": "125",
+      "course_combined": "PHYS 125",
+      "title": "General Physics I: Mechanics (Lab only)",
+      "catalog_entry_url": "https://ssb.iit.edu/bnrprd/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=PHYS&crse_numb_in=125",
+      "course_description": "General Physics I laboratory. The laboratory portion of PHYS 123.",
+      "learning_objectives": "",
+      "catalog_syllabus_url": "",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
+      "prerequisites": "",
+      "general_requirements": "",
+      "mutual_exclusions": "",
+      "sections": []
     },
     {
       "course_code": "PHYS",
@@ -477,8 +698,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 14,
+            "remaining": 16,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -563,8 +784,56 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 8,
+            "remaining": 22,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "L01",
+          "section_name": "",
+          "crn": "54820",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54820",
+          "credits": 3.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Recitation",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Andrew Jay Howard",
+                  "email": "howard@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Lab",
+              "time": "6:25 PM - 7:40 PM",
+              "days": "M",
+              "location": "Robert A. Pritzker Science Ctr 265A",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Andrew Jay Howard",
+                  "email": "howard@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 8,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -615,8 +884,8 @@
           ],
           "availability": {
             "capacity": 125,
-            "actual": 0,
-            "remaining": 125,
+            "actual": 106,
+            "remaining": 19,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -634,7 +903,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "8:35 AM - 9:50 AM",
+              "time": "5:00 PM - 6:15 PM",
               "days": "T",
               "location": "TBA",
               "schedule_type": "Recitation/Discussion",
@@ -648,9 +917,9 @@
             },
             {
               "type": "Class",
-              "time": "10:00 AM - 11:15 AM",
+              "time": "6:25 PM - 7:40 PM",
               "days": "T",
-              "location": "TBA",
+              "location": "Robert A. Pritzker Science Ctr 265A-B",
               "schedule_type": "Lab",
               "instructors": [
                 {
@@ -663,8 +932,8 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 22,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -682,8 +951,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "8:35 AM - 9:50 AM",
-              "days": "R",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "W",
               "location": "TBA",
               "schedule_type": "Recitation/Discussion",
               "instructors": [
@@ -696,9 +965,9 @@
             },
             {
               "type": "Class",
-              "time": "10:00 AM - 11:15 AM",
-              "days": "R",
-              "location": "TBA",
+              "time": "6:25 PM - 7:40 PM",
+              "days": "W",
+              "location": "Robert A. Pritzker Science Ctr 265A",
               "schedule_type": "Lab",
               "instructors": [
                 {
@@ -711,11 +980,155 @@
           ],
           "availability": {
             "capacity": 26,
-            "actual": 0,
-            "remaining": 26,
+            "actual": 21,
+            "remaining": 5,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "L03",
+          "section_name": "",
+          "crn": "54821",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54821",
+          "credits": 4.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Lab",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "R",
+              "location": "TBA",
+              "schedule_type": "Recitation/Discussion",
+              "instructors": [
+                {
+                  "name": "Goni Halevi",
+                  "email": "ghalevi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Lab",
+              "time": "6:25 PM - 7:40 PM",
+              "days": "R",
+              "location": "Robert A. Pritzker Science Ctr 265A",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Goni Halevi",
+                  "email": "ghalevi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 11,
+            "remaining": 15,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "L04",
+          "section_name": "",
+          "crn": "54822",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54822",
+          "credits": 4.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Lab",
+              "time": "3:15 PM - 4:30 PM",
+              "days": "T",
+              "location": "TBA",
+              "schedule_type": "Recitation/Discussion",
+              "instructors": [
+                {
+                  "name": "Goni Halevi",
+                  "email": "ghalevi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Lab",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "T",
+              "location": "Robert A. Pritzker Science Ctr 265A",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Goni Halevi",
+                  "email": "ghalevi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 26,
+            "remaining": 0,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "L05",
+          "section_name": "",
+          "crn": "54823",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54823",
+          "credits": 4.0,
+          "schedule_type": "Lab",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Lab",
+              "time": "3:15 PM - 4:30 PM",
+              "days": "W",
+              "location": "TBA",
+              "schedule_type": "Recitation/Discussion",
+              "instructors": [
+                {
+                  "name": "Goni Halevi",
+                  "email": "ghalevi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Lab",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "W",
+              "location": "Robert A. Pritzker Science Ctr 265A",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Goni Halevi",
+                  "email": "ghalevi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 26,
+            "actual": 26,
+            "remaining": 0,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -828,8 +1241,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 7,
+            "remaining": 11,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -931,8 +1344,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 5,
+            "remaining": 20,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1033,9 +1446,9 @@
             }
           ],
           "availability": {
-            "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
+            "capacity": 32,
+            "actual": 32,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1072,9 +1485,23 @@
             {
               "type": "Class",
               "time": "1:50 PM - 3:05 PM",
-              "days": "MW",
+              "days": "M",
               "location": "TBA",
-              "schedule_type": "Lecture/Lab",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Emily Leiner",
+                  "email": "eleiner@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Class",
+              "time": "5:00 PM - 7:40 PM",
+              "days": "T",
+              "location": "Robert A. Pritzker Science Ctr 120",
+              "schedule_type": "Lab",
               "instructors": [
                 {
                   "name": "Emily Leiner",
@@ -1086,8 +1513,56 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 7,
+            "remaining": 23,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "",
+          "crn": "54801",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54801",
+          "credits": 4.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "1:50 PM - 3:05 PM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Emily Leiner",
+                  "email": "eleiner@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            },
+            {
+              "type": "Class",
+              "time": "5:00 PM - 7:40 PM",
+              "days": "T",
+              "location": "Robert A. Pritzker Science Ctr 120",
+              "schedule_type": "Lab",
+              "instructors": [
+                {
+                  "name": "Emily Leiner",
+                  "email": "eleiner@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1138,8 +1613,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 9,
+            "remaining": 21,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1224,8 +1699,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 6,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1276,8 +1751,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 5,
+            "remaining": 5,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1310,8 +1785,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1396,8 +1871,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 12,
+            "remaining": 13,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1598,8 +2073,8 @@
           ],
           "availability": {
             "capacity": 18,
-            "actual": 0,
-            "remaining": 18,
+            "actual": 6,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1718,8 +2193,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 4,
+            "remaining": 21,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2212,8 +2687,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2281,8 +2756,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2418,8 +2893,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 3,
+            "remaining": 27,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2470,8 +2945,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 2,
+            "remaining": 23,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2522,8 +2997,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 13,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2574,8 +3049,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2688,8 +3163,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 11,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2810,7 +3285,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 PM - 3:05 PM",
+              "time": "11:25 AM - 12:40 PM",
               "days": "TR",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -2825,8 +3300,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 3,
+            "remaining": 22,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2894,8 +3369,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2946,8 +3421,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 7,
+            "remaining": 23,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3066,8 +3541,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 2,
+            "remaining": 23,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3129,8 +3604,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3301,8 +3776,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 1,
+            "remaining": 24,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3319,13 +3794,33 @@
       "course_description": "This course studies the requirements of agencies that regulate radiation hazards, their basis in law and the underlying US and international standards. An array of overlapping requirements will be examined. The effect regulatory agencies have upon the future of organizations and the consequences of noncompliance are explored.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
-      "restrictions": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Risepoint B term, Standard Tuition Rate",
+      "restrictions": "Must be assigned one of the following Student Attributes: Risepoint Student",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54303",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54303",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [],
+          "availability": {
+            "capacity": 25,
+            "actual": 1,
+            "remaining": 24,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "PHYS",
@@ -3387,8 +3882,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 6,
+            "remaining": 4,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3439,8 +3934,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 7,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3485,8 +3980,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 6,
+            "remaining": 19,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3605,8 +4100,8 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 1,
+            "remaining": 24,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4713,8 +5208,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 4,
+            "remaining": 6,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4924,8 +5419,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 7,
+            "remaining": 23,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -5044,8 +5539,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

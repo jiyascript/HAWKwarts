@@ -61,11 +61,11 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 11,
+            "remaining": 4,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         }
       ]
@@ -113,8 +113,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 8,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -165,8 +165,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 1,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -269,8 +269,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 1,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -339,48 +339,13 @@
       "course_description": "An exploration of user research, inclusive design principles, and ethical considerations to develop rigorous, human-centered design decisions.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate",
-      "attributes": "ID Tuition Rate",
-      "restrictions": "May not be enrolled in one of the following Colleges: Institute of Design",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54711",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54711",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "3:15 PM - 4:30 PM",
-              "days": "TR",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Maura Aileen Shea",
-                  "email": "mshea@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        }
-      ]
+      "sections": []
     }
   ]
 }

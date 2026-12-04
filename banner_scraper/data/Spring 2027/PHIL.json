@@ -98,8 +98,8 @@
       "levels": "Undergraduate",
       "attributes": "Communications Requirement, Humanities Requirement, Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "Prerequisite Required",
-      "general_requirements": "( Course or Test: HUM 200 to 299 May be taken concurrently. )",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
       "sections": [
         {
@@ -129,11 +129,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 6,
+            "waitlist_remaining": 93
           }
         }
       ]
@@ -198,11 +198,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 4,
+            "waitlist_remaining": 95
           }
         }
       ]
@@ -225,7 +225,7 @@
       "sections": [
         {
           "section": "01",
-          "section_name": "",
+          "section_name": "Philosophy & Ethics of Design",
           "crn": "54696",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54696",
           "credits": 3.0,
@@ -235,20 +235,26 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 AM - 3:05 AM",
+              "time": "1:50 PM - 3:05 PM",
               "days": "TR",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Sydney Harvey",
+                  "email": "sharvey5@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         }
       ]
@@ -347,11 +353,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 6,
+            "waitlist_remaining": 93
           }
         }
       ]
@@ -416,13 +422,48 @@
       "course_description": "Supervised individual research for advanced students. **Instructor permission required.**",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Undergraduate",
+      "attributes": "Humanities Requirement, Eligible Pass/Fail Course, Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "",
-      "general_requirements": "",
+      "prerequisites": "Prerequisite required",
+      "general_requirements": "( Course or Test: HUM 100 Minimum Grade of D May not be taken concurrently. ) or ( Course or Test: HUM 102 Minimum Grade of D May not be taken concurrently. ) or ( Course or Test: HUM 104 Minimum Grade of D May not be taken concurrently. ) or ( Course or Test: HUM 106 May not be taken concurrently. ) or ( Course or Test: HUM 108 May not be taken concurrently. ) or ( Course or Test: HUM 180 May not be taken concurrently. ) or ( Course or Test: HUM 200 to 299 Minimum Grade of D May not be taken concurrently. )",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "01",
+          "section_name": "",
+          "crn": "54878",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54878",
+          "credits": 3.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Kathryn R. Petrozzo",
+                  "email": "kpetrozzo@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 1,
+            "actual": 0,
+            "remaining": 1,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "PHIL",

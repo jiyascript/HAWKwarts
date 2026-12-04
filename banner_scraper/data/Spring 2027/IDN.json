@@ -163,8 +163,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 1,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -249,8 +249,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 7,
+            "remaining": 13,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -301,48 +301,13 @@
       "course_description": "This course is a survey of the research methods commonly used in design research and gives an overview of distinctions between primary and secondary research, quantitative and qualitative research, and online and in-person research in order to prepare students for research-intensive projects.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate",
-      "attributes": "Communications Requirement, Humanities Requirement, ID Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: Institute of Design Must be enrolled in one of the following Departments: Institute of Design",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "29773",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=29773",
-          "credits": 3.0,
-          "schedule_type": "Studio",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "1:50 PM - 4:30 PM",
-              "days": "W",
-              "location": "TBA",
-              "schedule_type": "Studio",
-              "instructors": [
-                {
-                  "name": "Maura Aileen Shea",
-                  "email": "mshea@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
-            "waitlist_capacity": 30,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 30
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "IDN",
@@ -630,8 +595,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 4,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -665,48 +630,13 @@
       "course_description": "This course will introduce how concepts from the field of behavioral economics can be thought of as another kind of \"human factor\" and ways in which they can help inform the process of design thinking.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate",
-      "attributes": "ID Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Colleges: Institute of Design Must be enrolled in one of the following Departments: Institute of Design",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "26445",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=26445",
-          "credits": 1.5,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
-              "days": "W",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Ruth K Schmidt",
-                  "email": "rschmid8@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
-            "waitlist_capacity": 20,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 20
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "IDN",
@@ -814,15 +744,15 @@
           "section_name": "",
           "crn": "28446",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=28446",
-          "credits": 1.5,
+          "credits": 3.0,
           "schedule_type": "Lecture",
           "campus": "Mies Campus",
           "notes": "",
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
-              "days": "M",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -835,9 +765,9 @@
             }
           ],
           "availability": {
-            "capacity": 12,
-            "actual": 0,
-            "remaining": 12,
+            "capacity": 20,
+            "actual": 5,
+            "remaining": 15,
             "waitlist_capacity": 20,
             "waitlist_actual": 0,
             "waitlist_remaining": 20
@@ -1041,8 +971,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1109,8 +1039,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1143,8 +1073,8 @@
           ],
           "availability": {
             "capacity": 6,
-            "actual": 0,
-            "remaining": 6,
+            "actual": 1,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

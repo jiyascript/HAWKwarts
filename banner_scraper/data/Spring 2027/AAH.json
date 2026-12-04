@@ -30,8 +30,8 @@
       "levels": "Undergraduate",
       "attributes": "Communications Requirement, Humanities Requirement, Eligible Pass/Fail Course, Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "Prerequisite or test required",
-      "general_requirements": "A0W 8 to 12 May not be taken concurrently. and S08 9 to 12 May not be taken concurrently. and S11 600 to 800 May not be taken concurrently. and S14 32 to 40 May not be taken concurrently. and SWR 7 to 12 May not be taken concurrently. and S07 599 to 800 May not be taken concurrently. and ICOM 102 to 106 May not be taken concurrently. and AWR 7 to 12 May not be taken concurrently. and Course or Test: HUM 100 May not be taken concurrently. or Course or Test: HUM 102 May not be taken concurrently. or Course or Test: HUM 104 May not be taken concurrently. or Course or Test: HUM 106 May not be taken concurrently. or Course or Test: HUM 108 May not be taken concurrently. or Course or Test: HUM 180 May not be taken concurrently. or Course or Test: HUM 200 to 299 May not be taken concurrently. or Course or Test: COM 101 May not be taken concurrently. or Course or Test: COM 111 May not be taken concurrently.",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
       "sections": [
         {
@@ -61,8 +61,8 @@
           ],
           "availability": {
             "capacity": 125,
-            "actual": 0,
-            "remaining": 125,
+            "actual": 111,
+            "remaining": 14,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -130,8 +130,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -164,11 +164,11 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 1,
+            "waitlist_remaining": 98
           }
         },
         {
@@ -198,11 +198,11 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 3,
+            "waitlist_remaining": 96
           }
         },
         {
@@ -214,14 +214,29 @@
           "schedule_type": "Lecture",
           "campus": "Mies Campus",
           "notes": "",
-          "meetings": [],
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "6:25 PM - 9:05 PM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Elaine Lynne Zmuda",
+                  "email": "ezmuda@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_actual": 4,
+            "waitlist_remaining": 95
           }
         },
         {
@@ -251,8 +266,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 18,
+            "remaining": 12,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99

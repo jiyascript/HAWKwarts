@@ -35,7 +35,7 @@
       "mutual_exclusions": "",
       "sections": [
         {
-          "section": "02",
+          "section": "01",
           "section_name": "",
           "crn": "52913",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=52913",
@@ -46,17 +46,23 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "TBA",
-              "days": "",
+              "time": "6:25 PM - 9:05 PM",
+              "days": "M",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Robert F. Anderson",
+                  "email": "anderson@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 15,
+            "remaining": 15,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -124,8 +130,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 2,
+            "remaining": 13,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -227,8 +233,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 2,
+            "remaining": 13,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

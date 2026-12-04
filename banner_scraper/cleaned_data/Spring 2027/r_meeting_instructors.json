@@ -20,6 +20,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54784:1",
+    "professor_id": "ezmuda@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54184:1",
     "professor_id": "mbailey7@illinoistech.edu",
     "is_primary": true
@@ -31,7 +36,7 @@
   },
   {
     "meeting_id": "Spring 2027:53712:1",
-    "professor_id": "jmccarthy1@illinoistech.edu",
+    "professor_id": "llageson@illinoistech.edu",
     "is_primary": false
   },
   {
@@ -46,7 +51,7 @@
   },
   {
     "meeting_id": "Spring 2027:53712:1",
-    "professor_id": "ataylan@illinoistech.edu",
+    "professor_id": "ltekneyan@illinoistech.edu",
     "is_primary": false
   },
   {
@@ -210,6 +215,11 @@
     "is_primary": false
   },
   {
+    "meeting_id": "Spring 2027:54811:1",
+    "professor_id": "kjones24@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54572:1",
     "professor_id": "peluso@illinoistech.edu",
     "is_primary": true
@@ -227,6 +237,11 @@
   {
     "meeting_id": "Spring 2027:54573:1",
     "professor_id": "wetzel@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:27745:1",
+    "professor_id": "ezmuda@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -260,11 +275,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54265:1",
-    "professor_id": "dlohman@illinoistech.edu",
-    "is_primary": false
-  },
-  {
     "meeting_id": "Spring 2027:54757:1",
     "professor_id": "ataylan@illinoistech.edu",
     "is_primary": true
@@ -280,13 +290,23 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54266:1",
-    "professor_id": "dlohman@illinoistech.edu",
-    "is_primary": false
+    "meeting_id": "Spring 2027:54869:1",
+    "professor_id": "flury@illinoistech.edu",
+    "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54734:1",
     "professor_id": "miller@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54798:1",
+    "professor_id": "dzhang75@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54807:1",
+    "professor_id": "johnsonl@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -302,6 +322,11 @@
   {
     "meeting_id": "Spring 2027:53137:1",
     "professor_id": "pendres@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54799:1",
+    "professor_id": "denison@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -700,6 +725,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:20624:1",
+    "professor_id": "msmith84@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:20626:1",
     "professor_id": "howard@illinoistech.edu",
     "is_primary": true
@@ -727,6 +757,11 @@
   {
     "meeting_id": "Spring 2027:28313:1",
     "professor_id": "yutilin@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:20644:1",
+    "professor_id": "wma6@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -792,6 +827,11 @@
   {
     "meeting_id": "Spring 2027:23411:1",
     "professor_id": "msmith84@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:23078:1",
+    "professor_id": "wma6@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -1065,6 +1105,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54856:1",
+    "professor_id": "tbanerjee1@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:20572:1",
     "professor_id": "hamilton@illinoistech.edu",
     "is_primary": true
@@ -1150,6 +1195,26 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:53932:1",
+    "professor_id": "hezenwa@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:53924:1",
+    "professor_id": "hezenwa@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:53925:1",
+    "professor_id": "hezenwa@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54329:1",
+    "professor_id": "hezenwa@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:51566:1",
     "professor_id": "hamilton@illinoistech.edu",
     "is_primary": true
@@ -1157,6 +1222,11 @@
   {
     "meeting_id": "Spring 2027:21225:1",
     "professor_id": "twombly@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54838:1",
+    "professor_id": "hezenwa@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -1512,6 +1582,11 @@
   {
     "meeting_id": "Spring 2027:27654:1",
     "professor_id": "mdesch@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54837:1",
+    "professor_id": "mmodares@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -2110,11 +2185,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:50104:1",
-    "professor_id": "sbanerjee2@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:54547:1",
     "professor_id": "cosuna@illinoistech.edu",
     "is_primary": true
@@ -2132,11 +2202,6 @@
   {
     "meeting_id": "Spring 2027:54550:1",
     "professor_id": "cosuna@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54120:1",
-    "professor_id": "sbanerjee2@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -2455,6 +2520,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54844:1",
+    "professor_id": "mjorgens@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54624:1",
     "professor_id": "aroback@illinoistech.edu",
     "is_primary": true
@@ -2467,6 +2537,21 @@
   {
     "meeting_id": "Spring 2027:54393:1",
     "professor_id": "rphelps2@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:50965:1",
+    "professor_id": "bcasari1@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54826:1",
+    "professor_id": "jmaciuke@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54354:1",
+    "professor_id": "jmaciuke@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -2562,6 +2647,16 @@
   {
     "meeting_id": "Spring 2027:54135:1",
     "professor_id": "xwang122@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54857:1",
+    "professor_id": "schatterjee6@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54859:1",
+    "professor_id": "schatterjee6@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -2905,6 +3000,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54321:1",
+    "professor_id": "segre@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:24791:1",
     "professor_id": "saelee@illinoistech.edu",
     "is_primary": true
@@ -2987,6 +3087,11 @@
   {
     "meeting_id": "Spring 2027:53547:1",
     "professor_id": "mmiller30@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54825:1",
+    "professor_id": "yelmehdwi@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -3095,6 +3200,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54867:1",
+    "professor_id": "uvora@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54585:1",
     "professor_id": "iraicu@illinoistech.edu",
     "is_primary": true
@@ -3157,6 +3267,16 @@
   {
     "meeting_id": "Spring 2027:50237:1",
     "professor_id": "mbilgic@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54865:1",
+    "professor_id": "schatterjee6@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54868:1",
+    "professor_id": "uvora@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -3685,6 +3805,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54866:1",
+    "professor_id": "uvora@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:50969:1",
     "professor_id": "yzheng66@illinoistech.edu",
     "is_primary": true
@@ -3706,11 +3831,6 @@
   },
   {
     "meeting_id": "Spring 2027:20803:1",
-    "professor_id": "shanechi@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:21730:1",
     "professor_id": "shanechi@illinoistech.edu",
     "is_primary": true
   },
@@ -3797,6 +3917,16 @@
   {
     "meeting_id": "Spring 2027:27682:1",
     "professor_id": "fshang2@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54805:1",
+    "professor_id": "ms@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:20828:1",
+    "professor_id": "ms@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -3975,17 +4105,17 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:53172:1",
+    "professor_id": "borkar@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:50471:1",
     "professor_id": "fshang2@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:50477:1",
-    "professor_id": "fshang2@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:50485:1",
     "professor_id": "fshang2@illinoistech.edu",
     "is_primary": true
   },
@@ -4315,6 +4445,16 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54851:1",
+    "professor_id": "pmody3@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54852:1",
+    "professor_id": "pmody3@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:20593:1",
     "professor_id": "arogers15@illinoistech.edu",
     "is_primary": true
@@ -4357,6 +4497,11 @@
   {
     "meeting_id": "Spring 2027:52598:1",
     "professor_id": "twombly@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:52913:1",
+    "professor_id": "anderson@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -4456,6 +4601,16 @@
   },
   {
     "meeting_id": "Spring 2027:29146:1",
+    "professor_id": "bburton@illinoistech.edu",
+    "is_primary": false
+  },
+  {
+    "meeting_id": "Spring 2027:54802:1",
+    "professor_id": "kroehl@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54802:1",
     "professor_id": "bburton@illinoistech.edu",
     "is_primary": false
   },
@@ -4675,7 +4830,12 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54626:1",
+    "meeting_id": "Spring 2027:54881:1",
+    "professor_id": "levans6@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54803:1",
     "professor_id": "ckocurek@illinoistech.edu",
     "is_primary": true
   },
@@ -4735,6 +4895,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:52926:1",
+    "professor_id": "greenk@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54627:1",
     "professor_id": "hhanifah@hawk.illinoistech.edu",
     "is_primary": true
@@ -4772,6 +4937,11 @@
   {
     "meeting_id": "Spring 2027:54680:1",
     "professor_id": "carlos@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54845:1",
+    "professor_id": "mjorgens@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -4830,11 +5000,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54711:1",
-    "professor_id": "mshea@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:54714:1",
     "professor_id": "dchichester@illinoistech.edu",
     "is_primary": true
@@ -4842,11 +5007,6 @@
   {
     "meeting_id": "Spring 2027:52759:1",
     "professor_id": "rschmid8@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:29773:1",
-    "professor_id": "mshea@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -4858,11 +5018,6 @@
     "meeting_id": "Spring 2027:54712:1",
     "professor_id": "mbotos@illinoistech.edu",
     "is_primary": false
-  },
-  {
-    "meeting_id": "Spring 2027:26445:1",
-    "professor_id": "rschmid8@illinoistech.edu",
-    "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:28446:1",
@@ -4907,6 +5062,21 @@
   {
     "meeting_id": "Spring 2027:54260:1",
     "professor_id": "ckocurek@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54262:1",
+    "professor_id": "mmiller30@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54263:1",
+    "professor_id": "mshea@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:53029:1",
+    "professor_id": "carlos@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -5260,8 +5430,13 @@
     "is_primary": false
   },
   {
-    "meeting_id": "Spring 2027:54367:1",
-    "professor_id": "alexis@illinoistech.edu",
+    "meeting_id": "Spring 2027:54830:1",
+    "professor_id": "eginger@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54831:1",
+    "professor_id": "eginger@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -5276,18 +5451,23 @@
   },
   {
     "meeting_id": "Spring 2027:52234:1",
-    "professor_id": "amitche8@illinoistech.edu",
+    "professor_id": "ecorradi@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:52234:1",
-    "professor_id": "ecorradi@illinoistech.edu",
+    "professor_id": "amitche8@illinoistech.edu",
     "is_primary": false
   },
   {
     "meeting_id": "Spring 2027:52341:1",
     "professor_id": "menhart@illinoistech.edu",
     "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:52341:1",
+    "professor_id": "abhushan@illinoistech.edu",
+    "is_primary": false
   },
   {
     "meeting_id": "Spring 2027:52237:1",
@@ -5310,8 +5490,48 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54191:1",
-    "professor_id": "ymao17@illinoistech.edu",
+    "meeting_id": "Spring 2027:54813:1",
+    "professor_id": "dzikjac@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54814:1",
+    "professor_id": "psafyer@hawk.illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54840:1",
+    "professor_id": "hood@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54806:1",
+    "professor_id": "dpranger@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54808:1",
+    "professor_id": "jjohnson67@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54808:1",
+    "professor_id": "asus@illinoistech.edu",
+    "is_primary": false
+  },
+  {
+    "meeting_id": "Spring 2027:54812:1",
+    "professor_id": "skim184@iit.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54815:1",
+    "professor_id": "jmcquality@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54824:1",
+    "professor_id": "mmiller30@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -5377,6 +5597,11 @@
   {
     "meeting_id": "Spring 2027:54461:1",
     "professor_id": "yzheng66@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54842:1",
+    "professor_id": "hood@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -5585,6 +5810,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54839:1",
+    "professor_id": "bbailey4@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:53207:1",
     "professor_id": "rkrish20@illinoistech.edu",
     "is_primary": true
@@ -5592,16 +5822,6 @@
   {
     "meeting_id": "Spring 2027:53208:1",
     "professor_id": "rkrish20@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54653:1",
-    "professor_id": "apope4@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54638:1",
-    "professor_id": "apope4@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -5622,16 +5842,6 @@
   {
     "meeting_id": "Spring 2027:26666:1",
     "professor_id": "gopal@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54640:1",
-    "professor_id": "apope4@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54641:1",
-    "professor_id": "apope4@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -5686,6 +5896,11 @@
   },
   {
     "meeting_id": "Spring 2027:51215:1",
+    "professor_id": "nsultana1@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54809:1",
     "professor_id": "nsultana1@illinoistech.edu",
     "is_primary": true
   },
@@ -6130,8 +6345,8 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:51028:1",
-    "professor_id": "tomal@illinoistech.edu",
+    "meeting_id": "Spring 2027:50657:1",
+    "professor_id": "rpatel37@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6145,6 +6360,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54841:1",
+    "professor_id": "hood@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:27301:1",
     "professor_id": "lmchughi@illinoistech.edu",
     "is_primary": true
@@ -6152,6 +6372,11 @@
   {
     "meeting_id": "Spring 2027:52289:1",
     "professor_id": "srubinow@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54804:1",
+    "professor_id": "yelmehdwi@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6172,6 +6397,16 @@
   {
     "meeting_id": "Spring 2027:54084:1",
     "professor_id": "hajek@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54850:1",
+    "professor_id": "hajek@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:21947:1",
+    "professor_id": "ezmuda@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6261,7 +6496,7 @@
   },
   {
     "meeting_id": "Spring 2027:53518:1",
-    "professor_id": "name:law faculty tba",
+    "professor_id": "ksoutham@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6360,6 +6595,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54762:1",
+    "professor_id": "mnagel1@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:51670:1",
     "professor_id": "edearmond@illinoistech.edu",
     "is_primary": true
@@ -6441,12 +6681,22 @@
   },
   {
     "meeting_id": "Spring 2027:51676:1",
-    "professor_id": "kbjorklund@illinoistech.edu",
+    "professor_id": "ckeller@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:51676:2",
+    "professor_id": "ckeller@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:51665:1",
     "professor_id": "jgoodman3@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:51667:1",
+    "professor_id": "lferguson3@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6482,6 +6732,11 @@
   {
     "meeting_id": "Spring 2027:51709:1",
     "professor_id": "rdonelson1@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54796:1",
+    "professor_id": "agupta99@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6535,11 +6790,6 @@
     "is_primary": false
   },
   {
-    "meeting_id": "Spring 2027:51817:1",
-    "professor_id": "jdillman@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:53507:1",
     "professor_id": "kward1@illinoistech.edu",
     "is_primary": true
@@ -6557,11 +6807,6 @@
   {
     "meeting_id": "Spring 2027:51745:1",
     "professor_id": "mgoldish@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:52970:1",
-    "professor_id": "naikgee@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6586,7 +6831,7 @@
   },
   {
     "meeting_id": "Spring 2027:53974:1",
-    "professor_id": "jbent@illinoistech.edu",
+    "professor_id": "jfranklin5@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6597,6 +6842,11 @@
   {
     "meeting_id": "Spring 2027:54766:1",
     "professor_id": "pgerson@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54767:1",
+    "professor_id": "jbent@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6627,6 +6877,11 @@
   {
     "meeting_id": "Spring 2027:51797:1",
     "professor_id": "ssolow@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54797:1",
+    "professor_id": "kharvey2@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -6808,6 +7063,11 @@
     "meeting_id": "Spring 2027:54771:1",
     "professor_id": "name:law faculty tba",
     "is_primary": false
+  },
+  {
+    "meeting_id": "Spring 2027:51833:1",
+    "professor_id": "zsommers@illinoistech.edu",
+    "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54306:1",
@@ -7041,7 +7301,7 @@
   },
   {
     "meeting_id": "Spring 2027:51644:1",
-    "professor_id": "name:law faculty tba",
+    "professor_id": "mrosen1@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -7135,6 +7395,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:51834:1",
+    "professor_id": "zsommers@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:51647:1",
     "professor_id": "edearmond@illinoistech.edu",
     "is_primary": true
@@ -7207,6 +7472,11 @@
   {
     "meeting_id": "Spring 2027:52463:1",
     "professor_id": "ckeller@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54827:1",
+    "professor_id": "jbent@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -7300,16 +7570,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54405:1",
-    "professor_id": "agana1@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54405:2",
-    "professor_id": "agana1@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:53010:1",
     "professor_id": "name:law faculty tba",
     "is_primary": true
@@ -7360,8 +7620,8 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54287:1",
-    "professor_id": "jbent@illinoistech.edu",
+    "meeting_id": "Spring 2027:54777:1",
+    "professor_id": "cschmidt@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -7390,23 +7650,28 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54847:1",
+    "professor_id": "greenk@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:52573:1",
-    "professor_id": "maslanka@illinoistech.edu",
+    "professor_id": "jshive@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:20143:1",
-    "professor_id": "maslanka@illinoistech.edu",
+    "professor_id": "jshive@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54232:1",
-    "professor_id": "maslanka@illinoistech.edu",
+    "professor_id": "jshive@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54508:1",
-    "professor_id": "maslanka@illinoistech.edu",
+    "professor_id": "jshive@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -7426,17 +7691,17 @@
   },
   {
     "meeting_id": "Spring 2027:53638:1",
-    "professor_id": "popogor@illinoistech.edu",
+    "professor_id": "ekhasawneh@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54510:1",
-    "professor_id": "popogor@illinoistech.edu",
+    "professor_id": "ekhasawneh@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54511:1",
-    "professor_id": "popogor@illinoistech.edu",
+    "professor_id": "ekhasawneh@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -7461,41 +7726,46 @@
   },
   {
     "meeting_id": "Spring 2027:20152:1",
-    "professor_id": "maslanka@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:20153:1",
-    "professor_id": "maslanka@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:20154:1",
-    "professor_id": "maslanka@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:20155:1",
-    "professor_id": "maslanka@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:20157:1",
-    "professor_id": "maslanka@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54515:1",
-    "professor_id": "maslanka@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:29744:1",
     "professor_id": "jshive@illinoistech.edu",
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:20153:1",
+    "professor_id": "jshive@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:20154:1",
+    "professor_id": "jshive@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:20155:1",
+    "professor_id": "jshive@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:20157:1",
+    "professor_id": "jshive@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54515:1",
+    "professor_id": "jshive@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:29744:1",
+    "professor_id": "lpapadem@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:20158:1",
+    "professor_id": "chlebus@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54800:1",
     "professor_id": "chlebus@illinoistech.edu",
     "is_primary": true
   },
@@ -7556,7 +7826,7 @@
   },
   {
     "meeting_id": "Spring 2027:28996:1",
-    "professor_id": "maslanka@illinoistech.edu",
+    "professor_id": "jshive@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -7566,6 +7836,11 @@
   },
   {
     "meeting_id": "Spring 2027:29496:1",
+    "professor_id": "attele@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54843:1",
     "professor_id": "attele@illinoistech.edu",
     "is_primary": true
   },
@@ -7600,11 +7875,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54519:1",
-    "professor_id": "popogor@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:51318:1",
     "professor_id": "spetrov1@illinoistech.edu",
     "is_primary": true
@@ -7616,6 +7886,11 @@
   },
   {
     "meeting_id": "Spring 2027:52578:1",
+    "professor_id": "yding2@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54835:1",
     "professor_id": "yding2@illinoistech.edu",
     "is_primary": true
   },
@@ -7690,11 +7965,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54524:1",
-    "professor_id": "popogor@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:54732:1",
     "professor_id": "popogor@illinoistech.edu",
     "is_primary": true
@@ -7721,6 +7991,11 @@
   },
   {
     "meeting_id": "Spring 2027:53555:1",
+    "professor_id": "spetrov1@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54836:1",
     "professor_id": "spetrov1@illinoistech.edu",
     "is_primary": true
   },
@@ -7905,6 +8180,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54828:1",
+    "professor_id": "kpatel4@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54326:1",
     "professor_id": "kpatel4@illinoistech.edu",
     "is_primary": true
@@ -7945,6 +8225,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54861:1",
+    "professor_id": "ejakopanecz@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:52947:1",
     "professor_id": "ghaddadi@illinoistech.edu",
     "is_primary": true
@@ -7965,6 +8250,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54864:1",
+    "professor_id": "ejakopanecz@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:52603:1",
     "professor_id": "psharm21@illinoistech.edu",
     "is_primary": true
@@ -7977,6 +8267,11 @@
   {
     "meeting_id": "Spring 2027:53415:1",
     "professor_id": "sanand12@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54862:1",
+    "professor_id": "ejakopanecz@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -8000,6 +8295,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54863:1",
+    "professor_id": "tbanerjee1@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:53906:1",
     "professor_id": "jwalden@illinoistech.edu",
     "is_primary": true
@@ -8017,11 +8317,6 @@
   {
     "meeting_id": "Spring 2027:54452:1",
     "professor_id": "merramil@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:27942:1",
-    "professor_id": "nrokop@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -8278,6 +8573,11 @@
     "meeting_id": "Spring 2027:54660:1",
     "professor_id": "asriva13@illinoistech.edu",
     "is_primary": false
+  },
+  {
+    "meeting_id": "Spring 2027:54848:1",
+    "professor_id": "lshaw2@illinoistech.edu",
+    "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54025:1",
@@ -8580,6 +8880,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54832:1",
+    "professor_id": "chall9@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:21759:1",
     "professor_id": "cesarone@illinoistech.edu",
     "is_primary": true
@@ -8587,6 +8892,11 @@
   {
     "meeting_id": "Spring 2027:27917:1",
     "professor_id": "cesarone@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54849:1",
+    "professor_id": "lshaw2@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -9205,22 +9515,27 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54696:1",
+    "professor_id": "sharvey5@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54698:1",
     "professor_id": "cbusch1@illinoistech.edu",
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54878:1",
+    "professor_id": "kpetrozzo@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54855:1",
+    "professor_id": "bmishra3@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:20192:1",
-    "professor_id": "gspringer@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:20194:1",
-    "professor_id": "gspringer@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:20194:2",
     "professor_id": "gspringer@illinoistech.edu",
     "is_primary": true
   },
@@ -9235,12 +9550,62 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:20194:1",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:20194:2",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54817:1",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54817:2",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54818:1",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54818:2",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54819:1",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54819:2",
+    "professor_id": "gspringer@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:54789:1",
     "professor_id": "eleiner@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:54744:1",
+    "professor_id": "howard@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54820:1",
+    "professor_id": "howard@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54820:2",
     "professor_id": "howard@illinoistech.edu",
     "is_primary": true
   },
@@ -9270,6 +9635,36 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54821:1",
+    "professor_id": "ghalevi@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54821:2",
+    "professor_id": "ghalevi@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54822:1",
+    "professor_id": "ghalevi@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54822:2",
+    "professor_id": "ghalevi@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54823:1",
+    "professor_id": "ghalevi@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54823:2",
+    "professor_id": "ghalevi@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:20918:1",
     "professor_id": "torun@illinoistech.edu",
     "is_primary": true
@@ -9291,6 +9686,21 @@
   },
   {
     "meeting_id": "Spring 2027:54745:1",
+    "professor_id": "eleiner@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54745:2",
+    "professor_id": "eleiner@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54801:1",
+    "professor_id": "eleiner@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54801:2",
     "professor_id": "eleiner@illinoistech.edu",
     "is_primary": true
   },
@@ -9735,6 +10145,11 @@
     "is_primary": true
   },
   {
+    "meeting_id": "Spring 2027:54810:1",
+    "professor_id": "pkodukul@illinoistech.edu",
+    "is_primary": true
+  },
+  {
     "meeting_id": "Spring 2027:53298:1",
     "professor_id": "jlee363@illinoistech.edu",
     "is_primary": true
@@ -9775,19 +10190,9 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:53253:1",
-    "professor_id": "mhaze@illinoistech.edu",
-    "is_primary": false
-  },
-  {
     "meeting_id": "Spring 2027:53254:1",
-    "professor_id": "nrivera14@illinoistech.edu",
+    "professor_id": "ddunham2@illinoistech.edu",
     "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:53254:1",
-    "professor_id": "mhaze@illinoistech.edu",
-    "is_primary": false
   },
   {
     "meeting_id": "Spring 2027:54728:1",
@@ -9835,16 +10240,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54214:1",
-    "professor_id": "nlegate@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54215:1",
-    "professor_id": "jollie@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:53886:1",
     "professor_id": "kkazukau@illinoistech.edu",
     "is_primary": true
@@ -9852,16 +10247,6 @@
   {
     "meeting_id": "Spring 2027:54404:1",
     "professor_id": "nditchma@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54216:1",
-    "professor_id": "lsheehan@illinoistech.edu",
-    "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54217:1",
-    "professor_id": "rkeating1@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -9965,8 +10350,8 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54218:1",
-    "professor_id": "ahitch@illinoistech.edu",
+    "meeting_id": "Spring 2027:54665:1",
+    "professor_id": "nlegate@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -9985,24 +10370,14 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:53791:1",
-    "professor_id": "rrose2@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:53258:1",
     "professor_id": "apetersen@illinoistech.edu",
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54251:1",
-    "professor_id": "kmanser@illinoistech.edu",
+    "meeting_id": "Spring 2027:54882:1",
+    "professor_id": "lsheehan@illinoistech.edu",
     "is_primary": true
-  },
-  {
-    "meeting_id": "Spring 2027:54251:1",
-    "professor_id": "ahitch@illinoistech.edu",
-    "is_primary": false
   },
   {
     "meeting_id": "Spring 2027:26623:1",
@@ -10061,7 +10436,7 @@
   },
   {
     "meeting_id": "Spring 2027:20987:1",
-    "professor_id": "kkazukau@illinoistech.edu",
+    "professor_id": "moppenheim@hawk.illinoistech.edu",
     "is_primary": true
   },
   {
@@ -10085,13 +10460,13 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:29947:1",
-    "professor_id": "lsheehan@illinoistech.edu",
+    "meeting_id": "Spring 2027:54846:1",
+    "professor_id": "larsonjon@illinoistech.edu",
     "is_primary": true
   },
   {
     "meeting_id": "Spring 2027:20991:1",
-    "professor_id": "lsheehan@illinoistech.edu",
+    "professor_id": "kkazukau@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -10142,6 +10517,11 @@
   {
     "meeting_id": "Spring 2027:24926:1",
     "professor_id": "lsheehan@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54795:1",
+    "professor_id": "callee@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -10270,11 +10650,6 @@
     "is_primary": true
   },
   {
-    "meeting_id": "Spring 2027:54222:1",
-    "professor_id": "slaser@illinoistech.edu",
-    "is_primary": true
-  },
-  {
     "meeting_id": "Spring 2027:54223:1",
     "professor_id": "ashokri@illinoistech.edu",
     "is_primary": true
@@ -10287,6 +10662,16 @@
   {
     "meeting_id": "Spring 2027:54540:1",
     "professor_id": "washton@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54833:1",
+    "professor_id": "bstephe5@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54834:1",
+    "professor_id": "bstephe5@illinoistech.edu",
     "is_primary": true
   },
   {
@@ -10382,6 +10767,16 @@
   {
     "meeting_id": "Spring 2027:54420:1",
     "professor_id": "yalarcon@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54853:1",
+    "professor_id": "ymansury@illinoistech.edu",
+    "is_primary": true
+  },
+  {
+    "meeting_id": "Spring 2027:54854:1",
+    "professor_id": "ymansury@illinoistech.edu",
     "is_primary": true
   },
   {

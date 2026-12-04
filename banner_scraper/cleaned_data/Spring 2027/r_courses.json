@@ -1872,6 +1872,12 @@
     "title": "Independent Study in Business"
   },
   {
+    "course_id": "BUS 498",
+    "subject_code": "BUS",
+    "course_num": "498",
+    "title": "Virtual Internships"
+  },
+  {
     "course_id": "BUS 501",
     "subject_code": "BUS",
     "course_num": "501",
@@ -4252,6 +4258,54 @@
     "subject_code": "COM",
     "course_num": "691",
     "title": "Research & Thesis Ph.D."
+  },
+  {
+    "course_id": "COOP 010",
+    "subject_code": "COOP",
+    "course_num": "010",
+    "title": "PT Co-Op Education UG"
+  },
+  {
+    "course_id": "COOP 011",
+    "subject_code": "COOP",
+    "course_num": "011",
+    "title": "PT Co-Op Education UG"
+  },
+  {
+    "course_id": "COOP 012",
+    "subject_code": "COOP",
+    "course_num": "012",
+    "title": "FT Co-Op Education UG"
+  },
+  {
+    "course_id": "COOP 013",
+    "subject_code": "COOP",
+    "course_num": "013",
+    "title": "FT Co-Op Education UG"
+  },
+  {
+    "course_id": "COOP 020",
+    "subject_code": "COOP",
+    "course_num": "020",
+    "title": "PT Co-Op Education GR"
+  },
+  {
+    "course_id": "COOP 021",
+    "subject_code": "COOP",
+    "course_num": "021",
+    "title": "PT Co-Op Education GR"
+  },
+  {
+    "course_id": "COOP 022",
+    "subject_code": "COOP",
+    "course_num": "022",
+    "title": "FT Co-Op Education GR"
+  },
+  {
+    "course_id": "COOP 023",
+    "subject_code": "COOP",
+    "course_num": "023",
+    "title": "FT Co-Op Education GR"
   },
   {
     "course_id": "CS 100",
@@ -16080,6 +16134,18 @@
     "title": "General Physics I: Mechanics"
   },
   {
+    "course_id": "PHYS 124",
+    "subject_code": "PHYS",
+    "course_num": "124",
+    "title": "General Physics I: Mechanics (Lecture only)"
+  },
+  {
+    "course_id": "PHYS 125",
+    "subject_code": "PHYS",
+    "course_num": "125",
+    "title": "General Physics I: Mechanics (Lab only)"
+  },
+  {
     "course_id": "PHYS 150",
     "subject_code": "PHYS",
     "course_num": "150",
@@ -17770,6 +17836,462 @@
     "subject_code": "SAM",
     "course_num": "599",
     "title": "Independent Study in Sustainability Analytics and Management"
+  },
+  {
+    "course_id": "SC 001",
+    "subject_code": "SC",
+    "course_num": "001",
+    "title": "FE Exam Review Course"
+  },
+  {
+    "course_id": "SC 002",
+    "subject_code": "SC",
+    "course_num": "002",
+    "title": "PE Exam Review Course"
+  },
+  {
+    "course_id": "SC 003",
+    "subject_code": "SC",
+    "course_num": "003",
+    "title": "Introduction, Ethics and Math 1"
+  },
+  {
+    "course_id": "SC 006",
+    "subject_code": "SC",
+    "course_num": "006",
+    "title": "Mathematics 2"
+  },
+  {
+    "course_id": "SC 007",
+    "subject_code": "SC",
+    "course_num": "007",
+    "title": "Mathematics 3 and Computers"
+  },
+  {
+    "course_id": "SC 008",
+    "subject_code": "SC",
+    "course_num": "008",
+    "title": "Chemistry Material Science"
+  },
+  {
+    "course_id": "SC 009",
+    "subject_code": "SC",
+    "course_num": "009",
+    "title": "Fluid Mechanics 1"
+  },
+  {
+    "course_id": "SC 010",
+    "subject_code": "SC",
+    "course_num": "010",
+    "title": "Fluid Mechanics 2"
+  },
+  {
+    "course_id": "SC 011",
+    "subject_code": "SC",
+    "course_num": "011",
+    "title": "Fluid Mechanics 3"
+  },
+  {
+    "course_id": "SC 012",
+    "subject_code": "SC",
+    "course_num": "012",
+    "title": "Statics"
+  },
+  {
+    "course_id": "SC 014",
+    "subject_code": "SC",
+    "course_num": "014",
+    "title": "Thermal Engineering 1"
+  },
+  {
+    "course_id": "SC 015",
+    "subject_code": "SC",
+    "course_num": "015",
+    "title": "Chemical Engineering 1"
+  },
+  {
+    "course_id": "SC 017",
+    "subject_code": "SC",
+    "course_num": "017",
+    "title": "Mechanics of Materials"
+  },
+  {
+    "course_id": "SC 019",
+    "subject_code": "SC",
+    "course_num": "019",
+    "title": "Dynamics"
+  },
+  {
+    "course_id": "SC 020",
+    "subject_code": "SC",
+    "course_num": "020",
+    "title": "Thermal Engineering 2"
+  },
+  {
+    "course_id": "SC 021",
+    "subject_code": "SC",
+    "course_num": "021",
+    "title": "Geotechnical Engineering I"
+  },
+  {
+    "course_id": "SC 022",
+    "subject_code": "SC",
+    "course_num": "022",
+    "title": "Geotechnical Engineering II"
+  },
+  {
+    "course_id": "SC 023",
+    "subject_code": "SC",
+    "course_num": "023",
+    "title": "Structural Design"
+  },
+  {
+    "course_id": "SC 024",
+    "subject_code": "SC",
+    "course_num": "024",
+    "title": "Structural Analysis and Design 2"
+  },
+  {
+    "course_id": "SC 025",
+    "subject_code": "SC",
+    "course_num": "025",
+    "title": "Mechanical Design 1"
+  },
+  {
+    "course_id": "SC 026",
+    "subject_code": "SC",
+    "course_num": "026",
+    "title": "Thermal Engineering 3"
+  },
+  {
+    "course_id": "SC 027",
+    "subject_code": "SC",
+    "course_num": "027",
+    "title": "Water Resources Engineering"
+  },
+  {
+    "course_id": "SC 028",
+    "subject_code": "SC",
+    "course_num": "028",
+    "title": "Electrical Engineering 1 Circuits"
+  },
+  {
+    "course_id": "SC 029",
+    "subject_code": "SC",
+    "course_num": "029",
+    "title": "Mechanical Design 2"
+  },
+  {
+    "course_id": "SC 030",
+    "subject_code": "SC",
+    "course_num": "030",
+    "title": "Electrical Engineering 2 Controls"
+  },
+  {
+    "course_id": "SC 031",
+    "subject_code": "SC",
+    "course_num": "031",
+    "title": "Thermal Engineering 4"
+  },
+  {
+    "course_id": "SC 032",
+    "subject_code": "SC",
+    "course_num": "032",
+    "title": "Thermal Engineering 5"
+  },
+  {
+    "course_id": "SC 033",
+    "subject_code": "SC",
+    "course_num": "033",
+    "title": "Electrical Engineering 3 Power 1"
+  },
+  {
+    "course_id": "SC 034",
+    "subject_code": "SC",
+    "course_num": "034",
+    "title": "Electrical Engineering 4"
+  },
+  {
+    "course_id": "SC 035",
+    "subject_code": "SC",
+    "course_num": "035",
+    "title": "Electrical Engineering 5 Electronic 1"
+  },
+  {
+    "course_id": "SC 036",
+    "subject_code": "SC",
+    "course_num": "036",
+    "title": "Electrical Engineering 6 Electronic 2"
+  },
+  {
+    "course_id": "SC 037",
+    "subject_code": "SC",
+    "course_num": "037",
+    "title": "Engineering Economics"
+  },
+  {
+    "course_id": "SC 038",
+    "subject_code": "SC",
+    "course_num": "038",
+    "title": "Chemical Engineering 2"
+  },
+  {
+    "course_id": "SC 039",
+    "subject_code": "SC",
+    "course_num": "039",
+    "title": "Transportation 1"
+  },
+  {
+    "course_id": "SC 041",
+    "subject_code": "SC",
+    "course_num": "041",
+    "title": "Environmental Engineering and Wastewater"
+  },
+  {
+    "course_id": "SC 042",
+    "subject_code": "SC",
+    "course_num": "042",
+    "title": "Construction Engineering and Surveying I"
+  },
+  {
+    "course_id": "SC 043",
+    "subject_code": "SC",
+    "course_num": "043",
+    "title": "Construction Engineering and Surveying II"
+  },
+  {
+    "course_id": "SC 044",
+    "subject_code": "SC",
+    "course_num": "044",
+    "title": "Electrical Engineering VII Power III"
+  },
+  {
+    "course_id": "SC 046",
+    "subject_code": "SC",
+    "course_num": "046",
+    "title": "Electrical Engineering VIII Electronics III"
+  },
+  {
+    "course_id": "SC 049",
+    "subject_code": "SC",
+    "course_num": "049",
+    "title": "Transportation 2 PE"
+  },
+  {
+    "course_id": "SC 087",
+    "subject_code": "SC",
+    "course_num": "087",
+    "title": "Special Topic: Mechanical Engineering"
+  },
+  {
+    "course_id": "SC 089",
+    "subject_code": "SC",
+    "course_num": "089",
+    "title": "Special Topic: Electrical Engineering"
+  },
+  {
+    "course_id": "SC 090",
+    "subject_code": "SC",
+    "course_num": "090",
+    "title": "AC DC Circuit Analysis"
+  },
+  {
+    "course_id": "SC 091",
+    "subject_code": "SC",
+    "course_num": "091",
+    "title": "Print and Schematic Reading"
+  },
+  {
+    "course_id": "SC 092",
+    "subject_code": "SC",
+    "course_num": "092",
+    "title": "Troubleshooting Electrical Circuits"
+  },
+  {
+    "course_id": "SC 094",
+    "subject_code": "SC",
+    "course_num": "094",
+    "title": "Transformer and 3 Phase Circuits"
+  },
+  {
+    "course_id": "SC 095",
+    "subject_code": "SC",
+    "course_num": "095",
+    "title": "Special Topic: Agriculture"
+  },
+  {
+    "course_id": "SC 096",
+    "subject_code": "SC",
+    "course_num": "096",
+    "title": "Special Topic: Food Safety"
+  },
+  {
+    "course_id": "SC 097",
+    "subject_code": "SC",
+    "course_num": "097",
+    "title": "Special Topic: Civil Engineering"
+  },
+  {
+    "course_id": "SC 099",
+    "subject_code": "SC",
+    "course_num": "099",
+    "title": "Special Topic: Environmental Engineering"
+  },
+  {
+    "course_id": "SC 399",
+    "subject_code": "SC",
+    "course_num": "399",
+    "title": "Special Topic"
+  },
+  {
+    "course_id": "SC 495",
+    "subject_code": "SC",
+    "course_num": "495",
+    "title": "English as a Secondary Language for Law"
+  },
+  {
+    "course_id": "SC 496",
+    "subject_code": "SC",
+    "course_num": "496",
+    "title": "Special Topics in ESL"
+  },
+  {
+    "course_id": "SC 581",
+    "subject_code": "SC",
+    "course_num": "581",
+    "title": "Topic: Tech for Teachers"
+  },
+  {
+    "course_id": "SC 597",
+    "subject_code": "SC",
+    "course_num": "597",
+    "title": "Special Topic: Voice Over Internet Protocol"
+  },
+  {
+    "course_id": "SC 812",
+    "subject_code": "SC",
+    "course_num": "812",
+    "title": "Fundamentals of Technical Writing"
+  },
+  {
+    "course_id": "SC 827",
+    "subject_code": "SC",
+    "course_num": "827",
+    "title": "Topic: Innovation"
+  },
+  {
+    "course_id": "SC 892",
+    "subject_code": "SC",
+    "course_num": "892",
+    "title": "Special Topic: Leadership"
+  },
+  {
+    "course_id": "SC 893",
+    "subject_code": "SC",
+    "course_num": "893",
+    "title": "Special Topic: Finance"
+  },
+  {
+    "course_id": "SC 894",
+    "subject_code": "SC",
+    "course_num": "894",
+    "title": "Best Practices Human Resources Assessments Training Program"
+  },
+  {
+    "course_id": "SC 895",
+    "subject_code": "SC",
+    "course_num": "895",
+    "title": "Special Topic: Marketing"
+  },
+  {
+    "course_id": "SC 896",
+    "subject_code": "SC",
+    "course_num": "896",
+    "title": "Special Topic: Law Enforcement"
+  },
+  {
+    "course_id": "SC 897",
+    "subject_code": "SC",
+    "course_num": "897",
+    "title": "Special Topic: Business and Technology"
+  },
+  {
+    "course_id": "SC 898",
+    "subject_code": "SC",
+    "course_num": "898",
+    "title": "Special Topic: Public Administration"
+  },
+  {
+    "course_id": "SC 899",
+    "subject_code": "SC",
+    "course_num": "899",
+    "title": "Special Topics in Business"
+  },
+  {
+    "course_id": "SC 900",
+    "subject_code": "SC",
+    "course_num": "900",
+    "title": "Creative Problem Solving"
+  },
+  {
+    "course_id": "SC 901",
+    "subject_code": "SC",
+    "course_num": "901",
+    "title": "Maximizing LinkedIn Performance for Business Development and Lead Generation Workshop"
+  },
+  {
+    "course_id": "SC 902",
+    "subject_code": "SC",
+    "course_num": "902",
+    "title": "AutoCAD Architecture 2016"
+  },
+  {
+    "course_id": "SC 903",
+    "subject_code": "SC",
+    "course_num": "903",
+    "title": "AutoCAD MEP 2016"
+  },
+  {
+    "course_id": "SC 904",
+    "subject_code": "SC",
+    "course_num": "904",
+    "title": "AutoCAD 3D 2016"
+  },
+  {
+    "course_id": "SC 905",
+    "subject_code": "SC",
+    "course_num": "905",
+    "title": "Project Management Workshop"
+  },
+  {
+    "course_id": "SC 906",
+    "subject_code": "SC",
+    "course_num": "906",
+    "title": "AutoCad P & ID and Raster Dsgn"
+  },
+  {
+    "course_id": "SC 907",
+    "subject_code": "SC",
+    "course_num": "907",
+    "title": "ITIL Foundation"
+  },
+  {
+    "course_id": "SC 908",
+    "subject_code": "SC",
+    "course_num": "908",
+    "title": "ITIL Practitioner"
+  },
+  {
+    "course_id": "SC 909",
+    "subject_code": "SC",
+    "course_num": "909",
+    "title": "PMP Certification Course Prep"
+  },
+  {
+    "course_id": "SC 997",
+    "subject_code": "SC",
+    "course_num": "997",
+    "title": "Special Topic: Construction Management"
   },
   {
     "course_id": "SENS 545",

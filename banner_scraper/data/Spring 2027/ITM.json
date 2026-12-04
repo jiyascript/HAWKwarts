@@ -61,8 +61,8 @@
           ],
           "availability": {
             "capacity": 42,
-            "actual": 0,
-            "remaining": 42,
+            "actual": 7,
+            "remaining": 35,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -95,8 +95,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 7,
+            "remaining": 3,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -147,8 +147,8 @@
           ],
           "availability": {
             "capacity": 42,
-            "actual": 0,
-            "remaining": 42,
+            "actual": 20,
+            "remaining": 22,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -181,8 +181,8 @@
           ],
           "availability": {
             "capacity": 11,
-            "actual": 0,
-            "remaining": 11,
+            "actual": 7,
+            "remaining": 4,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -233,8 +233,8 @@
           ],
           "availability": {
             "capacity": 42,
-            "actual": 0,
-            "remaining": 42,
+            "actual": 11,
+            "remaining": 31,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -267,8 +267,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 8,
+            "remaining": 2,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -336,8 +336,8 @@
           ],
           "availability": {
             "capacity": 42,
-            "actual": 0,
-            "remaining": 42,
+            "actual": 4,
+            "remaining": 38,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -370,8 +370,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 10,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -404,8 +404,8 @@
           ],
           "availability": {
             "capacity": 250,
-            "actual": 0,
-            "remaining": 250,
+            "actual": 2,
+            "remaining": 248,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -649,8 +649,42 @@
           ],
           "availability": {
             "capacity": 3,
+            "actual": 2,
+            "remaining": 1,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "181",
+          "section_name": "",
+          "crn": "54842",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54842",
+          "credits": 36.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Cynthia S. Hood",
+                  "email": "hood@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 5,
             "actual": 0,
-            "remaining": 3,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -729,8 +763,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 3,
+            "remaining": 2,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99

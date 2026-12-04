@@ -72,11 +72,6 @@
                   "name": "Christina L Ancira",
                   "email": "cancira@illinoistech.edu",
                   "primary": true
-                },
-                {
-                  "name": "Miryam Haze",
-                  "email": "mhaze@illinoistech.edu",
-                  "primary": false
                 }
               ]
             }
@@ -143,14 +138,9 @@
               "schedule_type": "Lecture",
               "instructors": [
                 {
-                  "name": "Nicolette Rivera",
-                  "email": "nrivera14@illinoistech.edu",
+                  "name": "Darren A Dunham",
+                  "email": "ddunham2@illinoistech.edu",
                   "primary": true
-                },
-                {
-                  "name": "Miryam Haze",
-                  "email": "mhaze@illinoistech.edu",
-                  "primary": false
                 }
               ]
             }
@@ -206,12 +196,12 @@
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54725",
           "credits": 3.0,
           "schedule_type": "Lecture",
-          "campus": "Internet Campus",
+          "campus": "Mies Campus",
           "notes": "",
           "meetings": [
             {
               "type": "Class",
-              "time": "1:50 PM - 3:05 PM",
+              "time": "3:15 PM - 4:30 PM",
               "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -220,8 +210,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 24,
+            "remaining": 26,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -254,11 +244,11 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 50,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 5,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -306,8 +296,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 26,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -406,8 +396,8 @@
           ],
           "availability": {
             "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
+            "actual": 14,
+            "remaining": 13,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -443,7 +433,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "3:15 PM - 4:30 PM",
+              "time": "8:35 AM - 9:50 AM",
               "days": "MW",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -452,11 +442,11 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 30,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 5,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -504,8 +494,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 24,
+            "remaining": 26,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -556,8 +546,8 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 21,
+            "remaining": 29,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -590,11 +580,11 @@
           ],
           "availability": {
             "capacity": 50,
-            "actual": 0,
-            "remaining": 50,
+            "actual": 50,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 3,
+            "waitlist_remaining": 2
           }
         }
       ]
@@ -676,8 +666,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 13,
+            "remaining": 17,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -708,7 +698,7 @@
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54741",
           "credits": 3.0,
           "schedule_type": "Lecture",
-          "campus": "Internet Campus",
+          "campus": "Mies Campus",
           "notes": "",
           "meetings": [
             {
@@ -728,8 +718,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 26,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -746,48 +736,13 @@
       "course_description": "This course provides a broad overview of psychological science on gender issues, addressing such topics as gender stereotypes, early gender socialization, gender nonconformity, love and romance, sexuality, work and leadership, and violence. The course will also explore ways that gender intersects with race/ethnicity, sexual orientation, social class, and other social categories.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Undergraduate",
-      "attributes": "Communications Requirement, Social Sciences Requirement, Standard Tuition Rate",
+      "levels": "",
+      "attributes": "",
       "restrictions": "",
-      "prerequisites": "Prerequisite required",
-      "general_requirements": "Course or Test: PSYC 221 Minimum Grade of C May not be taken concurrently.",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54214",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54214",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Internet Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "11:25 AM - 12:40 PM",
-              "days": "MW",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Nicole Legate",
-                  "email": "nlegate@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 36,
-            "actual": 0,
-            "remaining": 36,
-            "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -849,48 +804,13 @@
       "course_description": "This course is designed to familiarize you with a wide range of topics in cross-cultural psychology. The ability to understand the influence of culture is essential for success in an increasingly diverse and global society. This course will expose you to a variety of topics such as cross-cultural communication, diversity in the workplace, personality and national traits and happiness across cultures. The aim is to provide a framework for appreciating the cultural context of psychological phenomenon in order to facilitate better navigation of diverse societies and workplaces.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Undergraduate",
-      "attributes": "Social Sciences Requirement, Standard Tuition Rate",
+      "levels": "",
+      "attributes": "",
       "restrictions": "",
-      "prerequisites": "Prerequisite required",
-      "general_requirements": "Course or Test: PSYC 221 Minimum Grade of D May not be taken concurrently.",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54215",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54215",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "5:00 PM - 6:15 PM",
-              "days": "MW",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Jennifer Ollie",
-                  "email": "jollie@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
-            "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -969,8 +889,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 30,
+            "remaining": 0,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1038,8 +958,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 28,
+            "remaining": 2,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1192,48 +1112,13 @@
       "course_description": "Developmental psychologists examine behavioral and biological changes as they occur over the entire lifespan. Their investigations into mechanisms of developmental change span biological, behavioral, and cultural levels of organization. Students will be able (1) to identify the major milestones of development in various domains (e.g. perceptual, motor, cognitive, social) and (2) use research and theory to understand the mechanisms by which developmental change occurs.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate, Undergraduate",
-      "attributes": "Social Sciences Requirement, Standard Tuition Rate",
+      "levels": "",
+      "attributes": "",
       "restrictions": "",
-      "prerequisites": "Prerequisite required",
-      "general_requirements": "( Course or Test: PSYC 221 Minimum Grade of D May not be taken concurrently. ) or ( May not be taken concurrently. ) or ( May not be taken concurrently. )",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54216",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54216",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "8:35 AM - 9:50 AM",
-              "days": "TR",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Lindsay L Sheehan",
-                  "email": "lsheehan@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 31,
-            "actual": 0,
-            "remaining": 31,
-            "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -1272,8 +1157,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 18,
+            "remaining": 22,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1307,48 +1192,13 @@
       "course_description": "This course provides an overview of the science and practice of diversity, equity, and inclusion (DEI) in work organizations. The course centers on a diversity management project in which students will asses and identify a DEI-related issue (e.g., pay disparities, sexual harassment, discrimination in hiring, poor diversity and inclusion climate) in an existing organization and develop a diversity management intervention aimed at addressing the issue. Toward this goal, foundational concepts and theory in DEI research are presented along with the translation of these principles toward best practices in diversity management.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate, Undergraduate",
-      "attributes": "Standard Tuition Rate",
+      "levels": "",
+      "attributes": "",
       "restrictions": "",
-      "prerequisites": "Prerequisite Required",
-      "general_requirements": "( Course or Test: PSYC 301 May not be taken concurrently. ) or ( Course or Test: PSYC 310 May not be taken concurrently. ) or ( May not be taken concurrently. ) or ( May not be taken concurrently. )",
+      "prerequisites": "",
+      "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54217",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54217",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "5:00 PM - 7:40 PM",
-              "days": "T",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Robert Keating",
-                  "email": "rkeating1@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 38,
-            "actual": 0,
-            "remaining": 38,
-            "waitlist_capacity": null,
-            "waitlist_actual": null,
-            "waitlist_remaining": null
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -2297,48 +2147,13 @@
       "course_description": "A critical review of the anatomical and neurophysiological bases of behavior as related to theory and practice in psychology.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate, Undergraduate",
-      "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Departments: Psychology May not be enrolled as the following Classifications: Graduate Non Degree",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54218",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54218",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "10:00 AM - 12:40 PM",
-              "days": "M",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Anthony E Hitch",
-                  "email": "ahitch@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -2372,13 +2187,19 @@
               "days": "M",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "Nicole Legate",
+                  "email": "nlegate@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 5,
+            "remaining": 15,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2463,8 +2284,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 11,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2602,48 +2423,13 @@
       "course_description": "This is a continuation of PSYC 508 but offered to second semester, third year students. It is designed to prepare students for the later parts of the graduate student experience. Topics include dissertation research, the internship experience, early job and career decisions, supervision, and consultation. Barriers to successful completion of the program are discussed and problem solved. Ethical issues such as those confronting new Ph.D.'s are also introduced.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate",
-      "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Departments: Psychology May not be enrolled as the following Classifications: Graduate Non Degree",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "53791",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=53791",
-          "credits": 1.0,
-          "schedule_type": "Lecture",
-          "campus": "Internet Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "6:00 PM - 6:50 PM",
-              "days": "M",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Raquel Rose",
-                  "email": "rrose2@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -2722,8 +2508,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 1,
+            "remaining": 14,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -2876,13 +2662,48 @@
       "course_description": "This course aims to help students develop a comprehensive understanding of mind-altering substances, the etiology and prevalence of substance use disorders (specifically among people with disabilities and/or co-occurring mental health diagnoses), screening and assessment, various treatment modalities for substance use disorders, process addictions, and psychopharmacology. The course involves lectures, discussions, and experiential learning opportunities to promote understanding and synthesis of required knowledge, drawing specific attention to the ethical, judicial, and social justice concerns surrounding substance use disorder.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "117",
+          "section_name": "",
+          "crn": "54882",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54882",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Lindsay L Sheehan",
+                  "email": "lsheehan@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
+            "actual": 1,
+            "remaining": 9,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "PSYC",
@@ -2927,53 +2748,13 @@
       "course_description": "This course covers theory and research on developmental processes and their functions to promote health and as risk factors for psychopathology.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate, Undergraduate",
-      "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Departments: Psychology May not be enrolled as the following Classifications: Graduate Non Degree",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54251",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54251",
-          "credits": 3.0,
-          "schedule_type": "Lecture",
-          "campus": "Internet Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "3:15 PM - 5:55 PM",
-              "days": "M",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Kelly Ann Manser",
-                  "email": "kmanser@illinoistech.edu",
-                  "primary": true
-                },
-                {
-                  "name": "Anthony E Hitch",
-                  "email": "ahitch@illinoistech.edu",
-                  "primary": false
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 99,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 99
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -3018,8 +2799,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 5,
+            "remaining": 25,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3052,8 +2833,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3104,8 +2885,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3173,8 +2954,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 9,
+            "remaining": 11,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3242,8 +3023,8 @@
           ],
           "availability": {
             "capacity": 35,
-            "actual": 0,
-            "remaining": 35,
+            "actual": 2,
+            "remaining": 33,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3379,8 +3160,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3448,8 +3229,8 @@
           ],
           "availability": {
             "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
+            "actual": 5,
+            "remaining": 22,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3548,14 +3329,14 @@
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=52348",
           "credits": 6.0,
           "schedule_type": "Practicum",
-          "campus": "Internet Campus",
+          "campus": "Mies Campus",
           "notes": "",
           "meetings": [
             {
               "type": "Class",
               "time": "10:00 AM - 12:40 PM",
               "days": "M",
-              "location": "TBA",
+              "location": "Tech Park - Central Building 225",
               "schedule_type": "Practicum",
               "instructors": [
                 {
@@ -3568,8 +3349,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 8,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3724,8 +3505,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "5:00 PM - 7:40 PM",
-              "days": "M",
+              "time": "2:00 PM - 4:30 PM",
+              "days": "F",
               "location": "TBA",
               "schedule_type": "Internship",
               "instructors": [
@@ -3739,8 +3520,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 12,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3776,8 +3557,8 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "5:00 PM - 7:40 PM",
-              "days": "M",
+              "time": "2:00 PM - 4:30 PM",
+              "days": "F",
               "location": "TBA",
               "schedule_type": "Internship",
               "instructors": [
@@ -3830,12 +3611,12 @@
               "type": "Class",
               "time": "5:00 PM - 7:40 PM",
               "days": "M",
-              "location": "TBA",
+              "location": "Tech Park - Central Building 225",
               "schedule_type": "Lecture",
               "instructors": [
                 {
-                  "name": "Kelly Kazukauskas",
-                  "email": "kkazukau@illinoistech.edu",
+                  "name": "Madeline Frank Oppenheim",
+                  "email": "moppenheim@hawk.illinoistech.edu",
                   "primary": true
                 }
               ]
@@ -3843,8 +3624,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 9,
+            "remaining": 21,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3899,7 +3680,7 @@
               "type": "Class",
               "time": "1:50 PM - 4:30 PM",
               "days": "W",
-              "location": "TBA",
+              "location": "Tech Park - Central Building 225",
               "schedule_type": "Lecture",
               "instructors": [
                 {
@@ -3912,8 +3693,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -3946,8 +3727,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4066,8 +3847,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 7,
+            "remaining": 13,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4115,6 +3896,40 @@
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=27789",
           "credits": 3.0,
           "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "Tech Park - Central Building 225",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Jonathan E. Larson",
+                  "email": "larsonjon@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 6,
+            "remaining": 14,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "02",
+          "section_name": "",
+          "crn": "54846",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54846",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
           "campus": "Internet Campus",
           "notes": "",
           "meetings": [
@@ -4134,12 +3949,12 @@
             }
           ],
           "availability": {
-            "capacity": 30,
+            "capacity": 20,
             "actual": 0,
-            "remaining": 30,
-            "waitlist_capacity": 99,
+            "remaining": 20,
+            "waitlist_capacity": 0,
             "waitlist_actual": 0,
-            "waitlist_remaining": 99
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -4193,19 +4008,13 @@
               "days": "T",
               "location": "TBA",
               "schedule_type": "Internship",
-              "instructors": [
-                {
-                  "name": "Lindsay L Sheehan",
-                  "email": "lsheehan@illinoistech.edu",
-                  "primary": true
-                }
-              ]
+              "instructors": []
             }
           ],
           "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "capacity": 15,
+            "actual": 4,
+            "remaining": 11,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4247,8 +4056,8 @@
               "schedule_type": "Internship",
               "instructors": [
                 {
-                  "name": "Lindsay L Sheehan",
-                  "email": "lsheehan@illinoistech.edu",
+                  "name": "Kelly Kazukauskas",
+                  "email": "kkazukau@illinoistech.edu",
                   "primary": true
                 }
               ]
@@ -4256,8 +4065,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4288,13 +4097,13 @@
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54715",
           "credits": 3.0,
           "schedule_type": "Lecture",
-          "campus": "Mies Campus",
+          "campus": "Downtown Campus",
           "notes": "",
           "meetings": [
             {
               "type": "Class",
-              "time": "TBA",
-              "days": "",
+              "time": "6:00 PM - 8:30 PM",
+              "days": "R",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -4308,8 +4117,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 7,
+            "remaining": 13,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4484,7 +4293,7 @@
               "type": "Class",
               "time": "1:50 PM - 4:30 PM",
               "days": "M",
-              "location": "TBA",
+              "location": "Tech Park - Central Building 225",
               "schedule_type": "Lecture",
               "instructors": [
                 {
@@ -4497,8 +4306,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 5,
+            "remaining": 15,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4531,8 +4340,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4570,7 +4379,7 @@
               "type": "Class",
               "time": "TBA",
               "days": "",
-              "location": "TBA",
+              "location": "Tech Park - Central Building 239",
               "schedule_type": "Internship",
               "instructors": [
                 {
@@ -4634,9 +4443,9 @@
             }
           ],
           "availability": {
-            "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "capacity": 2,
+            "actual": 1,
+            "remaining": 1,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -4687,8 +4496,8 @@
           ],
           "availability": {
             "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "actual": 1,
+            "remaining": 14,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4782,6 +4591,40 @@
                 {
                   "name": "Lindsay L Sheehan",
                   "email": "lsheehan@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
+            "actual": 1,
+            "remaining": 9,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "140",
+          "section_name": "",
+          "crn": "54795",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54795",
+          "credits": 20.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Curtie E Allee",
+                  "email": "callee@illinoistech.edu",
                   "primary": true
                 }
               ]
@@ -5250,8 +5093,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5302,8 +5145,8 @@
           ],
           "availability": {
             "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "actual": 1,
+            "remaining": 29,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -5644,8 +5487,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5678,8 +5521,8 @@
           ],
           "availability": {
             "capacity": 11,
-            "actual": 0,
-            "remaining": 11,
+            "actual": 1,
+            "remaining": 10,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5712,8 +5555,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5746,8 +5589,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5934,48 +5777,13 @@
       "course_description": "The course will focus on identifying customer groups, developing products or services, pricing, proposal writing, and ethics in consulting.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "Graduate Business, Graduate, Undergraduate",
-      "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be enrolled in one of the following Departments: Psychology",
+      "levels": "",
+      "attributes": "",
+      "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": [
-        {
-          "section": "01",
-          "section_name": "",
-          "crn": "54222",
-          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54222",
-          "credits": 1.5,
-          "schedule_type": "Lecture",
-          "campus": "Mies Campus",
-          "notes": "",
-          "meetings": [
-            {
-              "type": "Class",
-              "time": "5:00 PM - 7:40 PM",
-              "days": "W",
-              "location": "TBA",
-              "schedule_type": "Lecture",
-              "instructors": [
-                {
-                  "name": "Stephen A. Laser",
-                  "email": "slaser@illinoistech.edu",
-                  "primary": true
-                }
-              ]
-            }
-          ],
-          "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
-          }
-        }
-      ]
+      "sections": []
     },
     {
       "course_code": "PSYC",
@@ -6020,8 +5828,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 1,
+            "remaining": 19,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

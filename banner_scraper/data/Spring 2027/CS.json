@@ -61,8 +61,8 @@
           ],
           "availability": {
             "capacity": 100,
-            "actual": 0,
-            "remaining": 100,
+            "actual": 68,
+            "remaining": 32,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -94,9 +94,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -128,9 +128,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -162,9 +162,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 19,
+            "remaining": 1,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -196,8 +196,8 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
+            "capacity": 20,
+            "actual": 10,
             "remaining": 10,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
@@ -266,8 +266,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 19,
+            "remaining": 21,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -299,9 +299,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 14,
+            "remaining": 1,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -334,8 +334,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 5,
+            "remaining": 5,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -386,8 +386,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 6,
+            "remaining": 54,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -420,8 +420,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -454,8 +454,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 4,
+            "remaining": 6,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -506,8 +506,8 @@
           ],
           "availability": {
             "capacity": 80,
-            "actual": 0,
-            "remaining": 80,
+            "actual": 56,
+            "remaining": 24,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -539,9 +539,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 16,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -573,9 +573,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 17,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -607,9 +607,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 14,
+            "remaining": 6,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -641,12 +641,136 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 9,
+            "remaining": 11,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
+          }
+        },
+        {
+          "section": "L1",
+          "section_name": "",
+          "crn": "54858",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54858",
+          "credits": 2.0,
+          "schedule_type": "Lab",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "3:30 PM - 4:20 PM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Lab",
+              "instructors": []
+            }
+          ],
+          "availability": {
+            "capacity": 40,
+            "actual": 0,
+            "remaining": 40,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "L2",
+          "section_name": "",
+          "crn": "54860",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54860",
+          "credits": 0.0,
+          "schedule_type": "Lab",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 10:50 AM",
+              "days": "M",
+              "location": "TBA",
+              "schedule_type": "Lab",
+              "instructors": []
+            }
+          ],
+          "availability": {
+            "capacity": 44,
+            "actual": 0,
+            "remaining": 44,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54857",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54857",
+          "credits": 2.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "11:30 AM - 12:20 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Subhrasankar Chatterjee",
+                  "email": "schatterjee6@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 35,
+            "actual": 0,
+            "remaining": 35,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "M2",
+          "section_name": "",
+          "crn": "54859",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54859",
+          "credits": 2.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "3:30 PM - 4:20 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Subhrasankar Chatterjee",
+                  "email": "schatterjee6@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 44,
+            "actual": 0,
+            "remaining": 44,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -694,8 +818,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 5,
+            "remaining": 15,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -746,8 +870,8 @@
           ],
           "availability": {
             "capacity": 29,
-            "actual": 0,
-            "remaining": 29,
+            "actual": 8,
+            "remaining": 21,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -780,8 +904,8 @@
           ],
           "availability": {
             "capacity": 29,
-            "actual": 0,
-            "remaining": 29,
+            "actual": 8,
+            "remaining": 21,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -831,9 +955,9 @@
             }
           ],
           "availability": {
-            "capacity": 29,
-            "actual": 0,
-            "remaining": 29,
+            "capacity": 40,
+            "actual": 37,
+            "remaining": 3,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -865,9 +989,9 @@
             }
           ],
           "availability": {
-            "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "capacity": 40,
+            "actual": 37,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -898,7 +1022,7 @@
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=20031",
           "credits": 3.0,
           "schedule_type": "Lecture",
-          "campus": "Internet Campus",
+          "campus": "Mies Campus",
           "notes": "This course has a required lecture and lab. You must register for the Lecture (CS 331-01) and one of the Laboratory sections (L01-L02). Select both CRN's for the Lecture and Laboratory to complete registration.",
           "meetings": [
             {
@@ -918,8 +1042,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 32,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1001,7 +1125,7 @@
           "credits": 3.0,
           "schedule_type": "Lecture",
           "campus": "Internet Campus",
-          "notes": "",
+          "notes": "INSTR PERMIT NEEDED",
           "meetings": [
             {
               "type": "Class",
@@ -1053,9 +1177,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 16,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1087,9 +1211,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 20,
+            "actual": 16,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1140,8 +1264,8 @@
           ],
           "availability": {
             "capacity": 29,
-            "actual": 0,
-            "remaining": 29,
+            "actual": 15,
+            "remaining": 14,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1192,8 +1316,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 21,
+            "remaining": 19,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1225,9 +1349,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 14,
+            "remaining": 1,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1259,9 +1383,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 7,
+            "remaining": 8,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1312,8 +1436,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 29,
+            "remaining": 11,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -1379,12 +1503,12 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 15,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 1,
+            "waitlist_remaining": 4
           }
         },
         {
@@ -1413,9 +1537,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 14,
+            "remaining": 1,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1774,8 +1898,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 16,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1808,11 +1932,11 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 1,
+            "waitlist_remaining": 4
           }
         }
       ]
@@ -1912,8 +2036,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 38,
+            "remaining": 22,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -1946,8 +2070,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2015,8 +2139,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 32,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -2048,12 +2172,12 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 7,
+            "actual": 7,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 1,
+            "waitlist_remaining": 4
           }
         },
         {
@@ -2083,8 +2207,8 @@
           ],
           "availability": {
             "capacity": 40,
-            "actual": 0,
-            "remaining": 40,
+            "actual": 32,
+            "remaining": 8,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2135,8 +2259,8 @@
           ],
           "availability": {
             "capacity": 29,
-            "actual": 0,
-            "remaining": 29,
+            "actual": 25,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2169,8 +2293,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2255,8 +2379,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 47,
+            "remaining": 13,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2288,12 +2412,12 @@
             }
           ],
           "availability": {
-            "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "capacity": 6,
+            "actual": 6,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 1,
+            "waitlist_remaining": 4
           }
         }
       ]
@@ -2358,8 +2482,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 14,
+            "remaining": 6,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2392,8 +2516,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2461,8 +2585,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 13,
+            "remaining": 7,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2495,11 +2619,11 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 1,
+            "waitlist_remaining": 4
           }
         }
       ]
@@ -2564,8 +2688,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 19,
+            "remaining": 1,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2598,8 +2722,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2650,8 +2774,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 17,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2684,8 +2808,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2753,8 +2877,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 12,
+            "remaining": 8,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2787,11 +2911,11 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 1,
+            "waitlist_remaining": 4
           }
         }
       ]
@@ -2839,8 +2963,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2873,11 +2997,11 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 3,
+            "waitlist_remaining": 2
           }
         }
       ]
@@ -2925,8 +3049,8 @@
           ],
           "availability": {
             "capacity": 60,
-            "actual": 0,
-            "remaining": 60,
+            "actual": 15,
+            "remaining": 45,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -2959,11 +3083,11 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 2,
+            "waitlist_remaining": 3
           }
         }
       ]
@@ -3045,8 +3169,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3590,13 +3714,48 @@
       "course_description": "This course will treat a specific topic, varying from semester to semester, in which there is particular student or staff interest.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "02",
+          "section_name": "Intr. to Quantum Computing",
+          "crn": "54321",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54321",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "5:00 PM - 6:15 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Carlo U. Segre",
+                  "email": "segre@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 4,
+            "remaining": 16,
+            "waitlist_capacity": 5,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 5
+          }
+        }
+      ]
     },
     {
       "course_code": "CS",
@@ -3845,8 +4004,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -3947,8 +4106,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4187,6 +4346,40 @@
             "capacity": 10,
             "actual": 0,
             "remaining": 10,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
+        {
+          "section": "204",
+          "section_name": "",
+          "crn": "54825",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54825",
+          "credits": 20.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Yousef M. Elmehdwi",
+                  "email": "yelmehdwi@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -4475,8 +4668,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 12,
+            "remaining": 8,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4509,8 +4702,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4531,7 +4724,7 @@
       "attributes": "Standard Tuition Rate",
       "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate",
       "prerequisites": "Prerequisite Required",
-      "general_requirements": "( Course or Test: CS 480 May not be taken concurrently. ) or ( Course or Test: CS 484 May not be taken concurrently. )",
+      "general_requirements": "( Course or Test: CS 430 May not be taken concurrently. ) or ( Course or Test: CS 480 May not be taken concurrently. ) or ( Course or Test: CS 484 May not be taken concurrently. ) or ( Course or Test: CS 584 May not be taken concurrently. )",
       "mutual_exclusions": "",
       "sections": [
         {
@@ -4561,8 +4754,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 11,
+            "remaining": 9,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4595,11 +4788,11 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 2,
+            "waitlist_remaining": 3
           }
         }
       ]
@@ -4749,8 +4942,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 8,
+            "remaining": 12,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4783,8 +4976,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4869,8 +5062,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 12,
+            "remaining": 8,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -4903,8 +5096,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 5,
+            "remaining": 0,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5074,8 +5267,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5108,8 +5301,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5279,8 +5472,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5367,7 +5560,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "May not be enrolled in one of the following Levels: Undergraduate",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate",
       "prerequisites": "Prerequisite required",
       "general_requirements": "( Course or Test: CS 480 May not be taken concurrently. ) or ( Course or Test: CS 484 May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -5399,8 +5592,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5433,8 +5626,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 3,
+            "remaining": 2,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5451,13 +5644,48 @@
       "course_description": "This course covers general issues of parallel and distributed processing from a user's point of view which includes system architectures, programming, performance evaluation, applications, and the influence of communication and parallelism on algorithm design.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
-      "restrictions": "",
-      "prerequisites": "",
-      "general_requirements": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate",
+      "prerequisites": "Prerequisite required",
+      "general_requirements": "Course or Test: CS 430 Minimum Grade of C May not be taken concurrently. and Course or Test: CS 450 Minimum Grade of C May not be taken concurrently.",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54867",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54867",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "11:30 AM - 12:45 PM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Urjaswala Vora",
+                  "email": "uvora@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 22,
+            "actual": 0,
+            "remaining": 22,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "CS",
@@ -5553,8 +5781,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5587,8 +5815,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 3,
+            "remaining": 7,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -5621,8 +5849,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 3,
+            "remaining": 2,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5724,8 +5952,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5758,8 +5986,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 4,
+            "remaining": 1,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5912,8 +6140,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -5946,8 +6174,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 2,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -6051,7 +6279,7 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Undergraduate May not be assigned one of the following Student Attributes: Coursera Student Lifelong Learner",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate May not be assigned one of the following Student Attributes: Coursera Student Lifelong Learner",
       "prerequisites": "Prerequisite required",
       "general_requirements": "( Course or Test: CS 430 May not be taken concurrently. )",
       "mutual_exclusions": "",
@@ -6083,8 +6311,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 8,
+            "remaining": 12,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -6116,9 +6344,9 @@
             }
           ],
           "availability": {
-            "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "capacity": 7,
+            "actual": 5,
+            "remaining": 2,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -6220,11 +6448,11 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 5,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 5
+            "waitlist_actual": 1,
+            "waitlist_remaining": 4
           }
         },
         {
@@ -6253,9 +6481,9 @@
             }
           ],
           "availability": {
-            "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "capacity": 7,
+            "actual": 4,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -6340,8 +6568,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 16,
+            "remaining": 4,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -6374,11 +6602,45 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 2,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
+          }
+        },
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54865",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54865",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "2:00 PM - 3:15 PM",
+              "days": "MW",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Subhrasankar Chatterjee",
+                  "email": "schatterjee6@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 22,
+            "actual": 0,
+            "remaining": 22,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
           }
         }
       ]
@@ -6409,13 +6671,48 @@
       "course_description": "This course covers the state-of-the-art in architectural design of complex software systems. The course considers commonly-used software system architectures, techniques for designing and implementing these architectures, models and notations for characterizing and reasoning about architectures, and case studies of actual software system architectures.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
-      "restrictions": "",
-      "prerequisites": "",
-      "general_requirements": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Standard Tuition Rate",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate",
+      "prerequisites": "Prerequisite required",
+      "general_requirements": "( Course or Test: CS 487 Minimum Grade of C May not be taken concurrently. )",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54868",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54868",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "11:30 AM - 12:45 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Urjaswala Vora",
+                  "email": "uvora@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 22,
+            "actual": 0,
+            "remaining": 22,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "CS",
@@ -6460,8 +6757,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 13,
+            "remaining": 7,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -6493,9 +6790,9 @@
             }
           ],
           "availability": {
-            "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "capacity": 8,
+            "actual": 5,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -7628,7 +7925,7 @@
         },
         {
           "section": "02",
-          "section_name": "Efficient ML Systems",
+          "section_name": "Scalable Computing for AI",
           "crn": "53162",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=53162",
           "credits": 3.0,
@@ -7653,8 +7950,8 @@
           ],
           "availability": {
             "capacity": 5,
-            "actual": 0,
-            "remaining": 5,
+            "actual": 2,
+            "remaining": 3,
             "waitlist_capacity": 5,
             "waitlist_actual": 0,
             "waitlist_remaining": 5
@@ -8691,8 +8988,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -8929,8 +9226,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9474,8 +9771,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9542,8 +9839,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9678,8 +9975,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9814,8 +10111,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -9968,8 +10265,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 10,
             "waitlist_actual": 0,
             "waitlist_remaining": 10
@@ -10054,8 +10351,8 @@
           ],
           "availability": {
             "capacity": 100,
-            "actual": 0,
-            "remaining": 100,
+            "actual": 1,
+            "remaining": 99,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

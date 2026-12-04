@@ -12,7 +12,7 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Communications Requirement, Humanities Requirement, Eligible Pass/Fail Course, Standard Tuition Rate",
-      "restrictions": "",
+      "restrictions": "Must be enrolled in one of the following Classifications: First Year Undergraduate Second Year Undergraduate",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
@@ -44,11 +44,11 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 0,
+            "actual": 20,
+            "remaining": 0,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         },
         {
@@ -78,11 +78,11 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 20,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 3,
+            "waitlist_remaining": 96
           }
         },
         {
@@ -112,11 +112,11 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 0,
+            "actual": 6,
+            "remaining": 14,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         },
         {
@@ -146,11 +146,11 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
-            "waitlist_capacity": 0,
+            "actual": 6,
+            "remaining": 14,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         }
       ]
@@ -198,8 +198,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 7,
+            "remaining": 13,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -250,8 +250,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 3,
+            "remaining": 17,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -302,8 +302,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 4,
+            "remaining": 16,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -373,9 +373,9 @@
       "catalog_syllabus_url": "",
       "levels": "Undergraduate",
       "attributes": "Communications Requirement, Humanities Requirement, Standard Tuition Rate",
-      "restrictions": "",
+      "restrictions": "Must be enrolled in one of the following Classifications: First Year Undergraduate Second Year Undergraduate",
       "prerequisites": "Prerequisite or test required",
-      "general_requirements": "A0W 8 to 12 May not be taken concurrently. and S08 9 to 12 May not be taken concurrently. and S11 600 to 800 May not be taken concurrently. and S14 32 to 40 May not be taken concurrently. and SWR 7 to 12 May not be taken concurrently. and S07 599 to 800 May not be taken concurrently. and ICOM 102 to 106 May not be taken concurrently. and AWR 7 to 12 May not be taken concurrently. and Course or Test: HUM 100 May not be taken concurrently. or Course or Test: HUM 102 May not be taken concurrently. or Course or Test: HUM 104 May not be taken concurrently. or Course or Test: HUM 106 May not be taken concurrently. or Course or Test: HUM 108 May not be taken concurrently. or Course or Test: HUM 180 May not be taken concurrently. or Course or Test: HUM 200 to 299 May not be taken concurrently. or Course or Test: COM 101 May not be taken concurrently. or Course or Test: COM 111 May not be taken concurrently.",
+      "general_requirements": "( A0W 8 to 12 May not be taken concurrently. ) or ( S08 9 to 12 May not be taken concurrently. ) or ( S11 600 to 800 May not be taken concurrently. ) or ( S14 32 to 40 May not be taken concurrently. ) or ( SWR 7 to 12 May not be taken concurrently. ) or ( S07 599 to 800 May not be taken concurrently. ) or ( ICOM 102 to 106 May not be taken concurrently. ) or ( AWR 7 to 12 May not be taken concurrently. ) or ( Course or Test: HUM 100 May not be taken concurrently. ) or ( Course or Test: HUM 102 May not be taken concurrently. ) or ( Course or Test: HUM 104 May not be taken concurrently. ) or ( Course or Test: HUM 106 May not be taken concurrently. ) or ( Course or Test: HUM 108 May not be taken concurrently. ) or ( Course or Test: HUM 180 May not be taken concurrently. ) or ( Course or Test: HUM 200 to 299 May not be taken concurrently. ) or ( Course or Test: COM 101 May not be taken concurrently. ) or ( Course or Test: COM 111 May not be taken concurrently. )",
       "mutual_exclusions": "",
       "sections": [
         {
@@ -404,12 +404,12 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "capacity": 20,
+            "actual": 8,
+            "remaining": 12,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 3,
+            "waitlist_remaining": 96
           }
         },
         {
@@ -438,17 +438,17 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
+            "capacity": 20,
+            "actual": 7,
+            "remaining": 13,
+            "waitlist_capacity": 99,
             "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "waitlist_remaining": 99
           }
         },
         {
           "section": "03",
-          "section_name": "",
+          "section_name": "Creativity + AI Studio",
           "crn": "54623",
           "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54623",
           "credits": 3.0,
@@ -472,12 +472,46 @@
             }
           ],
           "availability": {
-            "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "capacity": 20,
+            "actual": 17,
+            "remaining": 3,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 9,
+            "waitlist_remaining": 90
+          }
+        },
+        {
+          "section": "04",
+          "section_name": "",
+          "crn": "54844",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54844",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "10:00 AM - 11:15 AM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Mary Jorgenson Sullivan",
+                  "email": "mjorgens@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 8,
+            "remaining": 12,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 2,
+            "waitlist_remaining": 97
           }
         }
       ]
@@ -716,7 +750,7 @@
       "attributes": "Communications Requirement, Humanities Requirement, Standard Tuition Rate",
       "restrictions": "",
       "prerequisites": "Prerequisite or test required",
-      "general_requirements": "A0W 8 to 12 May not be taken concurrently. and S08 9 to 12 May not be taken concurrently. and S11 600 to 800 May not be taken concurrently. and S14 32 to 40 May not be taken concurrently. and SWR 7 to 12 May not be taken concurrently. and S07 599 to 800 May not be taken concurrently. and ICOM 102 to 106 May not be taken concurrently. and AWR 7 to 12 May not be taken concurrently. and Course or Test: HUM 100 May not be taken concurrently. or Course or Test: HUM 102 May not be taken concurrently. or Course or Test: HUM 104 May not be taken concurrently. or Course or Test: HUM 106 May not be taken concurrently. or Course or Test: HUM 108 May not be taken concurrently. or Course or Test: HUM 180 May not be taken concurrently. or Course or Test: HUM 200 to 299 May not be taken concurrently. or Course or Test: COM 101 May not be taken concurrently. or Course or Test: COM 111 May not be taken concurrently.",
+      "general_requirements": "( A0W 8 to 12 May not be taken concurrently. ) or ( S08 9 to 12 May not be taken concurrently. ) or ( S11 600 to 800 May not be taken concurrently. ) or ( S14 32 to 40 May not be taken concurrently. ) or ( SWR 7 to 12 May not be taken concurrently. ) or ( S07 599 to 800 May not be taken concurrently. ) or ( ICOM 102 to 106 May not be taken concurrently. ) or ( AWR 7 to 12 May not be taken concurrently. ) or ( Course or Test: HUM 100 May not be taken concurrently. ) or ( Course or Test: HUM 102 May not be taken concurrently. ) or ( Course or Test: HUM 104 May not be taken concurrently. ) or ( Course or Test: HUM 106 May not be taken concurrently. ) or ( Course or Test: HUM 108 May not be taken concurrently. ) or ( Course or Test: HUM 180 May not be taken concurrently. ) or ( Course or Test: HUM 200 to 299 May not be taken concurrently. ) or ( Course or Test: COM 101 May not be taken concurrently. ) or ( Course or Test: COM 111 May not be taken concurrently. )",
       "mutual_exclusions": "",
       "sections": [
         {
@@ -746,11 +780,11 @@
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
-            "waitlist_capacity": 0,
-            "waitlist_actual": 0,
-            "waitlist_remaining": 0
+            "actual": 25,
+            "remaining": 0,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 11,
+            "waitlist_remaining": 88
           }
         }
       ]
@@ -783,7 +817,7 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "10:00 AM - 11:25 AM",
+              "time": "10:00 AM - 11:15 AM",
               "days": "TR",
               "location": "TBA",
               "schedule_type": "Lecture",
@@ -792,8 +826,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 20,
+            "remaining": 0,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -946,8 +980,8 @@
           ],
           "availability": {
             "capacity": 27,
-            "actual": 0,
-            "remaining": 27,
+            "actual": 11,
+            "remaining": 16,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -980,8 +1014,8 @@
           ],
           "availability": {
             "capacity": 20,
-            "actual": 0,
-            "remaining": 20,
+            "actual": 2,
+            "remaining": 18,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1049,13 +1083,48 @@
       "course_description": "Consent of department. For advanced students. Based on the selected topic, this course may or may not be applied to the humanities general education requirement. Consult the course instructor.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
+      "levels": "Undergraduate",
+      "attributes": "Humanities Requirement, Eligible Pass/Fail Course, Standard Tuition Rate",
       "restrictions": "",
-      "prerequisites": "",
-      "general_requirements": "",
+      "prerequisites": "Prerequisite required",
+      "general_requirements": "( Course or Test: HUM 100 Minimum Grade of D May not be taken concurrently. ) or ( Course or Test: HUM 102 Minimum Grade of D May not be taken concurrently. ) or ( Course or Test: HUM 104 Minimum Grade of D May not be taken concurrently. ) or ( Course or Test: HUM 106 May not be taken concurrently. ) or ( Course or Test: HUM 108 May not be taken concurrently. ) or ( Course or Test: HUM 180 May not be taken concurrently. ) or ( Course or Test: HUM 200 to 299 May not be taken concurrently. ) or ( May not be taken concurrently. )",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "175",
+          "section_name": "",
+          "crn": "50965",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=50965",
+          "credits": 3.0,
+          "schedule_type": "Independent Study/Research",
+          "campus": "Mies Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Independent Study/Research",
+              "instructors": [
+                {
+                  "name": "Brian Casario",
+                  "email": "bcasari1@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 1,
+            "actual": 1,
+            "remaining": 0,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "COM",
@@ -1187,11 +1256,45 @@
       "catalog_syllabus_url": "",
       "levels": "Graduate Business, Graduate, Undergraduate",
       "attributes": "Communications Requirement, Humanities Requirement, Standard Tuition Rate",
-      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate Must be assigned one of the following Student Attributes: Coursera Student",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
       "sections": [
+        {
+          "section": "02",
+          "section_name": "",
+          "crn": "54826",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54826",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "James Paul Maciukenas",
+                  "email": "jmaciuke@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 30,
+            "actual": 10,
+            "remaining": 20,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        },
         {
           "section": "A01",
           "section_name": "",
@@ -1208,13 +1311,19 @@
               "days": "",
               "location": "TBA",
               "schedule_type": "Lecture",
-              "instructors": []
+              "instructors": [
+                {
+                  "name": "James Paul Maciukenas",
+                  "email": "jmaciuke@illinoistech.edu",
+                  "primary": true
+                }
+              ]
             }
           ],
           "availability": {
             "capacity": 25,
-            "actual": 0,
-            "remaining": 25,
+            "actual": 10,
+            "remaining": 15,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -1265,8 +1374,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 10,
             "waitlist_actual": 0,
             "waitlist_remaining": 10
@@ -1560,8 +1669,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 1,
+            "remaining": 9,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0

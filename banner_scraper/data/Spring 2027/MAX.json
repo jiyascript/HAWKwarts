@@ -43,9 +43,43 @@
             }
           ],
           "availability": {
-            "capacity": 20,
-            "actual": 0,
+            "capacity": 25,
+            "actual": 5,
             "remaining": 20,
+            "waitlist_capacity": 99,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 99
+          }
+        },
+        {
+          "section": "10",
+          "section_name": "",
+          "crn": "54828",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54828",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "Internet Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "TBA",
+              "days": "",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Ketan B Patel",
+                  "email": "kpatel4@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 10,
+            "actual": 0,
+            "remaining": 10,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -78,8 +112,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 27,
+            "remaining": 473,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -146,9 +180,9 @@
             }
           ],
           "availability": {
-            "capacity": 30,
-            "actual": 0,
-            "remaining": 30,
+            "capacity": 25,
+            "actual": 5,
+            "remaining": 20,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -199,8 +233,8 @@
           ],
           "availability": {
             "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "actual": 2,
+            "remaining": 8,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -250,9 +284,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 8,
+            "remaining": 7,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -284,9 +318,9 @@
             }
           ],
           "availability": {
-            "capacity": 10,
-            "actual": 0,
-            "remaining": 10,
+            "capacity": 15,
+            "actual": 6,
+            "remaining": 9,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -305,7 +339,7 @@
             {
               "type": "Class",
               "time": "9:00 AM - 1:00 PM",
-              "days": "F",
+              "days": "T",
               "location": "TBA",
               "schedule_type": "Lecture",
               "instructors": [
@@ -356,17 +390,17 @@
           "meetings": [
             {
               "type": "Class",
-              "time": "6:00 PM - 8:00 PM",
-              "days": "MW",
+              "time": "12:30 PM - 2:30 PM",
+              "days": "R",
               "location": "TBA",
               "schedule_type": "Lab",
               "instructors": []
             }
           ],
           "availability": {
-            "capacity": 15,
-            "actual": 0,
-            "remaining": 15,
+            "capacity": 22,
+            "actual": 20,
+            "remaining": 2,
             "waitlist_capacity": 99,
             "waitlist_actual": 0,
             "waitlist_remaining": 99
@@ -385,7 +419,7 @@
             {
               "type": "Class",
               "time": "9:00 AM - 1:00 PM",
-              "days": "F",
+              "days": "R",
               "location": "TBA",
               "schedule_type": "Lab",
               "instructors": [
@@ -433,8 +467,8 @@
           ],
           "availability": {
             "capacity": 500,
-            "actual": 0,
-            "remaining": 500,
+            "actual": 6,
+            "remaining": 494,
             "waitlist_capacity": 0,
             "waitlist_actual": 0,
             "waitlist_remaining": 0
@@ -485,13 +519,48 @@
       "course_description": "The course examines digital marketing analytics strategies, platforms for data ingestion, preparation, and reporting. The course focuses beyond social media marketing analytics. Digital marketing analytics is foundational to Digital Marketing because analytics is the language used to optimize and connect results across all digital marketing tactics – search, social media, email marketing, display ads, video ads, etc. An effective digital marketer is well versed in data and is a data translator for a business. Becoming well versed in analytics and data requires the cultivation of both technical and soft skills. This course aims to arm students with such skills.",
       "learning_objectives": "",
       "catalog_syllabus_url": "",
-      "levels": "",
-      "attributes": "",
-      "restrictions": "",
+      "levels": "Graduate Business, Graduate, Undergraduate",
+      "attributes": "Business Graduate Tuition Rate",
+      "restrictions": "Must be enrolled in one of the following Levels: Graduate Business Graduate",
       "prerequisites": "",
       "general_requirements": "",
       "mutual_exclusions": "",
-      "sections": []
+      "sections": [
+        {
+          "section": "M1",
+          "section_name": "",
+          "crn": "54861",
+          "section_url": "https://ssb.iit.edu/bnrprd/bwckschd.p_disp_detail_sched?term_in=202720&crn_in=54861",
+          "credits": 3.0,
+          "schedule_type": "Lecture",
+          "campus": "India-Mumbai Campus",
+          "notes": "",
+          "meetings": [
+            {
+              "type": "Class",
+              "time": "2:00 PM - 3:15 PM",
+              "days": "TR",
+              "location": "TBA",
+              "schedule_type": "Lecture",
+              "instructors": [
+                {
+                  "name": "Eszter Jakopanecz",
+                  "email": "ejakopanecz@illinoistech.edu",
+                  "primary": true
+                }
+              ]
+            }
+          ],
+          "availability": {
+            "capacity": 20,
+            "actual": 0,
+            "remaining": 20,
+            "waitlist_capacity": 0,
+            "waitlist_actual": 0,
+            "waitlist_remaining": 0
+          }
+        }
+      ]
     },
     {
       "course_code": "MAX",
